@@ -1,0 +1,969 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chapter 3: Cyberattacks and Cybersecurity | Professional Computing Issues (Final)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body data-course-slug="cpis428-final" data-chapter-id="ch03">
+  <div class="chapter-desk">
+    <main class="chapter-wrap">
+      <header class="chapter-header">
+        <div class="chapter-mast-top">
+          <a class="brand" href="index.html">
+            <span class="brand-pill">CPIS 428</span>
+            <span>Professional Computing Issues (Final)</span>
+          </a>
+          <a class="btn btn-sm" href="index.html">All Chapters</a>
+        </div>
+        <div class="chapter-eyebrow">
+          <span class="tag tag-cobalt">Chapter 3</span>
+          <span class="tag">~30 min study</span>
+        </div>
+        <h1>Cyberattacks and Cybersecurity</h1>
+        <p class="chapter-overview">Information Technology (IT) security ethics and trade-offs, incident prevalence, perpetrators and exploits, the Confidentiality, Integrity, and Availability (CIA) security triad, Saudi Arabia's National Cybersecurity Authority (NCA), eight-step risk assessment, incident response, and computer forensics.</p>
+      </header>
+
+      <div class="topic-tabbar-wrap">
+        <div id="topic-tabbar" class="topic-tabbar" role="tablist" aria-label="Chapter topics and checkpoint"></div>
+        <div class="tab-hint">
+          <span>Keys</span> <kbd>&larr;</kbd> <kbd>&rarr;</kbd>
+        </div>
+      </div>
+
+      <div class="sheet-body">
+
+        <!-- ========================================================= -->
+        <!-- TOPIC 1: Security Ethics, Trade-offs & Incident Prevalence -->
+        <!-- ========================================================= -->
+        <section id="topic-1" class="topic-section" data-tab-label="Security Ethics">
+          <div class="topic-head">
+            <h2>1. Security Ethics, Trade-offs &amp; Incident Prevalence</h2>
+          </div>
+          <p class="topic-summary">IT security balances ethical duties against cost, usability, and expanding attack surfaces.</p>
+
+          <div class="block-a-prose">
+            <p>IT security choices are ethical as well as technical. Leaders must weigh five recurring dilemmas:</p>
+
+            <h4>Investment &amp; Operations Dilemmas</h4>
+            <ul>
+              <li><strong>Investment &amp; 100% security:</strong> How much to spend, and whether aiming for 100% security is realistic. For example: draining the IT budget on extreme locks.</li>
+              <li><strong>Operational friction &amp; transparency:</strong> How to act if safeguards hinder operations or usability, and whether controls should stay transparent. For example: explaining monitoring to staff.</li>
+            </ul>
+
+            <h4>Breach Response &amp; Accountability Dilemmas</h4>
+            <ul>
+              <li><strong>Cybercrime response &amp; accountability:</strong> Whether to pursue attackers regardless of cost, and who is accountable for a breach. For example: blaming management versus a vendor.</li>
+              <li><strong>Full breach disclosure:</strong> Whether to disclose vulnerabilities and breaches despite reputational harm. For example: alerting customers after a leak.</li>
+              <li><strong>Are security guards part of the game?:</strong> Whether defenders are just players in a contest or ethical stewards protecting users. For example: treating hospital defense as a safety duty.</li>
+            </ul>
+
+            <h4>Four Core Cybersecurity Trade-offs</h4>
+            <ul>
+              <li><strong class="term-link" data-accent="amber">Security vs. Usability:</strong> Stricter controls hurt convenience and create new flaws when users bypass them. For example: writing complex passwords on sticky notes.</li>
+              <li><strong class="term-link" data-accent="coral">Cost vs. Protection:</strong> Stronger defenses are expensive and strain budgets. For example: buying 24/7 sensors instead of lab upgrades.</li>
+              <li><strong class="term-link" data-accent="cobalt">Risk vs. Performance:</strong> Extra security checks slow systems or reduce efficiency. For example: deep inspection delaying checkout pages.</li>
+              <li><strong class="term-link" data-accent="teal">Accessibility vs. Control:</strong> Tight access rules limit productivity or legitimate access. For example: blocking traveling staff from reports.</li>
+            </ul>
+          </div>
+
+          <figure class="block-b-figure">
+            <div class="block-b-head"><h3 class="block-b-title">Four Cybersecurity Trade-offs on a University Student Portal</h3></div>
+            <div class="block-b-canvas">
+              <svg viewBox="0 0 880 224" role="img" aria-label="Four cybersecurity trade-offs applied to a university student portal">
+                <!-- 1. Background and connectors FIRST -->
+                <rect x="0" y="0" width="880" height="224" rx="10" fill="var(--svg-bg)" />
+                <line x1="121" y1="50" x2="121" y2="72" stroke="var(--amber)" stroke-width="2" />
+                <line x1="332" y1="50" x2="332" y2="72" stroke="var(--coral)" stroke-width="2" />
+                <line x1="543" y1="50" x2="543" y2="72" stroke="var(--cobalt)" stroke-width="2" />
+                <line x1="754" y1="50" x2="754" y2="72" stroke="var(--teal)" stroke-width="2" />
+                <!-- 2. Opaque boxes NEXT -->
+                <rect x="24" y="16" width="832" height="34" rx="8" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1.5" />
+                <rect x="24" y="72" width="195" height="132" rx="10" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
+                <rect x="235" y="72" width="195" height="132" rx="10" fill="var(--svg-card)" stroke="var(--coral)" stroke-width="2" />
+                <rect x="446" y="72" width="195" height="132" rx="10" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
+                <rect x="657" y="72" width="195" height="132" rx="10" fill="var(--svg-card)" stroke="var(--teal)" stroke-width="2" />
+                <!-- 3. Text labels LAST -->
+                <text x="440" y="38" text-anchor="middle" fill="var(--svg-text)" font-size="13" font-weight="700">University Student Portal: Balancing Four Core Trade-offs</text>
+
+                <text x="121" y="100" text-anchor="middle" fill="var(--amber)" font-size="13" font-weight="700">Security vs. Usability</text>
+                <text x="121" y="129" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Strict logins push</text>
+                <text x="121" y="148" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">students to unsafe</text>
+                <text x="121" y="167" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">password shortcuts</text>
+
+                <text x="332" y="100" text-anchor="middle" fill="var(--coral)" font-size="13" font-weight="700">Cost vs. Protection</text>
+                <text x="332" y="129" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Enterprise defenses</text>
+                <text x="332" y="148" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">strain the campus</text>
+                <text x="332" y="167" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">annual IT budget</text>
+
+                <text x="543" y="100" text-anchor="middle" fill="var(--cobalt)" font-size="13" font-weight="700">Risk vs. Performance</text>
+                <text x="543" y="129" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Heavy traffic checks</text>
+                <text x="543" y="148" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">slow registration</text>
+                <text x="543" y="167" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">during peak hours</text>
+
+                <text x="754" y="100" text-anchor="middle" fill="var(--teal)" font-size="13" font-weight="700">Accessibility vs. Control</text>
+                <text x="754" y="129" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Rigid network locks</text>
+                <text x="754" y="148" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">block off-campus</text>
+                <text x="754" y="167" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">students from files</text>
+              </svg>
+            </div>
+          </figure>
+
+          <div class="block-a-prose">
+            <h3>Why Computer Incidents Are So Prevalent</h3>
+            <p>Five key trends explain why computer security incidents remain so common:</p>
+
+            <h4>Growing System &amp; Device Surface</h4>
+            <ul>
+              <li><strong>Increasing complexity:</strong> More devices add network entry points and risk. For example: linking smart printers and tablets to one network.</li>
+              <li><strong>Expanding &amp; changing systems:</strong> New risks require keeping up with tech, running ongoing assessments, and adapting defenses. For example: testing a new app before launch.</li>
+              <li><strong>Bring Your Own Device (BYOD):</strong> Policies letting staff use personal mobile devices for work resources. For example: reading work email on an unpatched personal phone.</li>
+            </ul>
+
+            <h4>Software Flaws &amp; Skilled Attackers</h4>
+            <ul>
+              <li><strong>Commercial software vulnerabilities:</strong> Known flaws invite an <strong>exploit</strong> (attack using a specific flaw) or a <strong>zero-day attack</strong> (launched before developers or security teams know about and repair it). For example: exploiting an unknown browser bug pre-patch.</li>
+              <li><strong>Increasing attacker sophistication:</strong> Adversaries build ever more advanced tools. For example: automated multi-step intrusion kits.</li>
+            </ul>
+
+            <div class="anchor-box">
+              <div class="anchor-title">Putting It All Together: University Student Portal</div>
+              <p class="anchor-scenario">Map each concept onto one university student portal:</p>
+              <ul class="anchor-list">
+                <li>Triple login codes pushing students to share passwords &rarr; <strong class="term-link" data-accent="amber">Security vs. Usability</strong></li>
+                <li>Costly security vendor versus new lab computers &rarr; <strong class="term-link" data-accent="coral">Cost vs. Protection</strong></li>
+                <li>Deep inspection slowing grade release day &rarr; <strong class="term-link" data-accent="cobalt">Risk vs. Performance</strong></li>
+                <li>Blocking off-campus Wi-Fi for commuters &rarr; <strong class="term-link" data-accent="teal">Accessibility vs. Control</strong></li>
+                <li>Personal phones logging in; unknown plugin struck pre-patch &rarr; <strong>BYOD &amp; Zero-Day Attack</strong></li>
+              </ul>
+            </div>
+
+            <div class="note-box">
+              <strong>How to Tell Them Apart: Exploit vs. Zero-Day Attack.</strong> An exploit is any attack targeting a vulnerability (old or new). A zero-day attack specifically strikes before developers or the security community know about and patch that flaw.
+            </div>
+          </div>
+
+          <div class="block-c">
+            <div class="block-c-versus">
+              <div class="versus-pair">
+                <div class="versus-card">
+                  <h4>Exploit</h4>
+                  <p>Attack using any specific system flaw. Example: targeting a known router bug.</p>
+                </div>
+                <span class="versus-badge">VS</span>
+                <div class="versus-card">
+                  <h4>Zero-Day Attack</h4>
+                  <p>Strikes before developers know about and fix the flaw. Example: hitting an unreported browser bug.</p>
+                </div>
+              </div>
+              <div class="versus-pair">
+                <div class="versus-card">
+                  <h4>Security vs. Usability</h4>
+                  <p>Strict controls hurt convenience and tempt workarounds. Example: writing passwords on sticky notes.</p>
+                </div>
+                <span class="versus-badge">VS</span>
+                <div class="versus-card">
+                  <h4>Accessibility vs. Control</h4>
+                  <p>Tight access blocks legitimate work. Example: locking remote staff out of files.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="topic-check" data-correct="2" data-explanation="Security vs. Usability warns that overly strict rules frustrate users and can create new vulnerabilities when employees work around them.">
+            <div class="quiz-eyebrow">Topic Knowledge Check</div>
+            <p class="quiz-question">A bank enforces weekly 24-character password resets, causing tellers to save passwords in plain text on shared desktops. Which trade-off does this illustrate?</p>
+            <div class="quiz-options">
+              <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>Cost vs. Protection</span></button>
+              <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>Risk vs. Performance</span></button>
+              <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>Security vs. Usability</span></button>
+              <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>Accessibility vs. Control</span></button>
+            </div>
+            <div class="quiz-feedback" aria-live="polite"></div>
+          </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- TOPIC 2: Perpetrators of Computer Crime & Types of Exploits -->
+        <!-- ========================================================= -->
+        <section id="topic-2" class="topic-section" data-tab-label="Threats & Exploits">
+          <div class="topic-head">
+            <h2>2. Perpetrators of Computer Crime &amp; Types of Exploits</h2>
+          </div>
+          <p class="topic-summary">Perpetrators differ by motive; exploits differ by machine, network, or national target.</p>
+
+          <div class="block-a-prose">
+            <h3>Seven Perpetrators of Computer Crime</h3>
+
+            <h4>System Intrusion &amp; Sabotage</h4>
+            <ul>
+              <li><strong>Black hat hacker:</strong> Violates security maliciously or for illegal personal gain. For example: breaching cloud accounts to sell logins.</li>
+              <li><strong>Cracker:</strong> Causes problems, steals data, and corrupts systems. For example: defacing a server and erasing tables.</li>
+            </ul>
+
+            <h4>Financial &amp; Competitive Gain</h4>
+            <ul>
+              <li><strong>Cybercriminal:</strong> Attacks systems specifically for financial gain. For example: hijacking payroll wire transfers.</li>
+              <li><strong>Malicious insider:</strong> Employee or contractor seeking financial gain or disrupting systems. For example: a departing admin stealing client lists.</li>
+              <li><strong>Industrial spy:</strong> Captures trade secrets for unfair competitive advantage. For example: stealing battery blueprints for a rival.</li>
+            </ul>
+
+            <h4>Political &amp; Ideological Motives</h4>
+            <ul>
+              <li><strong>Hacktivist:</strong> Attacks systems to promote a political ideology. For example: defacing a ministry site in protest.</li>
+              <li><strong>Cyberterrorist:</strong> Attempts to destroy government infrastructure, banks, corporations, utilities, and emergency units. For example: sabotaging a power grid.</li>
+            </ul>
+          </div>
+
+          <figure class="block-b-figure">
+            <div class="block-b-head"><h3 class="block-b-title">Seven Perpetrators of Computer Crime by Primary Motive</h3></div>
+            <div class="block-b-canvas">
+              <svg viewBox="0 0 880 250" role="img" aria-label="Seven computer crime perpetrators organized into three motive groups">
+                <!-- 1. Background and connectors FIRST -->
+                <rect x="0" y="0" width="880" height="250" rx="10" fill="var(--svg-bg)" />
+                <line x1="156" y1="48" x2="156" y2="66" stroke="var(--amber)" stroke-width="2" />
+                <line x1="440" y1="48" x2="440" y2="66" stroke="var(--coral)" stroke-width="2" />
+                <line x1="724" y1="48" x2="724" y2="66" stroke="var(--cobalt)" stroke-width="2" />
+                <!-- 2. Opaque boxes NEXT -->
+                <rect x="24" y="14" width="832" height="34" rx="8" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1.5" />
+
+                <rect x="24" y="66" width="264" height="168" rx="10" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
+                <rect x="38" y="106" width="236" height="48" rx="7" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1" />
+                <rect x="38" y="166" width="236" height="48" rx="7" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1" />
+
+                <rect x="308" y="66" width="264" height="168" rx="10" fill="var(--svg-card)" stroke="var(--coral)" stroke-width="2" />
+                <rect x="322" y="100" width="236" height="38" rx="7" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1" />
+                <rect x="322" y="144" width="236" height="38" rx="7" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1" />
+                <rect x="322" y="188" width="236" height="38" rx="7" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1" />
+
+                <rect x="592" y="66" width="264" height="168" rx="10" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
+                <rect x="606" y="106" width="236" height="48" rx="7" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1" />
+                <rect x="606" y="166" width="236" height="48" rx="7" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1" />
+
+                <!-- 3. Text labels LAST -->
+                <text x="440" y="36" text-anchor="middle" fill="var(--svg-text)" font-size="13" font-weight="700">Perpetrator Taxonomy Grouped by Primary Motive</text>
+
+                <text x="156" y="90" text-anchor="middle" fill="var(--amber)" font-size="12.5" font-weight="700">System Intrusion &amp; Sabotage</text>
+                <text x="156" y="125" text-anchor="middle" fill="var(--svg-text)" font-size="12" font-weight="700">Black Hat Hacker</text>
+                <text x="156" y="143" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Malicious breach or illegal gain</text>
+                <text x="156" y="185" text-anchor="middle" fill="var(--svg-text)" font-size="12" font-weight="700">Cracker</text>
+                <text x="156" y="203" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Steals data and corrupts systems</text>
+
+                <text x="440" y="90" text-anchor="middle" fill="var(--coral)" font-size="12.5" font-weight="700">Financial &amp; Competitive Gain</text>
+                <text x="440" y="116" text-anchor="middle" fill="var(--svg-text)" font-size="11.5" font-weight="700">Cybercriminal</text>
+                <text x="440" y="131" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">Attacks systems for financial profit</text>
+                <text x="440" y="160" text-anchor="middle" fill="var(--svg-text)" font-size="11.5" font-weight="700">Malicious Insider</text>
+                <text x="440" y="175" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">Employee or contractor abusing access</text>
+                <text x="440" y="204" text-anchor="middle" fill="var(--svg-text)" font-size="11.5" font-weight="700">Industrial Spy</text>
+                <text x="440" y="219" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">Steals trade secrets for rivals</text>
+
+                <text x="724" y="90" text-anchor="middle" fill="var(--cobalt)" font-size="12.5" font-weight="700">Political &amp; Ideological</text>
+                <text x="724" y="125" text-anchor="middle" fill="var(--svg-text)" font-size="12" font-weight="700">Hacktivist</text>
+                <text x="724" y="143" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Promotes a political ideology</text>
+                <text x="724" y="185" text-anchor="middle" fill="var(--svg-text)" font-size="12" font-weight="700">Cyberterrorist</text>
+                <text x="724" y="203" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Destroys critical infrastructure</text>
+              </svg>
+            </div>
+          </figure>
+
+          <div class="block-a-prose">
+            <h3>Types of Exploits</h3>
+
+            <h4>Malware Exploits</h4>
+            <ul>
+              <li><strong>Ransomware:</strong> Blocks computer or data access until a demand (usually ransom) is paid. For example: locking clinic files behind a payment screen.</li>
+              <li><strong>Virus:</strong> Disguised code causing unexpected, undesirable behavior. For example: a macro corrupting opened spreadsheets.</li>
+              <li><strong>Worm:</strong> Harmful code in active memory that duplicates itself. For example: self-spreading code flooding office networks.</li>
+              <li><strong>Trojan horse &amp; logic bomb:</strong> A Trojan hides malicious code inside a harmless program; a logic bomb runs when triggered by a specific event. For example: a free tool wiping drives on a set date.</li>
+              <li><strong>Blended threat:</strong> Combines virus, worm, Trojan, and other malware in one payload. For example: an email file stealing logins and self-replicating.</li>
+              <li><strong>Rootkit:</strong> Set of programs granting administrator-level access without the end user's consent or knowledge. For example: stealth admin tools installed on an office PC.</li>
+            </ul>
+
+            <h4>Network &amp; Email Exploits</h4>
+            <ul>
+              <li><strong>Spam &amp; Anti-Spam Controls:</strong> Spam sends unsolicited bulk email. The <strong>Controlling the Assault of Non-Solicited Pornography and Marketing (CAN-SPAM) Act</strong> makes spam legal under three restrictions (a real return address, an ad or solicitation label, and an opt-out option), while <strong>Completely Automated Public Turing Test to Tell Computers and Humans Apart (CAPTCHA)</strong> blocks automated bots with human-only tests.</li>
+              <li><strong>Distributed Denial-of-Service (DDoS) attack:</strong> Takes over computers over the Internet to flood a target site with data and task requests. For example: hijacked computers crashing an airline site.</li>
+              <li><strong>Advanced Persistent Threat (APT):</strong> Intruder stays undetected inside a network to steal data over weeks or months. For example: stealth theft of engineering files.</li>
+              <li><strong>Phishing:</strong> Fraudulently using email to try to get recipients to reveal personal data. For example: a fake bank alert linking to a cloned login.</li>
+            </ul>
+
+            <h4>National-Scale Exploits</h4>
+            <ul>
+              <li><strong>Cyberespionage:</strong> Malware stealing data from governments, military contractors, political groups, or manufacturers. For example: extracting embassy cables.</li>
+              <li><strong>Cyberterrorism:</strong> Using IT to disable critical infrastructure and intimidate populations. The U.S. Department of Homeland Security (DHS) leads national resilience, partnering via the U.S. Computer Emergency Readiness Team (US-CERT) as a threat clearinghouse.</li>
+            </ul>
+
+            <div class="anchor-box">
+              <div class="anchor-title">Putting It All Together: One Infected Office Workstation</div>
+              <p class="anchor-scenario">Trace exploits on one desktop:</p>
+              <ul class="anchor-list">
+                <li>Fake IT email steals login credentials &rarr; <strong>Phishing</strong></li>
+                <li>Free document tool hides Friday disk-wiper &rarr; <strong>Trojan Horse &amp; Logic Bomb</strong></li>
+                <li>Active-memory code spreads to nearby computers &rarr; <strong>Worm</strong></li>
+                <li>Files lock behind a payment screen &rarr; <strong>Ransomware</strong></li>
+                <li>Hidden admin access gained without consent &rarr; <strong>Rootkit</strong></li>
+                <li>Hijacked computer floods a retail website &rarr; <strong>DDoS Attack</strong></li>
+              </ul>
+            </div>
+
+            <div class="note-box">
+              <strong>How to Tell Them Apart: Virus vs. Worm vs. Trojan Horse.</strong> A virus disguises itself inside another file to cause unwanted behavior, a worm lives in active memory and self-duplicates, and a Trojan horse hides malicious code inside a harmless-looking program.
+            </div>
+          </div>
+
+          <figure class="block-b-figure">
+            <div class="block-b-head"><h3 class="block-b-title">Three Exploit Families: Workstation, Network &amp; National Scale</h3></div>
+            <div class="block-b-canvas">
+              <svg viewBox="0 0 880 268" role="img" aria-label="Three exploit families covering malware, network and email, and national-scale attacks">
+                <!-- 1. Background and connectors FIRST -->
+                <rect x="0" y="0" width="880" height="268" rx="10" fill="var(--svg-bg)" />
+                <line x1="156" y1="48" x2="156" y2="66" stroke="var(--coral)" stroke-width="2" />
+                <line x1="440" y1="48" x2="440" y2="66" stroke="var(--amber)" stroke-width="2" />
+                <line x1="724" y1="48" x2="724" y2="66" stroke="var(--cobalt)" stroke-width="2" />
+                <!-- 2. Opaque boxes NEXT -->
+                <rect x="24" y="14" width="832" height="34" rx="8" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1.5" />
+                <rect x="24" y="66" width="264" height="186" rx="10" fill="var(--svg-card)" stroke="var(--coral)" stroke-width="2" />
+                <rect x="308" y="66" width="264" height="186" rx="10" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
+                <rect x="592" y="66" width="264" height="186" rx="10" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
+                <!-- 3. Text labels LAST -->
+                <text x="440" y="36" text-anchor="middle" fill="var(--svg-text)" font-size="13" font-weight="700">Exploit Families Mapped from Workstation to National Scale</text>
+
+                <text x="156" y="92" text-anchor="middle" fill="var(--coral)" font-size="13" font-weight="700">Malware Exploits</text>
+                <text x="40" y="120" fill="var(--svg-text)" font-size="11.5"><tspan font-weight="700">Ransomware:</tspan> locks data for pay</text>
+                <text x="40" y="142" fill="var(--svg-text)" font-size="11.5"><tspan font-weight="700">Virus:</tspan> disguised host code</text>
+                <text x="40" y="164" fill="var(--svg-text)" font-size="11.5"><tspan font-weight="700">Worm:</tspan> self-duplicates in memory</text>
+                <text x="40" y="186" fill="var(--svg-text)" font-size="11.5"><tspan font-weight="700">Trojan / Bomb:</tspan> hidden + trigger</text>
+                <text x="40" y="208" fill="var(--svg-text)" font-size="11.5"><tspan font-weight="700">Blended:</tspan> multi-exploit payload</text>
+                <text x="40" y="230" fill="var(--svg-text)" font-size="11.5"><tspan font-weight="700">Rootkit:</tspan> hidden admin access</text>
+
+                <text x="440" y="92" text-anchor="middle" fill="var(--amber)" font-size="13" font-weight="700">Network &amp; Email Exploits</text>
+                <text x="324" y="122" fill="var(--svg-text)" font-size="11.5"><tspan font-weight="700">Spam:</tspan> bulk unsolicited email</text>
+                <text x="334" y="140" fill="var(--svg-muted)" font-size="10.5">CAN-SPAM 3 rules + CAPTCHA</text>
+                <text x="324" y="168" fill="var(--svg-text)" font-size="11.5"><tspan font-weight="700">DDoS:</tspan> hijacked hosts flood site</text>
+                <text x="324" y="196" fill="var(--svg-text)" font-size="11.5"><tspan font-weight="700">APT:</tspan> stealth theft (weeks/months)</text>
+                <text x="324" y="224" fill="var(--svg-text)" font-size="11.5"><tspan font-weight="700">Phishing:</tspan> fake email tricks user</text>
+
+                <text x="724" y="92" text-anchor="middle" fill="var(--cobalt)" font-size="13" font-weight="700">National-Scale Exploits</text>
+                <text x="608" y="126" fill="var(--svg-text)" font-size="11.5"><tspan font-weight="700">Cyberespionage:</tspan> steals state,</text>
+                <text x="618" y="144" fill="var(--svg-muted)" font-size="10.5">military, or industrial secrets</text>
+                <text x="608" y="176" fill="var(--svg-text)" font-size="11.5"><tspan font-weight="700">Cyberterrorism:</tspan> disables critical</text>
+                <text x="618" y="194" fill="var(--svg-muted)" font-size="10.5">infrastructure to intimidate public</text>
+                <text x="608" y="226" fill="var(--svg-text)" font-size="11.5"><tspan font-weight="700">Agencies:</tspan> DHS &amp; US-CERT</text>
+              </svg>
+            </div>
+          </figure>
+
+          <div class="block-c">
+            <div class="block-c-table-wrap">
+              <table class="block-c-table">
+                <thead>
+                  <tr>
+                    <th>Exploit</th>
+                    <th>Key Behavior</th>
+                    <th>Fresh Example</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Ransomware</strong></td><td>Blocks access until paid</td><td>Library catalog locked</td></tr>
+                  <tr><td><strong>Virus</strong></td><td>Disguised harmful code</td><td>Corrupted report macro</td></tr>
+                  <tr><td><strong>Worm</strong></td><td>Self-duplicates in memory</td><td>Code flooding lab routers</td></tr>
+                  <tr><td><strong>Trojan / Bomb</strong></td><td>Hidden; runs on trigger</td><td>Font pack wiping disks Jan 1</td></tr>
+                  <tr><td><strong>Rootkit</strong></td><td>Hidden admin access</td><td>Stealth admin tools on PC</td></tr>
+                  <tr><td><strong>DDoS</strong></td><td>Hijacked hosts flood target</td><td>Flood crashing ticket site</td></tr>
+                  <tr><td><strong>APT</strong></td><td>Stealth theft for months</td><td>Quiet aerospace file theft</td></tr>
+                  <tr><td><strong>Phishing</strong></td><td>Fake email steals data</td><td>Bogus delivery card scam</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="topic-check" data-correct="0" data-explanation="An Advanced Persistent Threat (APT) stays undetected inside a network to steal data quietly over weeks or months.">
+            <div class="quiz-eyebrow">Topic Knowledge Check</div>
+            <p class="quiz-question">An intruder quietly sits inside a manufacturer's network for four months copying product designs without disrupting uptime or demanding money. Which exploit is this?</p>
+            <div class="quiz-options">
+              <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>Advanced Persistent Threat (APT)</span></button>
+              <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>Distributed Denial-of-Service (DDoS)</span></button>
+              <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>Ransomware payload</span></button>
+              <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>Memory-resident worm</span></button>
+            </div>
+            <div class="quiz-feedback" aria-live="polite"></div>
+          </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- TOPIC 3: The CIA Security Triad & Saudi NCA               -->
+        <!-- ========================================================= -->
+        <section id="topic-3" class="topic-section" data-tab-label="CIA Triad & NCA">
+          <div class="topic-head">
+            <h2>3. The CIA Security Triad &amp; Saudi NCA</h2>
+          </div>
+          <p class="topic-summary">Security enforces Confidentiality, Integrity, and Availability across four nested layers, guided in Saudi Arabia by the NCA.</p>
+
+          <div class="block-a-prose">
+            <h3>The CIA Security Triad</h3>
+            <ul>
+              <li><strong class="term-link" data-accent="amber">Confidentiality:</strong> Ensures only authorized people access sensitive data. For example: encrypting student transcripts against outsiders.</li>
+              <li><strong class="term-link" data-accent="cobalt">Integrity:</strong> Ensures only authorized users can change data. For example: blocking unauthorized edits to exam grades.</li>
+              <li><strong class="term-link" data-accent="sage">Availability:</strong> Ensures data and systems stay reachable when and where needed. For example: keeping registration online during enrollment week.</li>
+            </ul>
+
+            <div class="anchor-box">
+              <div class="anchor-title">Putting It All Together: Checking Grades on a University Portal</div>
+              <p class="anchor-scenario">Map all three CIA pillars onto one grade-checking session:</p>
+              <ul class="anchor-list">
+                <li>Only you and your advisor can view your transcript &rarr; <strong class="term-link" data-accent="amber">Confidentiality</strong></li>
+                <li>Nobody outside the registrar can alter your grade average &rarr; <strong class="term-link" data-accent="cobalt">Integrity</strong></li>
+                <li>The portal loads reliably on final grades release day &rarr; <strong class="term-link" data-accent="sage">Availability</strong></li>
+              </ul>
+            </div>
+
+            <div class="note-box">
+              <strong>How to Tell Them Apart: Confidentiality vs. Integrity.</strong> Confidentiality stops unauthorized <em>reading</em> of private data, while Integrity stops unauthorized <em>altering</em> of records (even without leaking them).
+            </div>
+
+            <h3>Four Concentric CIA Implementation Levels</h3>
+            <ol>
+              <li><strong>Organization level:</strong> Security strategy, disaster recovery, security audit, security dashboard, risk assessment, security policies, and regulatory standards compliance. For example: annual compliance reviews.</li>
+              <li><strong>Network level:</strong> Authentication methods, routers, proxy servers / Virtual Private Network (VPN), Intrusion Detection System (IDS), firewall, and encryption. For example: blocking unauthorized traffic at the firewall.</li>
+              <li><strong>Application level:</strong> Authentication methods, user roles and accounts, and data encryption. For example: giving instructors edit rights and students read-only access.</li>
+              <li><strong>End-user level:</strong> Security education, authentication methods, antivirus software, and data encryption. For example: desktop antivirus plus security training.</li>
+            </ol>
+          </div>
+
+          <figure class="block-b-figure">
+            <div class="block-b-head"><h3 class="block-b-title">CIA Security Triad Mapped to Four Concentric Levels</h3></div>
+            <div class="block-b-canvas">
+              <svg viewBox="0 0 880 328" role="img" aria-label="CIA security triad connected to four concentric implementation levels from organization to end user">
+                <!-- 1. Background and neutral collector bus FIRST -->
+                <rect x="0" y="0" width="880" height="328" rx="10" fill="var(--svg-bg)" />
+                <path d="M 276 84 L 314 84 L 314 244 L 276 244" fill="none" stroke="var(--svg-border)" stroke-width="2" />
+                <line x1="276" y1="164" x2="352" y2="164" stroke="var(--svg-border)" stroke-width="2.5" />
+
+                <!-- 2. Opaque boxes NEXT (outermost to innermost) -->
+                <rect x="24" y="48" width="252" height="70" rx="10" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
+                <rect x="24" y="129" width="252" height="70" rx="10" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
+                <rect x="24" y="210" width="252" height="70" rx="10" fill="var(--svg-card)" stroke="var(--sage)" stroke-width="2" />
+
+                <rect x="352" y="18" width="504" height="292" rx="14" fill="var(--svg-card)" stroke="var(--svg-border)" stroke-width="2" />
+                <rect x="376" y="78" width="456" height="214" rx="12" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1.6" />
+                <rect x="400" y="138" width="408" height="136" rx="10" fill="var(--svg-card)" stroke="var(--svg-border)" stroke-width="1.6" />
+                <rect x="416" y="198" width="376" height="60" rx="8" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1.6" />
+
+                <!-- 3. Text labels LAST -->
+                <text x="150" y="77" text-anchor="middle" fill="var(--amber)" font-size="13.5" font-weight="700">Confidentiality</text>
+                <text x="150" y="99" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Authorized viewing only</text>
+
+                <text x="150" y="158" text-anchor="middle" fill="var(--cobalt)" font-size="13.5" font-weight="700">Integrity</text>
+                <text x="150" y="180" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Authorized changes only</text>
+
+                <text x="150" y="239" text-anchor="middle" fill="var(--sage)" font-size="13.5" font-weight="700">Availability</text>
+                <text x="150" y="261" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Reachable when needed</text>
+
+                <text x="604" y="42" text-anchor="middle" fill="var(--svg-text)" font-size="13" font-weight="700">1. Organization Level</text>
+                <text x="604" y="61" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Strategy, policies, audit, risk assessment, compliance, recovery</text>
+
+                <text x="604" y="102" text-anchor="middle" fill="var(--svg-text)" font-size="13" font-weight="700">2. Network Level</text>
+                <text x="604" y="121" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Firewall, IDS, proxy / VPN, routers, authentication, encryption</text>
+
+                <text x="604" y="162" text-anchor="middle" fill="var(--svg-text)" font-size="13" font-weight="700">3. Application Level</text>
+                <text x="604" y="181" text-anchor="middle" fill="var(--svg-muted)" font-size="11">User roles &amp; accounts, authentication methods, data encryption</text>
+
+                <text x="604" y="222" text-anchor="middle" fill="var(--svg-text)" font-size="13" font-weight="700">4. End-User Level</text>
+                <text x="604" y="241" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Education, antivirus, authentication, data encryption</text>
+              </svg>
+            </div>
+          </figure>
+
+          <div class="block-a-prose">
+            <h3>Saudi National Cybersecurity Authority (NCA)</h3>
+            <p>Saudi Arabia's <strong>NCA</strong> oversees national cybersecurity through eight core competencies:</p>
+
+            <h4>Strategy &amp; Governance</h4>
+            <ul>
+              <li><strong>National Strategy:</strong> Prepares, oversees, and updates the National Cybersecurity Strategy. For example: setting national defense priorities.</li>
+              <li><strong>Policies &amp; Standards:</strong> Develops, circulates, updates, and monitors compliance with policies, governance, frameworks, standards, and controls. For example: Essential Cybersecurity Controls.</li>
+              <li><strong>Performance Indicators:</strong> Develops metrics and periodic national and sectoral cybersecurity status reports. For example: annual banking readiness scorecards.</li>
+              <li><strong>Incident Response Frameworks:</strong> Establishes, updates, and monitors national incident response frameworks. For example: standard outage-reporting procedures.</li>
+            </ul>
+
+            <h4>Operations &amp; Capability</h4>
+            <ul>
+              <li><strong>Information Sharing:</strong> Regulates and supervises threat-data sharing across Kingdom entities and sectors. For example: early malware alerts for energy firms.</li>
+              <li><strong>Capacity Building:</strong> Builds national talent via training programs, professional frameworks, and standardized tests. For example: cybersecurity bootcamps and licensing exams.</li>
+              <li><strong>Raising Awareness:</strong> Promotes cybersecurity awareness across citizens and organizations. For example: public anti-phishing campaigns.</li>
+              <li><strong>International Representation:</strong> Represents Saudi Arabia in bilateral, regional, and global cyber bodies and tracks commitments. For example: global cyber working groups.</li>
+            </ul>
+          </div>
+
+          <figure class="block-b-figure">
+            <div class="block-b-head"><h3 class="block-b-title">Saudi NCA: Eight Core Competencies</h3></div>
+            <div class="block-b-canvas">
+              <svg viewBox="0 0 880 210" role="img" aria-label="Saudi National Cybersecurity Authority eight competencies divided into Strategy and Governance and Operations and Capability">
+                <!-- 1. Background and boxes FIRST -->
+                <rect x="0" y="0" width="880" height="210" rx="10" fill="var(--svg-bg)" />
+                <rect x="24" y="18" width="406" height="174" rx="10" fill="var(--svg-card)" stroke="var(--teal)" stroke-width="1.8" />
+                <rect x="450" y="18" width="406" height="174" rx="10" fill="var(--svg-card)" stroke="var(--coral)" stroke-width="1.8" />
+
+                <!-- 2. Text labels LAST -->
+                <text x="227" y="46" text-anchor="middle" fill="var(--teal)" font-size="14" font-weight="700">Strategy &amp; Governance (4)</text>
+                <text x="44" y="76" fill="var(--svg-text)" font-size="12">1. National Strategy (prepare, oversee, update)</text>
+                <text x="44" y="104" fill="var(--svg-text)" font-size="12">2. Policies &amp; Standards (frameworks, compliance)</text>
+                <text x="44" y="132" fill="var(--svg-text)" font-size="12">3. Performance Indicators (national/sectoral reports)</text>
+                <text x="44" y="160" fill="var(--svg-text)" font-size="12">4. Incident Response Frameworks (standards &amp; updates)</text>
+
+                <text x="653" y="46" text-anchor="middle" fill="var(--coral)" font-size="14" font-weight="700">Operations &amp; Capability (4)</text>
+                <text x="470" y="76" fill="var(--svg-text)" font-size="12">5. Information Sharing (cross-sector threat data)</text>
+                <text x="470" y="104" fill="var(--svg-text)" font-size="12">6. Capacity Building (training, frameworks &amp; tests)</text>
+                <text x="470" y="132" fill="var(--svg-text)" font-size="12">7. Raising Awareness (public &amp; entity campaigns)</text>
+                <text x="470" y="160" fill="var(--svg-text)" font-size="12">8. International Representation (global cyber bodies)</text>
+              </svg>
+            </div>
+          </figure>
+
+          <div class="block-c">
+            <div class="block-c-bento">
+              <div class="bento-card">
+                <h4>Organization</h4>
+                <p>Strategy, policies, audits, risk, and recovery.</p>
+                <div class="bento-foot">Example: Bank annual security audit.</div>
+              </div>
+              <div class="bento-card">
+                <h4>Network</h4>
+                <p>Firewalls, IDS, VPNs, and routers.</p>
+                <div class="bento-foot">Example: IDS flagging suspicious branch traffic.</div>
+              </div>
+              <div class="bento-card">
+                <h4>Application</h4>
+                <p>User roles, accounts, and data encryption.</p>
+                <div class="bento-foot">Example: App limiting wire-transfer approvals.</div>
+              </div>
+              <div class="bento-card">
+                <h4>End User</h4>
+                <p>Education, logins, encryption, and antivirus.</p>
+                <div class="bento-foot">Example: Antivirus blocking an infected flash drive.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="topic-check" data-correct="1" data-explanation="Integrity ensures data can only be modified by authorized users; altering a medical record breaks Integrity without affecting availability or leaking data.">
+            <div class="quiz-eyebrow">Topic Knowledge Check</div>
+            <p class="quiz-question">An attacker secretly alters a patient's allergy record in a clinic database without publishing it or slowing down the server. Which CIA pillar was violated?</p>
+            <div class="quiz-options">
+              <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>Availability</span></button>
+              <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>Integrity</span></button>
+              <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>Confidentiality</span></button>
+              <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>Compliance</span></button>
+            </div>
+            <div class="quiz-feedback" aria-live="polite"></div>
+          </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- TOPIC 4: Risk Assessment & the 8-Step Process             -->
+        <!-- ========================================================= -->
+        <section id="topic-4" class="topic-section" data-tab-label="Risk Assessment">
+          <div class="topic-head">
+            <h2>4. Risk Assessment &amp; the 8-Step Process</h2>
+          </div>
+          <p class="topic-summary">Risk assessment evaluates internal and external threats to focus spending on the highest payoff.</p>
+
+          <div class="block-a-prose">
+            <h3>Implementing CIA at the Organization Level</h3>
+            <p>Protecting CIA at the organization level requires a <strong>risk-based security strategy</strong> backed by an <strong>active governance process</strong> and a well-defined <strong>disaster-recovery plan</strong>.</p>
+            <p><strong>Risk assessment</strong> evaluates security-related risks to computers and networks from both internal and external threats. It identifies the biggest threats so teams focus spending on the areas of <strong>highest payoff</strong>.</p>
+
+            <h3>Eight-Step General Risk Assessment Process</h3>
+            <ol>
+              <li><strong>Identify IT assets of most concern:</strong> List critical systems. For example: checkout database.</li>
+              <li><strong>Identify loss events or risks/threats:</strong> Catalog what could go wrong. For example: ransomware or data leaks.</li>
+              <li><strong>Assess frequency or likelihood:</strong> Estimate how often each threat might happen. For example: frequent login attacks.</li>
+              <li><strong>Determine impact:</strong> Estimate the damage if each threat occurs. For example: hourly lost sales.</li>
+              <li><strong>Determine mitigations:</strong> List how each threat can be reduced. For example: offline backups.</li>
+              <li><strong>Assess feasibility:</strong> Check whether mitigation options can be implemented practically. For example: staff and hardware fit.</li>
+              <li><strong>Perform cost-benefit analysis:</strong> Ensure security efforts will be cost effective. For example: a $15,000 safeguard preventing a $120,000 loss.</li>
+              <li><strong>Decide on countermeasure:</strong> Choose whether or not to implement each countermeasure. For example: funding backups, skipping costly locks on a low-value page.</li>
+            </ol>
+
+            <div class="anchor-box">
+              <div class="anchor-title">Putting It All Together: Online Bookstore Risk Assessment</div>
+              <p class="anchor-scenario">Map the risk assessment concepts onto one online bookstore:</p>
+              <ul class="anchor-list">
+                <li>Risk-based strategy, active governance, disaster recovery &rarr; <strong>Organization-Level CIA Foundation</strong></li>
+                <li>Customer checkout database and order servers &rarr; <strong>Step 1: IT Assets of Most Concern</strong></li>
+                <li>Ransomware halting sales during peak season &rarr; <strong>Steps 2 to 4: Loss Event, Likelihood &amp; Impact</strong></li>
+                <li>Checking if IT can deploy offline backups &rarr; <strong>Steps 5 to 6: Mitigation &amp; Feasibility</strong></li>
+                <li>Confirming backups cost far less than lost sales &rarr; <strong>Steps 7 to 8: Cost-Benefit &amp; Decision</strong></li>
+              </ul>
+            </div>
+
+            <div class="note-box">
+              <strong>How to Tell Them Apart: Risk Assessment vs. Security Audit.</strong> Risk assessment evaluates internal and external threats across eight steps to choose cost-effective countermeasures. A security audit is an organization-level review checking existing security practices.
+            </div>
+          </div>
+
+          <figure class="block-b-figure">
+            <div class="block-b-head"><h3 class="block-b-title">Eight-Step General Risk Assessment Process (Online Bookstore)</h3></div>
+            <div class="block-b-canvas">
+              <svg viewBox="0 0 880 260" role="img" aria-label="Eight-step general risk assessment process applied to an online bookstore">
+                <!-- 1. Background and connectors FIRST -->
+                <rect x="0" y="0" width="880" height="260" rx="10" fill="var(--svg-bg)" />
+                <line x1="214" y1="68" x2="238" y2="68" stroke="var(--amber)" stroke-width="2.5" />
+                <line x1="428" y1="68" x2="452" y2="68" stroke="var(--amber)" stroke-width="2.5" />
+                <line x1="642" y1="68" x2="666" y2="68" stroke="var(--amber)" stroke-width="2.5" />
+                <line x1="761" y1="110" x2="761" y2="152" stroke="var(--cobalt)" stroke-width="2.5" />
+                <line x1="666" y1="194" x2="642" y2="194" stroke="var(--cobalt)" stroke-width="2.5" />
+                <line x1="452" y1="194" x2="428" y2="194" stroke="var(--cobalt)" stroke-width="2.5" />
+                <line x1="238" y1="194" x2="214" y2="194" stroke="var(--sage)" stroke-width="2.5" />
+
+                <!-- 2. Opaque boxes NEXT -->
+                <rect x="24" y="26" width="190" height="84" rx="9" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
+                <rect x="238" y="26" width="190" height="84" rx="9" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
+                <rect x="452" y="26" width="190" height="84" rx="9" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
+                <rect x="666" y="26" width="190" height="84" rx="9" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
+
+                <rect x="666" y="152" width="190" height="84" rx="9" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
+                <rect x="452" y="152" width="190" height="84" rx="9" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
+                <rect x="238" y="152" width="190" height="84" rx="9" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
+                <rect x="24" y="152" width="190" height="84" rx="9" fill="var(--svg-card)" stroke="var(--sage)" stroke-width="2" />
+
+                <!-- 3. Text labels LAST -->
+                <text x="119" y="55" text-anchor="middle" fill="var(--amber)" font-size="12" font-weight="700">1. Identify Assets</text>
+                <text x="119" y="76" text-anchor="middle" fill="var(--svg-text)" font-size="11">Checkout database</text>
+                <text x="119" y="93" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">&amp; order servers</text>
+
+                <text x="333" y="55" text-anchor="middle" fill="var(--amber)" font-size="12" font-weight="700">2. Identify Loss Events</text>
+                <text x="333" y="76" text-anchor="middle" fill="var(--svg-text)" font-size="11">Ransomware, leaks,</text>
+                <text x="333" y="93" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">or server outages</text>
+
+                <text x="547" y="55" text-anchor="middle" fill="var(--amber)" font-size="12" font-weight="700">3. Assess Frequency</text>
+                <text x="547" y="76" text-anchor="middle" fill="var(--svg-text)" font-size="11">Estimate likelihood</text>
+                <text x="547" y="93" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">of each threat</text>
+
+                <text x="761" y="55" text-anchor="middle" fill="var(--amber)" font-size="12" font-weight="700">4. Determine Impact</text>
+                <text x="761" y="76" text-anchor="middle" fill="var(--svg-text)" font-size="11">Lost sales &amp; damage</text>
+                <text x="761" y="93" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">if threat strikes</text>
+
+                <text x="761" y="181" text-anchor="middle" fill="var(--cobalt)" font-size="12" font-weight="700">5. Plan Mitigations</text>
+                <text x="761" y="202" text-anchor="middle" fill="var(--svg-text)" font-size="11">Backups, encryption,</text>
+                <text x="761" y="219" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">&amp; web firewall</text>
+
+                <text x="547" y="181" text-anchor="middle" fill="var(--cobalt)" font-size="12" font-weight="700">6. Assess Feasibility</text>
+                <text x="547" y="202" text-anchor="middle" fill="var(--svg-text)" font-size="11">Can IT deploy and</text>
+                <text x="547" y="219" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">maintain each fix?</text>
+
+                <text x="333" y="181" text-anchor="middle" fill="var(--cobalt)" font-size="12" font-weight="700">7. Cost-Benefit</text>
+                <text x="333" y="202" text-anchor="middle" fill="var(--svg-text)" font-size="11">Verify efforts are</text>
+                <text x="333" y="219" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">cost effective</text>
+
+                <text x="119" y="181" text-anchor="middle" fill="var(--sage)" font-size="12" font-weight="700">8. Decide Action</text>
+                <text x="119" y="202" text-anchor="middle" fill="var(--svg-text)" font-size="11">Implement control</text>
+                <text x="119" y="219" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">or skip countermeasure</text>
+              </svg>
+            </div>
+          </figure>
+
+          <div class="block-c">
+            <div class="block-c-spectrum">
+              <div class="spectrum-item">
+                <div class="spectrum-top"><h4>High Frequency + High Impact</h4><span class="spectrum-rank">Highest Payoff</span></div>
+                <div class="spectrum-bar-bg"><div class="spectrum-bar-fill" style="width:95%"></div></div>
+                <p>Focus spending here first. Example: frequent attacks on airline logins.</p>
+              </div>
+              <div class="spectrum-item">
+                <div class="spectrum-top"><h4>Low Frequency + High Impact</h4><span class="spectrum-rank">Plan &amp; Backup</span></div>
+                <div class="spectrum-bar-bg"><div class="spectrum-bar-fill" style="width:68%"></div></div>
+                <p>Disaster recovery. Example: data center fire.</p>
+              </div>
+              <div class="spectrum-item">
+                <div class="spectrum-top"><h4>High Frequency + Low Impact</h4><span class="spectrum-rank">Low-Cost Fix</span></div>
+                <div class="spectrum-bar-bg"><div class="spectrum-bar-fill" style="width:42%"></div></div>
+                <p>Use low-cost mitigations. Example: filtering public blog spam.</p>
+              </div>
+              <div class="spectrum-item">
+                <div class="spectrum-top"><h4>Low Frequency + Low Impact</h4><span class="spectrum-rank">Skip Control</span></div>
+                <div class="spectrum-bar-bg"><div class="spectrum-bar-fill" style="width:18%"></div></div>
+                <p>Skip if costs exceed payoff. Example: archived flyer page edits.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="topic-check" data-correct="3" data-explanation="Step 7 (cost-benefit analysis) checks whether a safeguard is cost effective, leading to Step 8 (deciding whether or not to implement a countermeasure).">
+            <div class="quiz-eyebrow">Topic Knowledge Check</div>
+            <p class="quiz-question">A retailer declines a $400,000 security appliance because it only guards a public store-hours page worth $3,000. Which two steps justify this?</p>
+            <div class="quiz-options">
+              <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>Step 1 (Identify assets) and Step 2 (Loss events)</span></button>
+              <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>Step 3 (Assess frequency) and Step 4 (Impact)</span></button>
+              <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>Step 5 (Mitigations) and Step 6 (Feasibility)</span></button>
+              <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>Step 7 (Cost-benefit) and Step 8 (Decide action)</span></button>
+            </div>
+            <div class="quiz-feedback" aria-live="polite"></div>
+          </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- TOPIC 5: Incident Response & Computer Forensics           -->
+        <!-- ========================================================= -->
+        <section id="topic-5" class="topic-section" data-tab-label="Incident Response">
+          <div class="topic-head">
+            <h2>5. Incident Response &amp; Computer Forensics</h2>
+          </div>
+          <p class="topic-summary">A response plan regains technical and emotional control, limits damage, and supports computer forensics.</p>
+
+          <div class="block-a-prose">
+            <h3>Primary Goal of Cyberattack Response</h3>
+            <p>Organizations must prepare for a successful attack that bypasses defenses. The primary goal is strictly to <strong>regain control and limit damage</strong>, not to monitor or catch the intruder. A solid plan keeps responders under <strong>technical and emotional control</strong>.</p>
+
+            <h3>Four Elements of Incident Response</h3>
+            <ol>
+              <li><strong class="term-link" data-accent="amber">Incident Notification:</strong> Defines who to notify and not notify: internal staff (and what each person needs to know), major customers/suppliers (without unnecessarily alarming them), and local authorities or the Federal Bureau of Investigation (FBI).</li>
+              <li><strong class="term-link" data-accent="coral">Protection of Evidence &amp; Activity Logs:</strong> Documents all incident details, capturing system events, specific actions taken (what, when, who), and all external conversations (what, when, who) in a logbook.</li>
+              <li><strong class="term-link" data-accent="teal">Eradication:</strong> Before starting eradication, IT must collect and log all possible criminal evidence and verify that all backups are current, complete, and free of malware.</li>
+              <li><strong class="term-link" data-accent="sage">Incident Follow-Up:</strong> Determines how security was compromised so it does not happen again, and prepares a formal report with a detailed chronology of events and the impact of the incident.</li>
+            </ol>
+
+            <h3>Computer Forensics</h3>
+            <p><strong>Computer forensics</strong> combines <strong>law and computer science</strong> to collect, examine, and preserve data from devices and networks while keeping its integrity intact so it stays <strong>admissible as evidence in court</strong>. Proper handling is key to fighting computer crime in court.</p>
+
+            <div class="anchor-box">
+              <div class="anchor-title">Putting It All Together: Compromised Clinic Server</div>
+              <p class="anchor-scenario">Trace one clinic server through response and forensics:</p>
+              <ul class="anchor-list">
+                <li>Alerting leadership and key partners calmly without alarming them &rarr; <strong class="term-link" data-accent="amber">Incident Notification</strong></li>
+                <li>Logging every event, action, and external call (what, when, who) &rarr; <strong class="term-link" data-accent="coral">Protection of Evidence &amp; Logs</strong></li>
+                <li>Collecting criminal evidence and verifying clean backups first &rarr; <strong class="term-link" data-accent="teal">Eradication</strong></li>
+                <li>Finding how security broke; filing chronology and impact report &rarr; <strong class="term-link" data-accent="sage">Incident Follow-Up</strong></li>
+                <li>Preserving data integrity so evidence holds up in court &rarr; <strong>Computer Forensics</strong></li>
+              </ul>
+            </div>
+
+            <div class="note-box">
+              <strong>How to Tell Them Apart: Incident Response vs. Computer Forensics.</strong> Incident response immediately regains control, limits damage, and restores clean operations. Computer forensics preserves exact digital integrity so collected evidence holds up in court.
+            </div>
+          </div>
+
+          <figure class="block-b-figure">
+            <div class="block-b-head"><h3 class="block-b-title">Four-Part Incident Response &amp; Computer Forensics (Clinic Server)</h3></div>
+            <div class="block-b-canvas">
+              <svg viewBox="0 0 880 246" role="img" aria-label="Four-part incident response pipeline feeding into court-admissible computer forensics">
+                <!-- 1. Background and connectors FIRST -->
+                <rect x="0" y="0" width="880" height="246" rx="10" fill="var(--svg-bg)" />
+                <line x1="120" y1="116" x2="760" y2="116" stroke="var(--svg-border)" stroke-width="2.5" />
+                <line x1="333" y1="168" x2="333" y2="190" stroke="var(--coral)" stroke-width="2" stroke-dasharray="4 3" />
+                <line x1="547" y1="168" x2="547" y2="190" stroke="var(--teal)" stroke-width="2" stroke-dasharray="4 3" />
+
+                <!-- 2. Opaque boxes NEXT -->
+                <rect x="24" y="14" width="832" height="32" rx="8" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1.5" />
+
+                <rect x="24" y="64" width="192" height="104" rx="9" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
+                <rect x="237" y="64" width="192" height="104" rx="9" fill="var(--svg-card)" stroke="var(--coral)" stroke-width="2" />
+                <rect x="451" y="64" width="192" height="104" rx="9" fill="var(--svg-card)" stroke="var(--teal)" stroke-width="2" />
+                <rect x="664" y="64" width="192" height="104" rx="9" fill="var(--svg-card)" stroke="var(--sage)" stroke-width="2" />
+
+                <rect x="24" y="190" width="832" height="40" rx="9" fill="var(--svg-elev)" stroke="var(--cobalt)" stroke-width="1.8" />
+
+                <!-- 3. Text labels LAST -->
+                <text x="440" y="35" text-anchor="middle" fill="var(--svg-text)" font-size="12.5" font-weight="700">Primary Goal: Regain Control &amp; Limit Damage (Technical &amp; Emotional Control)</text>
+
+                <text x="120" y="92" text-anchor="middle" fill="var(--amber)" font-size="12.5" font-weight="700">1. Notification</text>
+                <text x="120" y="116" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Right staff, clients,</text>
+                <text x="120" y="134" text-anchor="middle" fill="var(--svg-muted)" font-size="11">authorities or FBI</text>
+
+                <text x="333" y="92" text-anchor="middle" fill="var(--coral)" font-size="12.5" font-weight="700">2. Evidence &amp; Logs</text>
+                <text x="333" y="116" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Logbook: events, actions,</text>
+                <text x="333" y="134" text-anchor="middle" fill="var(--svg-muted)" font-size="11">calls (what, when, who)</text>
+
+                <text x="547" y="92" text-anchor="middle" fill="var(--teal)" font-size="12.5" font-weight="700">3. Eradication</text>
+                <text x="547" y="116" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Log criminal evidence;</text>
+                <text x="547" y="134" text-anchor="middle" fill="var(--svg-muted)" font-size="11">verify clean backups first</text>
+
+                <text x="760" y="92" text-anchor="middle" fill="var(--sage)" font-size="12.5" font-weight="700">4. Follow-Up</text>
+                <text x="760" y="116" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Find cause; formal report</text>
+                <text x="760" y="134" text-anchor="middle" fill="var(--svg-muted)" font-size="11">with chronology &amp; impact</text>
+
+                <text x="440" y="215" text-anchor="middle" fill="var(--svg-text)" font-size="12" font-weight="700">Computer Forensics (Law + Computer Science): Preserve evidence integrity for court</text>
+              </svg>
+            </div>
+          </figure>
+
+          <div class="block-c">
+            <div class="block-c-track">
+              <div class="track-card">
+                <span class="track-step">Step 1</span>
+                <h4>Notification</h4>
+                <p>Calmly alert key shipping partners.</p>
+              </div>
+              <div class="track-card">
+                <span class="track-step">Step 2</span>
+                <h4>Activity Logs</h4>
+                <p>Log every firewall edit and call.</p>
+              </div>
+              <div class="track-card">
+                <span class="track-step">Step 3</span>
+                <h4>Eradication</h4>
+                <p>Save evidence; verify clean backups.</p>
+              </div>
+              <div class="track-card">
+                <span class="track-step">Step 4</span>
+                <h4>Follow-Up</h4>
+                <p>File chronology and impact report.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="topic-check" data-correct="2" data-explanation="Before eradication starts, IT must collect and log criminal evidence and verify that backups are current, complete, and malware-free.">
+            <div class="quiz-eyebrow">Topic Knowledge Check</div>
+            <p class="quiz-question">After spotting malware on a payroll server, an admin immediately wipes the disk without saving evidence or checking backups. Which phase rule was broken?</p>
+            <div class="quiz-options">
+              <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>Incident Notification</span></button>
+              <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>Incident Follow-Up</span></button>
+              <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>Eradication prerequisites</span></button>
+              <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>Risk feasibility review</span></button>
+            </div>
+            <div class="quiz-feedback" aria-live="polite"></div>
+          </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- CHAPTER CHECKPOINT & MOCK EXAM                            -->
+        <!-- ========================================================= -->
+        <section id="chapter-checkpoint" class="checkpoint" data-tab-label="Checkpoint">
+          <div class="checkpoint-head">
+            <div>
+              <h2>Chapter Checkpoint &amp; Mock Exam</h2>
+              <p>Use Practice Mode for instant explanations (with Retry on any question), or switch to Mock Exam Mode to test yourself under exam conditions and get scored at the end.</p>
+            </div>
+            <div class="mode-switch" role="group" aria-label="Checkpoint mode">
+              <button type="button" class="mode-btn is-active" data-mode="practice" aria-pressed="true">Practice Mode</button>
+              <button type="button" class="mode-btn" data-mode="mock" aria-pressed="false">Mock Exam</button>
+            </div>
+          </div>
+          <div class="checkpoint-body"></div>
+          <script type="application/json" class="checkpoint-data">
+{
+  "questions": [
+    {
+      "scenario": "A logistics company tightens network restrictions so heavily that traveling managers cannot open delivery schedules from client sites.",
+      "question": "Which cybersecurity trade-off best describes this problem?",
+      "options": [
+        "Cost vs. Protection, because remote login software exceeds IT budgets.",
+        "Accessibility vs. Control, because tight access rules block legitimate work.",
+        "Risk vs. Performance, because encryption slows down local server disks.",
+        "Security vs. Usability, because managers forget complex password rules."
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Accessibility vs. Control occurs when tight access controls limit productivity or block legitimate data access."
+    },
+    {
+      "scenario": "Analysts discover attackers exploiting a newly found bug in commercial accounting software before the vendor knows the flaw exists.",
+      "question": "What type of attack is occurring?",
+      "options": [
+        "A blended threat combining spam and phishing emails.",
+        "A security audit checking vendor policy compliance.",
+        "A distributed denial-of-service flood from hijacked home computers.",
+        "A zero-day attack exploiting an unknown, unpatched flaw."
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "A zero-day attack takes place before developers or the security community become aware of and repair a vulnerability."
+    },
+    {
+      "scenario": "An intruder breaks into a biotech startup's servers specifically to copy secret formula designs for a rival manufacturer.",
+      "question": "Which perpetrator classification best fits this individual?",
+      "options": [
+        "Industrial spy, who captures trade secrets for unfair advantage.",
+        "Hacktivist, who attacks systems to promote a political ideology.",
+        "Cyberterrorist, who destroys national infrastructure and utilities.",
+        "Cracker, who primarily vandalizes and corrupts random websites."
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "An industrial spy captures trade secrets to gain an unfair competitive advantage."
+    },
+    {
+      "scenario": "A marketing firm wants its bulk promotional emails to comply with the Controlling the Assault of Non-Solicited Pornography and Marketing (CAN-SPAM) Act.",
+      "question": "Which three requirements must every promotional email include?",
+      "options": [
+        "A CAPTCHA puzzle, an encrypted attachment, and a phone hotline.",
+        "Prior court approval, a corporate seal, and a daily sending limit.",
+        "A real return address, an ad or solicitation label, and an opt-out option.",
+        "An antivirus scan report, a digital signature, and a password reset link."
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "The CAN-SPAM Act allows commercial bulk email only with a real return address, a label identifying it as an ad or solicitation, and an opt-out mechanism."
+    },
+    {
+      "scenario": "An enterprise IT team deploys a firewall, an Intrusion Detection System (IDS), and a Virtual Private Network (VPN) to protect perimeter traffic.",
+      "question": "At which concentric CIA implementation level do these controls operate?",
+      "options": [
+        "Organization level, alongside disaster recovery and security policies.",
+        "Network level, guarding communications flowing between connected systems.",
+        "Application level, managing software user roles and individual accounts.",
+        "End-user level, combining workstation antivirus and security education."
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Firewalls, Intrusion Detection Systems (IDS), routers, and proxy servers or VPNs protect systems at the Network level of the CIA model."
+    },
+    {
+      "scenario": "Saudi Arabia's National Cybersecurity Authority (NCA) establishes a secure channel so energy firms and banks can exchange active cyber threat alerts.",
+      "question": "Which NCA competency does this represent?",
+      "options": [
+        "Information Sharing, regulating cybersecurity data exchange across sectors.",
+        "International Representation, managing bilateral and global commitments.",
+        "Capacity Building, designing training programs and professional exams.",
+        "Performance Indicators, publishing periodic national readiness reports."
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "The NCA's Information Sharing competency regulates and supervises sharing cybersecurity information and data across entities and sectors in the Kingdom."
+    },
+    {
+      "scenario": "During a general risk assessment, a team has listed mitigation options (Step 5) and checked whether staff can technically deploy them (Step 6).",
+      "question": "What must the team perform next in Step 7?",
+      "options": [
+        "Identify the set of IT assets of most concern to the firm.",
+        "Estimate the frequency or likelihood of each potential threat.",
+        "Compile a formal post-incident report with a full chronology.",
+        "Perform a cost-benefit analysis to ensure cost-effective controls."
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "Step 7 of the general risk assessment process is performing a cost-benefit analysis before deciding in Step 8 whether to implement a countermeasure."
+    },
+    {
+      "scenario": "A firm detects an active intruder inside its order server and debates watching quietly to identify them versus cutting off access immediately.",
+      "question": "What must the organization's primary incident response goal be?",
+      "options": [
+        "Monitor the intruder silently until police obtain a warrant.",
+        "Erase the server disk immediately before recording activity logs.",
+        "Regain control and limit damage rather than trying to catch them.",
+        "Publish full technical vulnerability details online immediately."
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "In a security incident, the primary goal must be to regain control and limit damage, not to monitor or attempt to catch the intruder."
+    }
+  ]
+}
+          </script>
+        </section>
+
+        <nav class="chapter-footer-nav" aria-label="Chapter navigation">
+          <div><a class="btn" href="index.html">&larr; Back to Course Map</a></div>
+          <div>
+            <button id="mark-complete-btn" class="btn" type="button">Mark Chapter Complete</button>
+          </div>
+          <div><a class="btn btn-primary" href="chapter-04.html">Chapter 4: Privacy &rarr;</a></div>
+        </nav>
+      </div>
+    </main>
+  </div>
+
+  <!-- Floating Frosted-Glass Bottom Pill Dock -->
+  <nav id="floating-dock" class="floating-dock" aria-label="Topic navigation">
+    <button id="pane-prev" class="dock-btn" type="button">&larr; Previous</button>
+    <div id="dock-dots" class="dock-dots"></div>
+    <button id="pane-next" class="dock-btn is-primary" type="button">Next &rarr;</button>
+  </nav>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

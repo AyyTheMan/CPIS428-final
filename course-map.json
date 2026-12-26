@@ -1,0 +1,245 @@
+{
+  "courseTitle": "Professional Computing Issues (Final)",
+  "courseCode": "CPIS 428",
+  "courseSlug": "cpis428-final",
+  "description": "Plain-English study lessons, synced visual diagrams, quick references, and chapter mock exams for CPIS 428 Final Exam chapters (Chapters 3 to 10, Lectures 6 to 13).",
+  "chapters": [
+    {
+      "id": "ch03",
+      "number": "3",
+      "file": "chapter-03.html",
+      "title": "Cyberattacks and Cybersecurity",
+      "lecture": "Lecture 6",
+      "summary": "Ethical security trade-offs, why incidents happen, perpetrator and exploit types, Saudi NCA duties, the CIA triad, 8-step risk assessment, incident response, and computer forensics.",
+      "sources": [
+        {
+          "file": "_extracted/chapter-03-cyberattacks-and-cybersecurity.txt",
+          "slides": "1-26 (Lecture 6)"
+        }
+      ],
+      "concepts": [
+        "IT Security Ethical Questions",
+        "Cybersecurity Trade-offs (Security vs. Usability, Cost vs. Protection, Risk vs. Performance, Accessibility vs. Control)",
+        "Prevalence of Computer Incidents & BYOD",
+        "Exploit & Zero-Day Attack",
+        "Perpetrators of Computer Crime (Black Hat Hacker, Cracker, Malicious Insider, Industrial Spy, Cybercriminal, Hacktivist, Cyberterrorist)",
+        "Types of Exploits (Ransomware, Virus, Worm, Trojan Horse, Logic Bomb, Blended Threat, Spam, CAN-SPAM Act, CAPTCHA, DDoS, Rootkit, APT, Phishing, Cyberespionage, Cyberterrorism, DHS, US-CERT)",
+        "Saudi National Cybersecurity Authority (NCA) Competencies",
+        "CIA Security Triad & 4 Implementation Levels (Organization, Network, Application, End User)",
+        "Risk Assessment & 8-Step General Risk Assessment Process",
+        "Incident Response, Notification, Evidence & Activity Logs, Eradication, Follow-Up",
+        "Computer Forensics"
+      ],
+      "pastExamMatches": [],
+      "built": true,
+      "alreadyTaught": "Strictly Lecture 6 concepts: IT security ethical questions & 4 trade-offs, incident prevalence/BYOD, Exploit & Zero-Day Attack, 7 perpetrators, malware/network/national exploits (ransomware, virus, worm, Trojan/logic bomb, blended threat, rootkit, spam/CAN-SPAM/CAPTCHA, DDoS, APT, phishing, cyberespionage, cyberterrorism, DHS/US-CERT), CIA triad & 4 nested levels (Organization, Network, Application, End User), Saudi NCA 8 competencies, 8-step risk assessment, 4-part incident response (regain control & limit damage first; notification, evidence/activity logs, eradication & clean backups, follow-up report) & computer forensics. Anchors: University Student Portal, Infected Office Workstation, Checking Grades on University Portal, Online Bookstore Risk Assessment, Compromised Clinic Server.",
+      "studyMinutes": 30
+    },
+    {
+      "id": "ch04",
+      "number": "4",
+      "file": "chapter-04.html",
+      "title": "Privacy",
+      "lecture": "Lecture 7",
+      "summary": "Right of privacy and information privacy, Saudi NDMO 10 principles and PDPL, EU GDPR, consumer profiling, electronic discovery, workplace monitoring, and advanced surveillance.",
+      "sources": [
+        {
+          "file": "_extracted/chapter-04-privacy.txt",
+          "slides": "1-18 (Lecture 7)"
+        }
+      ],
+      "concepts": [
+        "Personal Data Categories Organizations Collect",
+        "Right of Privacy & Information Privacy",
+        "1977 Privacy Protection Study Commission Warning",
+        "Saudi NDMO Personal Data Protection Policy (10 Principles)",
+        "Saudi Personal Data Protection Law (PDPL) Scope & Objectives",
+        "EU General Data Protection Regulation (GDPR)",
+        "Consumer Profiling (Voluntary Methods, Cookies, Tracking Software, Data Breach, Identity Theft)",
+        "Electronic Discovery (e-Discovery), ESI, and Predictive Coding",
+        "Workplace Monitoring Ethics & Safeguards",
+        "Advanced Surveillance Technology (Camera Surveillance, Vehicle EDR, Stalking Apps)"
+      ],
+      "pastExamMatches": [],
+      "built": true,
+      "alreadyTaught": "Strictly Lecture 7 concepts: 10 personal data categories, Right of Privacy vs Information Privacy (Communications + Data), 1977 Privacy Protection Study Commission warning, SDAIA/NDMO 10 principles, Saudi PDPL (180-day entry, 7 data types, 3 objectives), EU GDPR (2016, global compliance for EU citizens' data), Consumer Profiling (voluntary methods, cookies, tracking software, sold without permission, data breach, identity theft), E-Discovery/ESI/Predictive Coding (criminal and civil actions), Workplace Monitoring (informed or not, protect assets/productivity, erode trust/surveillance culture, personal boundaries, secure storage, anonymization, privacy laws & ethical guidelines), Advanced Surveillance (Camera surveillance, Vehicle EDR, Stalking Apps). Anchors: Personal Bank Loan, Riyadh E-Commerce App, Retail Pharmacy Loyalty Program, 200-Person Software Support Desk, Commuter's Evening Drive Home.",
+      "studyMinutes": 26
+    },
+    {
+      "id": "ch05",
+      "number": "5",
+      "file": "chapter-05.html",
+      "title": "Freedom of Expression",
+      "lecture": "Lecture 8",
+      "summary": "Saudi Anti-Cybercrime Law articles, UDHR, ECHR Article 10, US First Amendment limits, Miller obscenity test, Qadhf and defamation, online anonymity and doxing, hate speech, and pornography laws.",
+      "sources": [
+        {
+          "file": "_extracted/chapter-05-freedom-of-expression.txt",
+          "slides": "1-23 (Lecture 8)"
+        }
+      ],
+      "concepts": [
+        "Online Reputation Management & Freedom of Expression",
+        "Saudi Anti-Cybercrime Law (Articles 3, 6, and 7)",
+        "European Convention on Human Rights (Article 10)",
+        "Universal Declaration of Human Rights (UDHR) & ICCPR",
+        "US First Amendment Protections & Unprotected Speech",
+        "Obscene Speech & Miller v. California 3-Part Test",
+        "Qadhf, Insult, and Saudi Jurisdiction (Sharia Courts vs. Ministry of Media)",
+        "Defamation (Slander vs. Libel) & Amani Al-Ajlan vs. Fahd Case",
+        "Anonymity on the Internet, Subpoenas, Doxing, and Anonymous Remailers",
+        "Hate Speech in Europe, Egypt (Art. 176), Bahrain (Art. 172), and the US (Free Market of Ideas & 1994 Rwanda)",
+        "Pornography in the US, Workplace Policies, Child Pornography, Sexting, and KSA Article 6 Clause 3"
+      ],
+      "pastExamMatches": [],
+      "built": true,
+      "alreadyTaught": "Strictly Lecture 8 concepts: Online reputation management ethical questions, Saudi Anti-Cybercrime Law (Art. 3 Cl. 4-5: 1 yr/500k SAR; Art. 6 Cl. 1-4: 5 yrs/3M SAR; Art. 7 Cl. 1: 10 yrs/5M SAR), ECHR Art. 10, UDHR & ICCPR, US First Amendment (protected & unprotected speech), Obscene speech & Miller v. California 3-part test + local vs. national standards, Saudi Qadhf (80 lashes), Accusation & Insult (Ta'zir) + Dr. Al-Amri jurisdiction (Sharia courts vs. Ministry of Media vs. Anti-Cybercrime courts), Amani Al-Ajlan vs. Fahd case, Defamation (Slander vs. Libel), Online anonymity/subpoenas/doxing/anonymous remailers, Hate speech in Europe, Egypt (Art. 176), Bahrain (Art. 172), and US (First Amendment vs. specific threats/harassment, foreign jurisdiction, Nahmod free market of ideas vs. 1994 Rwanda genocide), Pornography in US (workplace purveyor liability & 2 company steps, child pornography federal offense & technician reporting, sexting) and KSA (Art. 6 Cl. 3 & National Forum).",
+      "studyMinutes": 27
+    },
+    {
+      "id": "ch06",
+      "number": "6",
+      "file": "chapter-06.html",
+      "title": "Intellectual Property",
+      "lecture": "Lecture 9",
+      "summary": "Copyright and fair use, GATT/WTO/TRIPS/WIPO, SAIP protection durations, patents and cross-licensing, trade secrets, plagiarism, reverse engineering, open-source code, competitive intelligence, and trademarks.",
+      "sources": [
+        {
+          "file": "_extracted/chapter-06-intellectual-property.txt",
+          "slides": "1-33 (Lecture 9)"
+        }
+      ],
+      "concepts": [
+        "Intellectual Property Pillars (Copyright, Patent, Trade Secrets)",
+        "Copyright, Infringement, Title 17 Eligibility, Fair Use 4 Factors, Software Copyright & Mino vs. Tetris",
+        "International IP Treaties (GATT, WTO, TRIPS, WIPO Copyright Treaty 1996)",
+        "Saudi Authority for Intellectual Property (SAIP) Protection Durations & Patent Conditions/Exclusions",
+        "Patents, Prior Art, Infringement Damages, Software Patents, KAU Patents, Cross-Licensing Agreements",
+        "Trade Secrets (5 Qualities, Advantages, Employee Threats, NDA & Noncompete)",
+        "Plagiarism & School Anti-Plagiarism Actions",
+        "Reverse Engineering (Interoperability & Security vs. License Restrictions)",
+        "Open-Source Code & Developer Motivations",
+        "Competitive Intelligence vs. Industrial Espionage & Manager's Ethical Checklist",
+        "Trademark Infringement & Nominative Fair Use"
+      ],
+      "pastExamMatches": [],
+      "built": true,
+      "alreadyTaught": "Strictly Lecture 9 concepts: IP works of the mind (Copyright, Patent, Trade Secret) & Apple vs. Samsung, Copyright/infringement/Title 17, Fair Use 4 factors, Software copyright (striking resemblance) & Mino vs. Tetris, software IP debate (mental steps vs. copyright expression vs. patent process; Google vs. Oracle), GATT/WTO/TRIPS (Copyright/Patent/Trade Secret key terms) & WIPO Copyright Treaty 1996, SAIP 6 protection durations, USPTO patents/prior art/independent creation/US exclusions, SAIP patent conditions (3) & exclusions (5), KAU patents (580 patents, 3% commercialized, 2011-2021 US grants), 3x infringement damages, software patents & cross-licensing (Samsung/Google/Cisco vs. small firms), Trade secrets (5 qualities, 3 advantages, employee threat, in-house controls, NDA vs. noncompete), Plagiarism & 5 school actions, Reverse engineering (license bans vs. court-favored interoperability & bug/security detection), Open-source code & 5 developer motivations, Competitive intelligence vs. industrial espionage, 4 CI sources & 11-point Manager's Ethical CI Checklist (UTSA, DTSA, EEA), Trademarks (renewable forever) & Nominative Fair Use 3-part defense.",
+      "studyMinutes": 30
+    },
+    {
+      "id": "ch07",
+      "number": "7",
+      "file": "chapter-07.html",
+      "title": "Ethical Decisions in Software Development",
+      "lecture": "Lecture 10",
+      "summary": "Software quality and defects, product liability (strict liability, negligence, warranty), methodologies and testing, CMMI 5 maturity levels, safety-critical systems, ARO/SLE/ALE risk management, and ISO 9001/FMEA.",
+      "sources": [
+        {
+          "file": "_extracted/chapter-07-ethical-decisions-in-software-development.txt",
+          "slides": "1-28 (Lecture 10)"
+        }
+      ],
+      "concepts": [
+        "Software Quality, Defects, Quality Management, Deliverables & Causes of Poor Quality",
+        "Business Information Systems & Decision Support Systems (DSS)",
+        "Software Product Liability (Strict Liability & 3 Defenses, Negligence & Contributory Negligence, Warranty & Breach of Warranty)",
+        "Software Development Methodologies & Components",
+        "Cost of Removing Defects Early (100x) & Quality Assurance (QA)",
+        "Software Testing Types (Dynamic Black-Box/White-Box, Static, Unit, Integration, System, User Acceptance)",
+        "CMMI-DEV 5 Maturity Levels (Initial, Managed, Defined, Quantitatively Managed, Optimizing)",
+        "Safety-Critical Systems, System Safety Engineer, Reliability & System-Human Interface",
+        "Quantitative Risk Management (ARO x SLE = ALE), Residual Risk & 5 Risk Strategies",
+        "Quality Management Standards (ISO 9001, FMEA, Failure Mode) & Manager's Quality Checklist"
+      ],
+      "pastExamMatches": [],
+      "built": true,
+      "alreadyTaught": "Strictly Lecture 10 concepts: Software quality, defects, quality management & deliverables, causes of poor quality & avoiding first release, business information systems & DSS, software product liability (strict liability + 3 defenses, negligence & contributory negligence, warranty & breach of warranty, misrepresentation), 5 quality strategies, software development methodology (Activities -> Responsibilities, Techniques, Quality guidelines), 100x cheaper early defect removal & QA, software testing (Static vs. Dynamic [Black-box, White-box], Unit, Integration, System, User acceptance), CMMI-DEV 5 maturity levels (Initial, Managed, Defined, Quantitatively Managed, Optimizing), safety-critical systems (3 extra requirements, system safety engineer, formal risk analysis, reliability, system-human interface), quantitative risk math (ARO x SLE = ALE), residual risk & 5 risk strategies (Acceptance, Avoidance, Mitigation, Redundancy/RAID, Transference), ISO 9001 (5-year updates, external assessor), FMEA & failure mode, and 11-item Manager's Quality Checklist.",
+      "studyMinutes": 29
+    },
+    {
+      "id": "ch08",
+      "number": "8",
+      "file": "chapter-08.html",
+      "title": "The Impact of Information Technology on Society",
+      "lecture": "Lecture 11",
+      "summary": "GDP per capita and labor productivity drivers, AI, machine learning, robotics, and NLP, US healthcare spending, EMR/EHR/PHR/HIE records, CDS and CPOE, and telehealth/telemedicine ethics.",
+      "sources": [
+        {
+          "file": "_extracted/chapter-08-impact-of-it-on-society.txt",
+          "slides": "1-19 (Lecture 11)"
+        }
+      ],
+      "concepts": [
+        "GDP per Capita, National GDP & Standard of Living",
+        "Labor Productivity, Innovation, Fundamental Drivers & Factors Affecting National Productivity",
+        "Artificial Intelligence & AI Systems",
+        "Machine Learning (Model, Parameters, Learner)",
+        "Robotics & Natural Language Processing (NLP)",
+        "U.S. Healthcare Spending Trends, Causes & Cost Control",
+        "Computerized Patient Records (EMR, EHR, PHR, HIE) & Stakeholder Benefits",
+        "Clinical Decision Support (CDS) & Computerized Provider Order Entry (CPOE)",
+        "Telehealth, Telemedicine (Store-and-Forward, Live, Remote Monitoring) & Legal/Ethical Questions"
+      ],
+      "pastExamMatches": [],
+      "built": true,
+      "alreadyTaught": "Strictly Lecture 11 concepts: GDP per capita, national GDP, standard of living & business cycles, labor productivity (real output/labor hour, modern management + automation) & innovation, 2 fundamental productivity drivers (reduce input vs. increase output value), 6 national productivity factors, AI vs. AI systems, Machine Learning (Model, Parameters, Learner loop), Robotics & NLP, U.S. healthcare spending ($3.2T / 17.8% GDP in 2015, 5.6%/yr growth +1.2pp over GDP, 19.9% GDP by 2025; 3 causes + medical tech; 2 cost-control actions), EMR/EHR/PHR/HIE & Provider/Patient/Insurer benefits, CDS & CPOE, Telehealth vs. Telemedicine (Store-and-forward, Live, Remote/home monitoring) & 4 legal/ethical questions.",
+      "studyMinutes": 27
+    },
+    {
+      "id": "ch09",
+      "number": "9",
+      "file": "chapter-09.html",
+      "title": "Social Media",
+      "lecture": "Lecture 12",
+      "summary": "Social media platforms and global usage stats, organic/viral/paid/earned marketing, hiring and customer service, social shopping, cyberabuse/cyberbullying/cyberstalking, inappropriate content, and employee social media policies.",
+      "sources": [
+        {
+          "file": "_extracted/chapter-09-social-media.txt",
+          "slides": "1-20 (Lecture 12)"
+        }
+      ],
+      "concepts": [
+        "Social Media Features, Types & Social Networking Platforms",
+        "Global Social Media Usage & Top Platforms (MAUs & Feb 2025 Overview)",
+        "Social Network Marketing (Objectives, Advantages, Organic & Viral Marketing)",
+        "Paid Media Marketing (CPM vs. Cost Per Click) & Earned Media",
+        "Social Media in Hiring, Customer Service & Social Shopping Platforms",
+        "Cyberabuse, Cyberbullying, Cyberstalking & Prevention Tips",
+        "Uploading Inappropriate Material, Terms of Use & Revenge Porn",
+        "Employee Participation on Social Media, First Amendment Limits & Social Media Policies",
+        "Driving Accident Risk & Self-Image Manipulation"
+      ],
+      "pastExamMatches": [],
+      "built": true,
+      "alreadyTaught": "Strictly Lecture 12 concepts: Social media definition, 8 features, 7 types, social networking platform, Top 10 global MAUs & Oct 2023 context, Feb 2025 Global Overview (5.24B identities, +0.5% QoQ/+4.1% YoY, 2h 21m/day, 6.8 platforms/mo, 63.9% pop, 86.6% 18+, 94.2% Internet, 45.4% F/54.6% M), Social network marketing (37% discovery, 2 objectives, $16B->$31B->$207.1B spend, 2 advantages), Organic & Viral marketing, Paid media (CPM vs. CPC), Earned media & Google ranking, Hiring screening (4 rejection triggers), Customer service monitoring, Social shopping platforms (revenue & 5 examples), Cyberabuse/Cyberbullying/Cyberstalking & 8 prevention tips, Inappropriate content/terms of use/revenge porn, Employee social media (U.S. First Amendment vs. private employers, ~18% firings, social media policy), 8x driving accident risk & self-image manipulation.",
+      "studyMinutes": 27
+    },
+    {
+      "id": "ch10",
+      "number": "10",
+      "file": "chapter-10.html",
+      "title": "Ethics of IT Organizations",
+      "lecture": "Lecture 13",
+      "summary": "Contingent workers, employee leasing, PEOs, gig economy, and manager checklist; outsourcing and offshore outsourcing strategies; whistle-blowing steps; and green computing with EPEAT.",
+      "sources": [
+        {
+          "file": "_extracted/chapter-10-ethics-of-it-organizations.txt",
+          "slides": "1-17 (Lecture 13)"
+        }
+      ],
+      "concepts": [
+        "Contingent Work, Temporary Staffing Firms, Employee Leasing, Coemployment & PEOs",
+        "Gig Economy, Independent Contractors & Employee vs. Employer Drivers",
+        "Manager's Checklist for Contingent Workers",
+        "Outsourcing, Offshore Outsourcing, Pros/Cons & 5 Success Strategies",
+        "Whistle-Blowing, Lack of Comprehensive Federal Protection & 8 Action Steps",
+        "Green Computing, Hazardous E-Waste Materials, 3 Goals & EPEAT (51 Criteria; Gold, Silver, Bronze)"
+      ],
+      "pastExamMatches": [],
+      "built": true,
+      "alreadyTaught": "Strictly Lecture 13 concepts: Contingent work & fluctuating IT staffing, Temporary staffing firms, Employee leasing & Coemployment, PEOs, Gig economy & Independent contractors, 3 Employee vs. 3 Employer drivers, 9-item Manager's Contingent Worker Checklist, Outsourcing & Offshore outsourcing (pros, cons, 5 success strategies), Whistle-blowing (personal knowledge, no comprehensive federal anti-retaliation law, legal counsel & 8 ordered steps), Green computing (7 hazardous e-waste materials: beryllium, cadmium, lead, mercury, BFRs, selenium, PVC; 3 goals) & EPEAT (51 criteria; Gold, Silver, Bronze).",
+      "studyMinutes": 24
+    }
+  ]
+}
