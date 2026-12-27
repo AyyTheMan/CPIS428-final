@@ -22,10 +22,10 @@
         </div>
         <div class="chapter-eyebrow">
           <span class="tag tag-cobalt">Chapter 7</span>
-          <span class="tag">~29 min study</span>
+          <span class="tag">~35 min study</span>
         </div>
         <h1>Ethical Decisions in Software Development</h1>
-        <p class="chapter-overview">Software makers routinely weigh schedules, costs, and reliability. This chapter covers software quality, product liability, development methodologies, Quality Assurance (QA), testing methods, Capability Maturity Model Integration (CMMI), safety-critical systems, quantitative risk management, International Organization for Standardization (ISO) 9001, and Failure Mode and Effects Analysis (FMEA).</p>
+        <p class="chapter-overview">Software controls payrolls, medical devices, brakes, and aircraft navigation, turning schedule and budget shortcuts into ethical risks. This chapter explains software quality, product liability laws, structured development methodologies, maturity models, safety-critical engineering, quantitative risk management, and international quality standards.</p>
       </header>
 
       <div class="topic-tabbar-wrap">
@@ -36,588 +36,130 @@
       </div>
 
       <div class="sheet-body">
-
-        <!-- ============================================================
-             TOPIC 1: QUALITY & LIABILITY
-        ============================================================ -->
-        <section id="topic-1" class="topic-section" data-tab-label="Quality &amp; Liability">
+        <!-- TOPIC 1 -->
+        <section id="topic-1" class="topic-section" data-tab-label="1. Quality &amp; Law">
           <div class="topic-head">
             <h2>1. Software Quality and Product Liability</h2>
           </div>
-          <p class="topic-summary">High-quality software meets user needs safely and reliably, whereas poor quality under release pressure disrupts business systems and triggers product liability claims.</p>
+          <p class="topic-summary">Quality software meets user needs safely and reliably, whereas defective releases expose vendors to lawsuits under four legal claims.</p>
 
           <div class="block-a-prose">
-            <p>Five core terms define how software quality is built and judged:</p>
+            <p>Software manufacturers constantly balance project schedules, budgets, and reliability. Cutting quality to ship early harms users and raises an ethical dilemma for executives deciding how much effort to invest in dependable systems.</p>
 
-            <h4>Core Software Quality Terms</h4>
+            <h4>Five Core Software Quality Terms</h4>
+            <p>Professionals rely on five core terms to separate user satisfaction and hidden bugs from management routines and project outputs.</p>
             <ul>
-              <li><strong>High-quality software systems:</strong> easy to learn and use, fast and efficient, meet users' needs, and operate safely and reliably with minimal downtime. For example: a clinic scheduler staying online during shifts.</li>
-              <li><strong>Software defect:</strong> any unremoved error that could cause software to fail users' needs. For example: a rounding bug miscalculating invoices.</li>
-              <li><strong>Software quality:</strong> the degree to which a software product meets users' needs. For example: payroll software computing exact deductions.</li>
-              <li><strong>Quality management:</strong> defining, measuring, and refining product and process quality. For example: tracking defect counts after reviews.</li>
-              <li><strong>Deliverables:</strong> products of the development process, such as statements of requirements and flowcharts. For example: signed requirements before coding.</li>
+              <li><strong>High-quality software systems:</strong> are easy to learn and use, run quickly and efficiently, meet user needs, and operate safely and reliably with minimal downtime. For example, a hospital portal that stays online cleanly during peak shifts.</li>
+              <li><strong>Software defect:</strong> is any error that, if not removed, could cause a system to fail to meet its users' needs. For example, a payroll bug that miscalculates overtime pay.</li>
+              <li><strong>Software quality:</strong> is the degree to which a software product meets its users' needs. For example, a simple tax app that produces accurate returns every filing season.</li>
+              <li><strong>Quality management:</strong> defines, measures, and refines the quality of both products and the development process. For example, tracking bug rates each cycle to strengthen design reviews.</li>
+              <li><strong>Deliverables:</strong> are concrete products of the development process, such as statements of requirements and flowcharts. For example, an approved design diagram handed to programmers before coding.</li>
             </ul>
 
-            <h4>Causes of Poor Quality Software</h4>
+            <h4>Causes of Poor Quality and First-Release Risks</h4>
+            <p>Defects persist because weak engineering habits combine with intense commercial pressure to ship ahead of rivals.</p>
             <ul>
-              <li><strong>Skill and time gaps:</strong> many developers do not know how to design quality in, or do not take time to do so. Teams must follow software engineering principles, learn from mistakes, understand the operating environment, and design systems immune to human error. For example: rejecting mistyped dates.</li>
-              <li><strong>Extreme time-to-market pressure:</strong> shipping pressure cuts quality time and resources. Consequently, many organizations avoid buying a major product's first release or ban it from critical systems because version one often holds many defects. For example: banks waiting for version 2.0.</li>
+              <li><strong>Lack of design discipline or time:</strong> many developers do not know how to design quality into software or fail to take the time. Teams must follow engineering principles, learn from mistakes, understand the operating environment, and build systems immune to human error.</li>
+              <li><strong>Extreme time-to-market pressure:</strong> companies racing to ship often slash the time and budget reserved for quality checks. For example, skipping final error verification to launch before a trade show.</li>
+              <li><strong>Avoiding first releases:</strong> because consistent quality is rare, many organizations avoid buying the first release of major software or ban it from critical systems, expecting numerous early defects.</li>
             </ul>
 
-            <h4>Business Information Systems and Executive Ethics</h4>
-            <p>A <strong class="term-link" data-accent="teal">business information system</strong> combines hardware, software, databases, networks, people, and procedures to collect and process data and disseminate output. Common types capture business transactions, control industrial or consumer products, or act as a <strong>Decision Support System (DSS)</strong> to improve decisions. Mismanaged software causes missed deadlines, higher costs, and low quality, forcing executives to weigh ethically how much money and effort to invest in quality.</p>
-
-            <h4>Software Product Liability</h4>
-            <p><strong>Product liability</strong> holds manufacturers, sellers, lessors, and others liable for injuries caused by defective products. The <strong>defendant</strong> is anyone in the line of distribution; the <strong>plaintiff</strong> is any foreseeable user or victim. Claims use strict liability, negligence, breach of warranty, or misrepresentation:</p>
+            <h4>Business Information Systems and Decision Support Systems</h4>
+            <p>A <strong>business information system</strong> is a set of interrelated components (hardware, software, databases, networks, people, and procedures) that collects and processes data and disseminates output. Mismanaged software inside these systems causes missed deadlines, higher costs, and low-quality products.</p>
             <ul>
-              <li><strong class="term-link" data-accent="coral">Strict liability:</strong> defendant is liable regardless of negligence or intent; plaintiff proves only a defective or unreasonably dangerous product caused injury. Three defenses apply: <strong>doctrine of supervening event</strong>, <strong>government contractor defense</strong>, and <strong>expired statute of limitations</strong>. For example: faulty controller code injuring an operator.</li>
-              <li><strong class="term-link" data-accent="amber">Negligence and contributory negligence:</strong> negligence is failing to act as a reasonable person would (or doing what one would not). <strong>Contributory negligence</strong> means plaintiffs' own actions contributed to their injuries. For example: ignoring repeated brake alerts.</li>
-              <li><strong class="term-link" data-accent="cobalt">Warranty and breach of warranty:</strong> a warranty assures buyers or lessees of quality standards; breach of warranty lets them sue if terms fail. Winning requires a valid unfulfilled contract and is hard to prove because suppliers draft warranties to limit liability. For example: suing over missed uptime terms.</li>
+              <li><strong>Transaction processing:</strong> captures and records everyday business transactions accurately. For example, a retail checkout system logging sales and receipts.</li>
+              <li><strong>Operational control:</strong> controls industrial processes and consumer products in real time. For example, embedded software guiding factory robotics or washing machines.</li>
+              <li><strong>Decision support system (DSS):</strong> helps managers analyze data to improve decision making. For example, a logistics dashboard forecasting warehouse shortages before restocking.</li>
             </ul>
 
-            <div class="anchor-box">
-              <div class="anchor-title">Putting It All Together: Rushing a Warehouse Inventory System</div>
-              <ul class="anchor-list">
-                <li>Skipped flowcharts, rushed ship date, buyers avoiding version 1.0 &rarr; <strong>Poor quality causes</strong></li>
-                <li>Recording orders, controlling conveyors, running a DSS &rarr; <strong class="term-link" data-accent="teal">Business info system</strong></li>
-                <li>Robot injures worker regardless of intent &rarr; <strong class="term-link" data-accent="coral">Strict liability</strong> (3 defenses)</li>
-                <li>Careless coding; worker ignored warnings &rarr; <strong class="term-link" data-accent="amber">Negligence &amp; contributory</strong></li>
-                <li>Buyer sues over unfulfilled supplier contract &rarr; <strong class="term-link" data-accent="cobalt">Breach of warranty</strong></li>
-              </ul>
-            </div>
+            <h3>Software Product Liability</h3>
+            <p><strong>Product liability</strong> holds manufacturers, sellers, <strong>lessors</strong> (companies leasing software), and others legally responsible for injuries caused by defective products. In court, the <strong>defendant</strong> can be anyone in the <strong>line of distribution</strong> (manufacturers, wholesalers, retailers, or lessors), and the <strong>plaintiff</strong> can be any foreseeable user or victim harmed by the software.</p>
+
+            <h4>Four Legal Bases for Liability Claims</h4>
+            <p>Injured users can sue software suppliers under four distinct legal theories. Each theory focuses on a different issue: the defect itself, developer conduct, written contract promises, or misleading sales claims.</p>
+            <ul>
+              <li><strong class="term-link" data-accent="coral">Strict liability:</strong> holds the defendant responsible for injury regardless of negligence or intent; the plaintiff only proves the software was defective or unreasonably dangerous and caused the injury. For example, a patient harmed by a faulty radiation-therapy dose need not prove programmer carelessness.</li>
+              <li><strong class="term-link" data-accent="amber">Negligence:</strong> is failing to do what a reasonable person would do, or doing what a reasonable person would not do. Courts also check <strong>contributory negligence</strong>, where the plaintiff's own actions helped cause the injury. For example, skipping brake-software tests is negligence, while ignoring dashboard warnings for months suggests contributory negligence.</li>
+              <li><strong class="term-link" data-accent="cobalt">Warranty and breach of warranty:</strong> a <strong>warranty</strong> assures buyers or <strong>lessees</strong> (customers leasing software) that a product meets quality standards, and a <strong>breach of warranty</strong> lets them sue if it falls short. Winning requires an unfulfilled valid contract, which is hard to prove because suppliers draft warranties to limit liability. For example, a clinic suing after a leased scheduling app breaks a written contract guarantee.</li>
+              <li><strong class="term-link" data-accent="teal">Misrepresentation:</strong> occurs when a supplier makes false or misleading claims about what software can safely do, and a buyer suffers harm relying on them. For example, claiming an accounting tool passed compliance audits that never occurred.</li>
+            </ul>
+
+            <h4>Three Defenses Against Strict Liability</h4>
+            <p>Courts recognize three legal defenses that can protect defendants facing a strict liability claim.</p>
+            <ul>
+              <li><strong>Doctrine of supervening event:</strong> argues that an unexpected outside event after the software left the maker's control actually caused the harm. For example, a buyer's technician alters the code without permission and introduces the bug.</li>
+              <li><strong>Government contractor defense:</strong> protects a maker that built the software strictly to exact specifications required by a government agency. For example, a defense vendor coding flight alerts mandated word-for-word by government engineers.</li>
+              <li><strong>Expired statute of limitations:</strong> means the legal time window to file a lawsuit has already passed. For example, suing eight years after an injury when local law sets a three-year limit.</li>
+            </ul>
 
             <div class="note-box">
-              <strong>How to Tell Them Apart: Strict Liability vs. Negligence vs. Breach of Warranty.</strong> Strict liability needs only a harmful defect; negligence requires unreasonable carelessness; breach of warranty needs a valid unfulfilled contract drafted by the supplier.
+              <strong>How to Tell Them Apart: Strict Liability vs. Negligence vs. Breach of Warranty.</strong> Strict liability checks only whether the software was defective and caused harm. Negligence evaluates whether the developer acted carelessly, whereas breach of warranty requires a broken promise inside a valid contract.
+            </div>
+
+            <div class="anchor-box">
+              <div class="anchor-title">Putting It All Together: A Faulty Pharmacy Dosing App</div>
+              <p class="anchor-scenario">Hold one hospital pharmacy software failure constant to compare all four liability claims:</p>
+              <ul class="anchor-list">
+                <li>A dosing bug injures a patient, who proves only the defect and resulting harm &rarr; <strong class="term-link" data-accent="coral">Strict liability</strong></li>
+                <li>Auditors find the maker skipped basic error checks any reasonable developer would run &rarr; <strong class="term-link" data-accent="amber">Negligence</strong></li>
+                <li>The hospital sues because the app broke written accuracy terms in its signed purchase contract &rarr; <strong class="term-link" data-accent="cobalt">Breach of warranty</strong></li>
+                <li>Brochures falsely claimed the app was certified for children when it was never tested for pediatrics &rarr; <strong class="term-link" data-accent="teal">Misrepresentation</strong></li>
+              </ul>
             </div>
           </div>
 
           <figure class="block-b-figure">
-            <div class="block-b-head"><h3 class="block-b-title">From Rushed Quality to Product Liability (Warehouse System)</h3></div>
+            <div class="block-b-head"><h3 class="block-b-title">Four Product Liability Claims: Faulty Pharmacy Dosing App</h3></div>
             <div class="block-b-canvas">
-              <svg viewBox="0 0 880 315" role="img" aria-label="Flow from software quality cuts on a warehouse business information system to strict liability, negligence, and breach of warranty claims">
+              <svg viewBox="0 0 880 315" role="img" aria-label="Diagram applying four product liability claims to a faulty pharmacy dosing app between plaintiff and defendant">
                 <!-- 1. Background and connectors FIRST -->
-                <rect x="0" y="0" width="880" height="315" rx="12" fill="var(--svg-bg)" />
-                <line x1="258" y1="74" x2="314" y2="74" stroke="var(--teal)" stroke-width="2.2" />
-                <line x1="566" y1="74" x2="622" y2="74" stroke="var(--svg-border)" stroke-width="2.2" />
-                <line x1="440" y1="126" x2="440" y2="150" stroke="var(--svg-border)" stroke-width="2" />
-                <line x1="156" y1="150" x2="724" y2="150" stroke="var(--svg-border)" stroke-width="2" />
-                <line x1="156" y1="150" x2="156" y2="172" stroke="var(--coral)" stroke-width="2.2" />
-                <line x1="440" y1="150" x2="440" y2="172" stroke="var(--amber)" stroke-width="2.2" />
-                <line x1="724" y1="150" x2="724" y2="172" stroke="var(--cobalt)" stroke-width="2.2" />
+                <rect x="0" y="0" width="880" height="315" rx="10" fill="var(--svg-bg)" />
+                <line x1="440" y1="74" x2="440" y2="100" stroke="var(--svg-border)" stroke-width="2" />
+                <line x1="115" y1="100" x2="765" y2="100" stroke="var(--svg-border)" stroke-width="2" />
+                <line x1="115" y1="100" x2="115" y2="122" stroke="var(--coral)" stroke-width="2.5" />
+                <line x1="332" y1="100" x2="332" y2="122" stroke="var(--amber)" stroke-width="2.5" />
+                <line x1="548" y1="100" x2="548" y2="122" stroke="var(--cobalt)" stroke-width="2.5" />
+                <line x1="765" y1="100" x2="765" y2="122" stroke="var(--teal)" stroke-width="2.5" />
 
                 <!-- 2. Opaque boxes NEXT -->
-                <rect x="24" y="22" width="234" height="104" rx="10" fill="var(--svg-card)" stroke="var(--svg-border)" stroke-width="1.8" />
-                <rect x="314" y="22" width="252" height="104" rx="10" fill="var(--svg-card)" stroke="var(--teal)" stroke-width="2" />
-                <rect x="622" y="22" width="234" height="104" rx="10" fill="var(--svg-card)" stroke="var(--svg-border)" stroke-width="1.8" />
-                <rect x="24" y="172" width="264" height="102" rx="10" fill="var(--svg-card)" stroke="var(--coral)" stroke-width="2" />
-                <rect x="308" y="172" width="264" height="102" rx="10" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
-                <rect x="592" y="172" width="264" height="102" rx="10" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
-                <rect x="24" y="284" width="832" height="22" rx="6" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1" />
+                <rect x="140" y="16" width="600" height="58" rx="10" fill="var(--svg-card)" stroke="var(--svg-border)" stroke-width="1.8" />
+                <rect x="20" y="122" width="190" height="174" rx="10" fill="var(--svg-card)" stroke="var(--coral)" stroke-width="2" />
+                <rect x="237" y="122" width="190" height="174" rx="10" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
+                <rect x="453" y="122" width="190" height="174" rx="10" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
+                <rect x="670" y="122" width="190" height="174" rx="10" fill="var(--svg-card)" stroke="var(--teal)" stroke-width="2" />
 
                 <!-- 3. Text labels LAST -->
-                <text x="141" y="47" text-anchor="middle" fill="var(--svg-text)" font-size="13" font-weight="700">Causes of Poor Quality</text>
-                <text x="141" y="69" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Skipped flowcharts &amp; cuts</text>
-                <text x="141" y="88" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Rushed warehouse launch</text>
-                <text x="141" y="107" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Firms avoid 1st release</text>
+                <text x="440" y="40" text-anchor="middle" fill="var(--svg-text)" font-size="14" font-weight="700">Scenario: Faulty Pharmacy Dosing App Causes Harm</text>
+                <text x="440" y="60" text-anchor="middle" fill="var(--svg-muted)" font-size="12">Plaintiff: Foreseeable User/Victim  |  Defendant: Distribution Chain</text>
 
-                <text x="440" y="47" text-anchor="middle" fill="var(--teal)" font-size="13" font-weight="700">Business Info System</text>
-                <text x="440" y="69" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Orders + conveyor controls</text>
-                <text x="440" y="88" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Decision Support (DSS)</text>
-                <text x="440" y="107" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Executive quality trade-off</text>
+                <text x="115" y="148" text-anchor="middle" fill="var(--coral)" font-size="13.5" font-weight="700">Strict Liability</text>
+                <text x="115" y="172" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Prove defect + harm</text>
+                <text x="115" y="190" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Dosing bug injures patient</text>
+                <text x="115" y="218" text-anchor="middle" fill="var(--svg-text)" font-size="10.5" font-weight="600">3 Defenses:</text>
+                <text x="115" y="236" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">Supervening event</text>
+                <text x="115" y="253" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">Government contractor</text>
+                <text x="115" y="270" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">Expired statute of limitations</text>
 
-                <text x="739" y="47" text-anchor="middle" fill="var(--svg-text)" font-size="13" font-weight="700">Liability Parties</text>
-                <text x="739" y="69" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Defendant: Distribution line</text>
-                <text x="739" y="88" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Plaintiff: Foreseeable victim</text>
-                <text x="739" y="107" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">+ Misrepresentation claim</text>
+                <text x="332" y="148" text-anchor="middle" fill="var(--amber)" font-size="13.5" font-weight="700">Negligence</text>
+                <text x="332" y="172" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Unreasonable carelessness</text>
+                <text x="332" y="194" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Maker skipped basic</text>
+                <text x="332" y="211" text-anchor="middle" fill="var(--svg-muted)" font-size="11">dosing error checks</text>
+                <text x="332" y="244" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">Also weigh plaintiff's</text>
+                <text x="332" y="261" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">contributory negligence</text>
 
-                <text x="156" y="197" text-anchor="middle" fill="var(--coral)" font-size="13" font-weight="700">Strict Liability</text>
-                <text x="156" y="218" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Robot injury (no intent)</text>
-                <text x="156" y="239" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Defenses: Supervening event,</text>
-                <text x="156" y="256" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Gov. contractor, Expired limit</text>
+                <text x="548" y="148" text-anchor="middle" fill="var(--cobalt)" font-size="13.5" font-weight="700">Breach of Warranty</text>
+                <text x="548" y="172" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Unfulfilled contract promise</text>
+                <text x="548" y="194" text-anchor="middle" fill="var(--svg-muted)" font-size="11">App broke signed accuracy</text>
+                <text x="548" y="211" text-anchor="middle" fill="var(--svg-muted)" font-size="11">guarantee for hospital</text>
+                <text x="548" y="244" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">Hard to prove: suppliers</text>
+                <text x="548" y="261" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">limit warranty liability</text>
 
-                <text x="440" y="197" text-anchor="middle" fill="var(--amber)" font-size="13" font-weight="700">Negligence</text>
-                <text x="440" y="218" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Careless coding; unreasonable</text>
-                <text x="440" y="239" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Contributory: Worker ignored</text>
-                <text x="440" y="256" text-anchor="middle" fill="var(--svg-muted)" font-size="11">repeated safety warnings</text>
-
-                <text x="724" y="197" text-anchor="middle" fill="var(--cobalt)" font-size="13" font-weight="700">Breach of Warranty</text>
-                <text x="724" y="218" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Unfulfilled supplier contract</text>
-                <text x="724" y="239" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Hard to prove: supplier</text>
-                <text x="724" y="256" text-anchor="middle" fill="var(--svg-muted)" font-size="11">drafts terms to limit liability</text>
-
-                <text x="440" y="299" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Defect: any unremoved error that could cause software to fail users' needs.</text>
-              </svg>
-            </div>
-          </figure>
-
-          <div class="block-c">
-            <div class="block-c-versus">
-              <div class="versus-pair">
-                <div class="versus-card">
-                  <h4>Strict Liability</h4>
-                  <p>Harmful defect alone suffices. Fresh: faulty airbag code injuring a passenger.</p>
-                </div>
-                <span class="versus-badge">VS</span>
-                <div class="versus-card">
-                  <h4>Negligence</h4>
-                  <p>Unreasonable carelessness. Fresh: shipping pharmacy code without dose checks.</p>
-                </div>
-              </div>
-              <div class="versus-pair">
-                <div class="versus-card">
-                  <h4>Breach of Warranty</h4>
-                  <p>Unfulfilled contract promise. Fresh: hotel kiosk failing guaranteed billing terms.</p>
-                </div>
-                <span class="versus-badge">VS</span>
-                <div class="versus-card">
-                  <h4>Contributory Negligence</h4>
-                  <p>Plaintiff adds to injury. Fresh: operator disabling safety locks despite alerts.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="topic-check" data-correct="1" data-explanation="Strict liability requires proving only that the software was defective or unreasonably dangerous and caused the injury, regardless of negligence or intent.">
-            <div class="quiz-eyebrow">Topic Knowledge Check</div>
-            <p class="quiz-question">A defective automated parking gate damages a shopper's car despite no harmful intent. Which claim requires proving only that the defect caused the harm?</p>
-            <div class="quiz-options">
-              <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>Breach of warranty requiring a signed contract.</span></button>
-              <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>Strict liability regardless of negligence or intent.</span></button>
-              <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>Contributory negligence caused by the shopper.</span></button>
-              <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>Government contractor defense shielding sellers.</span></button>
-            </div>
-            <div class="quiz-feedback" aria-live="polite"></div>
-          </div>
-        </section>
-
-        <!-- ============================================================
-             TOPIC 2: METHODS & TESTING
-        ============================================================ -->
-        <section id="topic-2" class="topic-section" data-tab-label="Methods &amp; Testing">
-          <div class="topic-head">
-            <h2>2. Development Methodologies and Software Testing</h2>
-          </div>
-          <p class="topic-summary">Proven methodologies, stage-by-stage Quality Assurance (QA), early defect removal, and six testing types cut errors and reduce negligence exposure.</p>
-
-          <div class="block-a-prose">
-            <p>Five strategies build quality software: methodologies, Capability Maturity Model Integration (CMMI), safety-critical techniques, risk management, and quality standards.</p>
-
-            <h4>Methodologies, QA, and Early Defect Costs</h4>
-            <ul>
-              <li><strong>Software development methodology:</strong> a standard, proven work process enabling controlled progress (such as waterfall or agile). Its <strong>Activities</strong> define <strong>Responsibilities</strong>, <strong>Techniques</strong>, and <strong>Quality guidelines</strong>. It protects makers from liability by reducing errors and making negligence harder to prove. For example: mandatory sprint design reviews.</li>
-              <li><strong>Early defect removal cost:</strong> fixing a defect early costs up to <strong>100 times less</strong> than fixing it after customer distribution, saving money, boosting quality, and preventing liability suits. For example: catching a login bug in requirements.</li>
-              <li><strong class="term-link" data-accent="sage">Quality Assurance (QA):</strong> methods within the development process designed to guarantee reliable operation, applied at each stage. For example: stage-gate reliability checks.</li>
-            </ul>
-
-            <h4>Testing Approaches (Static vs. Dynamic)</h4>
-            <ul>
-              <li><strong class="term-link" data-accent="teal">Static testing:</strong> testing software without executing code. For example: manual seat-cap code and design inspections.</li>
-              <li><strong class="term-link" data-accent="cobalt">Dynamic testing:</strong> entering test data and comparing actual versus expected results:
-                <ul>
-                  <li><strong>Black-box testing:</strong> tests expected input/output behavior without knowing internal code structure. For example: testing a grade calculator with sample scores.</li>
-                  <li><strong>White-box testing:</strong> knows internal workings and tests all possible code logic paths. For example: exercising every branch of a prerequisite check.</li>
-                </ul>
-              </li>
-            </ul>
-
-            <h4>Four-Stage Testing Pipeline</h4>
-            <ol>
-              <li><strong>Unit testing:</strong> testing individual code components (subroutines, modules, programs). For example: verifying one tuition calculator module.</li>
-              <li><strong class="term-link" data-accent="amber">Integration testing:</strong> combining units into a subsystem to verify linkages among subsystems work. For example: checking enrollment updates inside billing.</li>
-              <li><strong>System testing:</strong> combining subsystems to test the entire system as a complete entity. For example: full end-to-end registration runs.</li>
-              <li><strong class="term-link" data-accent="coral">User acceptance testing:</strong> trained end users independently verify the system works as expected. For example: registrars testing real add/drop flows.</li>
-            </ol>
-
-            <div class="anchor-box">
-              <div class="anchor-title">Putting It All Together: A University Registration Portal</div>
-              <ul class="anchor-list">
-                <li>Activities defining responsibilities, techniques, quality guidelines &rarr; <strong>Methodology</strong></li>
-                <li>Stage-by-stage checks saving up to 100x on early fixes &rarr; <strong class="term-link" data-accent="sage">QA</strong></li>
-                <li>Reviewing seat-cap rules without running code &rarr; <strong class="term-link" data-accent="teal">Static testing</strong></li>
-                <li>Running input/output tests (black-box) and all branches (white-box) &rarr; <strong class="term-link" data-accent="cobalt">Dynamic testing</strong></li>
-                <li>Tuition unit check, then enrollment-to-billing subsystem links &rarr; <strong class="term-link" data-accent="amber">Integration testing</strong></li>
-                <li>Full portal test (system), then trained registrars verify &rarr; <strong class="term-link" data-accent="coral">User acceptance</strong></li>
-              </ul>
-            </div>
-
-            <div class="note-box">
-              <strong>How to Tell Them Apart: Static vs. Black-Box vs. White-Box.</strong> Static testing never runs code; black-box runs code ignoring internal logic; white-box runs code across all internal logic paths.
-            </div>
-          </div>
-
-          <figure class="block-b-figure">
-            <div class="block-b-head"><h3 class="block-b-title">Methodology Structure &amp; Testing Pipeline (Registration Portal)</h3></div>
-            <div class="block-b-canvas">
-              <svg viewBox="0 0 880 312" role="img" aria-label="Software development methodology components feeding QA and the six software testing types on a registration portal">
-                <!-- 1. Background, outer containers, and connectors FIRST -->
-                <rect x="0" y="0" width="880" height="312" rx="12" fill="var(--svg-bg)" />
-                <rect x="24" y="14" width="832" height="122" rx="10" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1.2" />
-                <rect x="34" y="22" width="438" height="106" rx="9" fill="var(--svg-bg)" stroke="var(--svg-border)" stroke-width="1.2" />
-                <line x1="253" y1="64" x2="253" y2="80" stroke="var(--svg-border)" stroke-width="2" />
-                <line x1="112" y1="80" x2="394" y2="80" stroke="var(--svg-border)" stroke-width="2" />
-                <line x1="112" y1="80" x2="112" y2="88" stroke="var(--svg-border)" stroke-width="2" />
-                <line x1="253" y1="80" x2="253" y2="88" stroke="var(--svg-border)" stroke-width="2" />
-                <line x1="394" y1="80" x2="394" y2="88" stroke="var(--svg-border)" stroke-width="2" />
-                <line x1="472" y1="75" x2="520" y2="75" stroke="var(--sage)" stroke-width="2.2" />
-                <line x1="226" y1="240" x2="262" y2="240" stroke="var(--svg-border)" stroke-width="2" />
-                <line x1="448" y1="240" x2="484" y2="240" stroke="var(--amber)" stroke-width="2" />
-                <line x1="654" y1="240" x2="684" y2="240" stroke="var(--coral)" stroke-width="2" />
-
-                <!-- 2. Opaque boxes NEXT -->
-                <rect x="133" y="28" width="240" height="36" rx="8" fill="var(--svg-card)" stroke="var(--svg-border)" stroke-width="1.8" />
-                <rect x="44" y="88" width="136" height="32" rx="7" fill="var(--svg-card)" stroke="var(--svg-border)" stroke-width="1.5" />
-                <rect x="192" y="88" width="122" height="32" rx="7" fill="var(--svg-card)" stroke="var(--svg-border)" stroke-width="1.5" />
-                <rect x="326" y="88" width="136" height="32" rx="7" fill="var(--svg-card)" stroke="var(--svg-border)" stroke-width="1.5" />
-                <rect x="520" y="26" width="320" height="98" rx="10" fill="var(--svg-card)" stroke="var(--sage)" stroke-width="2" />
-
-                <rect x="24" y="150" width="388" height="44" rx="8" fill="var(--svg-card)" stroke="var(--teal)" stroke-width="2" />
-                <rect x="428" y="150" width="428" height="44" rx="8" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
-
-                <rect x="24" y="206" width="202" height="68" rx="9" fill="var(--svg-card)" stroke="var(--svg-border)" stroke-width="1.8" />
-                <rect x="262" y="206" width="186" height="68" rx="9" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
-                <rect x="484" y="206" width="170" height="68" rx="9" fill="var(--svg-card)" stroke="var(--svg-border)" stroke-width="1.8" />
-                <rect x="684" y="206" width="172" height="68" rx="9" fill="var(--svg-card)" stroke="var(--coral)" stroke-width="2" />
-                <rect x="24" y="282" width="832" height="22" rx="6" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1" />
-
-                <!-- 3. Text labels LAST -->
-                <text x="253" y="51" text-anchor="middle" fill="var(--svg-text)" font-size="13" font-weight="700">Activities (Waterfall / Agile)</text>
-                <text x="112" y="108" text-anchor="middle" fill="var(--svg-text)" font-size="11.5" font-weight="600">Responsibilities</text>
-                <text x="253" y="108" text-anchor="middle" fill="var(--svg-text)" font-size="11.5" font-weight="600">Techniques</text>
-                <text x="394" y="108" text-anchor="middle" fill="var(--svg-text)" font-size="11.5" font-weight="600">Quality Guidelines</text>
-
-                <text x="680" y="51" text-anchor="middle" fill="var(--sage)" font-size="13" font-weight="700">Quality Assurance (QA) at Every Stage</text>
-                <text x="680" y="73" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Early defect fix: up to 100x less cost</text>
-                <text x="680" y="94" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Cuts errors &amp; makes negligence harder to prove</text>
-
-                <text x="218" y="177" text-anchor="middle" fill="var(--teal)" font-size="11.5" font-weight="700">Static: Seat-cap inspection (no execution)</text>
-                <text x="642" y="177" text-anchor="middle" fill="var(--cobalt)" font-size="11.5" font-weight="700">Dynamic: Black-Box (inputs/outputs) &amp; White-Box (paths)</text>
-
-                <text x="125" y="232" text-anchor="middle" fill="var(--svg-text)" font-size="12.5" font-weight="700">1. Unit Testing</text>
-                <text x="125" y="253" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Tuition module alone</text>
-
-                <text x="355" y="232" text-anchor="middle" fill="var(--amber)" font-size="12.5" font-weight="700">2. Integration</text>
-                <text x="355" y="253" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Enrollment-billing links</text>
-
-                <text x="569" y="232" text-anchor="middle" fill="var(--svg-text)" font-size="12.5" font-weight="700">3. System</text>
-                <text x="569" y="253" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Full portal end-to-end</text>
-
-                <text x="770" y="232" text-anchor="middle" fill="var(--coral)" font-size="12.5" font-weight="700">4. User Acceptance</text>
-                <text x="770" y="253" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Registrars verify flows</text>
-
-                <text x="440" y="297" text-anchor="middle" fill="var(--svg-muted)" font-size="11">QA runs at every stage so inherent defects never reach customers.</text>
-              </svg>
-            </div>
-          </figure>
-
-          <div class="block-c">
-            <div class="block-c-track">
-              <div class="track-card">
-                <span class="track-step">Step 1</span>
-                <h4>Static Testing</h4>
-                <p>Inspects code without running it. Fresh: reading banking transfer rules on screen.</p>
-              </div>
-              <div class="track-card">
-                <span class="track-step">Step 2</span>
-                <h4>Unit Testing</h4>
-                <p>Verifies one module alone. Fresh: testing an interest-rate function.</p>
-              </div>
-              <div class="track-card">
-                <span class="track-step">Step 3</span>
-                <h4>Integration</h4>
-                <p>Checks subsystem linkages. Fresh: linking card auth to ledger updates.</p>
-              </div>
-              <div class="track-card">
-                <span class="track-step">Step 4</span>
-                <h4>System Testing</h4>
-                <p>Tests complete entity. Fresh: full mobile banking run.</p>
-              </div>
-              <div class="track-card">
-                <span class="track-step">Step 5</span>
-                <h4>User Acceptance</h4>
-                <p>End users verify expectations. Fresh: tellers validating live screens.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="topic-check" data-correct="2" data-explanation="White-box testing is dynamic testing where the tester knows the code's internal workings and tests all possible logic paths.">
-            <div class="quiz-eyebrow">Topic Knowledge Check</div>
-            <p class="quiz-question">An engineer reads a loan-approval function's source code and runs inputs through every if/else branch. Which testing method is this?</p>
-            <div class="quiz-options">
-              <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>Black-box testing without viewing internal code.</span></button>
-              <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>Static testing performed without running code.</span></button>
-              <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>White-box testing covering all internal logic paths.</span></button>
-              <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>User acceptance testing by trained loan officers.</span></button>
-            </div>
-            <div class="quiz-feedback" aria-live="polite"></div>
-          </div>
-        </section>
-
-        <!-- ============================================================
-             TOPIC 3: CMMI MATURITY
-        ============================================================ -->
-        <section id="topic-3" class="topic-section" data-tab-label="CMMI Maturity">
-          <div class="topic-head">
-            <h2>3. Capability Maturity Model Integration (CMMI)</h2>
-          </div>
-          <p class="topic-summary">Capability Maturity Model Integration (CMMI) collects proven best practices to assess, improve, and demonstrate software process maturity across five levels.</p>
-
-          <div class="block-a-prose">
-            <h4>CMMI Foundations</h4>
-            <ul>
-              <li><strong>CMMI models:</strong> collections of best practices that help organizations improve processes. For example: structured engineering review gates.</li>
-              <li><strong>Best practice:</strong> a method consistently showing results superior to other means. For example: peer inspections catching defects early.</li>
-              <li><strong>CMMI-Development (CMMI-DEV):</strong> assesses and improves software development processes across five levels, letting an organization track, evaluate, and demonstrate progress over the years. For example: proving a jump from Level 2 to Level 4.</li>
-            </ul>
-
-            <h4>Five CMMI-DEV Maturity Levels</h4>
-            <ol>
-              <li><strong class="term-link" data-accent="coral">Level 1 - Initial:</strong> unpredictable, poorly controlled, and reactive processes. For example: improvising fixes after outages.</li>
-              <li><strong class="term-link" data-accent="amber">Level 2 - Managed:</strong> planned, documented, performed, monitored, and controlled at the project level; often reactive. For example: each product team keeping its own schedule.</li>
-              <li><strong class="term-link" data-accent="cobalt">Level 3 - Defined:</strong> well characterized and understood; standards, procedures, and tools defined at the organizational level; proactive. For example: one company-wide engineering handbook.</li>
-              <li><strong class="term-link" data-accent="teal">Level 4 - Quantitatively Managed:</strong> processes controlled using statistical and quantitative techniques. For example: control charts governing defect density.</li>
-              <li><strong class="term-link" data-accent="sage">Level 5 - Optimizing:</strong> continual performance improvement through incremental and innovative technological improvements. For example: piloting automated defect prevention tools.</li>
-            </ol>
-
-            <div class="anchor-box">
-              <div class="anchor-title">Putting It All Together: A FinTech Studio Climbing CMMI-DEV</div>
-              <ul class="anchor-list">
-                <li>Year 1: chaotic, reactive firefighting &rarr; <strong class="term-link" data-accent="coral">Level 1 - Initial</strong></li>
-                <li>Year 2: planned per project, often reactive &rarr; <strong class="term-link" data-accent="amber">Level 2 - Managed</strong></li>
-                <li>Year 3: proactive company-wide standards &rarr; <strong class="term-link" data-accent="cobalt">Level 3 - Defined</strong></li>
-                <li>Year 4: statistical quality control metrics &rarr; <strong class="term-link" data-accent="teal">Level 4 - Quantitatively Managed</strong></li>
-                <li>Year 5: continual incremental and innovative upgrades &rarr; <strong class="term-link" data-accent="sage">Level 5 - Optimizing</strong></li>
-              </ul>
-            </div>
-
-            <div class="note-box">
-              <strong>How to Tell Them Apart: Level 2 (Managed) vs. Level 3 (Defined).</strong> Level 2 operates at the project level and is often reactive; Level 3 defines standards, procedures, and tools organization-wide and is proactive.
-            </div>
-          </div>
-
-          <figure class="block-b-figure">
-            <div class="block-b-head"><h3 class="block-b-title">CMMI-DEV Five-Level Maturity Staircase (FinTech Studio)</h3></div>
-            <div class="block-b-canvas">
-              <svg viewBox="0 0 880 315" role="img" aria-label="Five ascending CMMI-DEV maturity staircase levels from Initial to Optimizing for a FinTech studio">
-                <!-- 1. Background and connectors FIRST -->
-                <rect x="0" y="0" width="880" height="315" rx="12" fill="var(--svg-bg)" />
-                <polyline points="108,214 274,170 440,126 606,82 772,38" fill="none" stroke="var(--svg-border)" stroke-width="2" stroke-dasharray="5 4" />
-
-                <!-- 2. Opaque boxes NEXT -->
-                <rect x="24" y="214" width="156" height="84" rx="9" fill="var(--svg-card)" stroke="var(--coral)" stroke-width="2" />
-                <rect x="192" y="170" width="156" height="128" rx="9" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
-                <rect x="360" y="126" width="156" height="172" rx="9" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
-                <rect x="528" y="82" width="156" height="216" rx="9" fill="var(--svg-card)" stroke="var(--teal)" stroke-width="2" />
-                <rect x="696" y="38" width="160" height="260" rx="9" fill="var(--svg-card)" stroke="var(--sage)" stroke-width="2" />
-                <rect x="24" y="14" width="444" height="32" rx="16" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1.2" />
-
-                <!-- 3. Text labels LAST -->
-                <text x="246" y="34" text-anchor="middle" fill="var(--svg-text)" font-size="12.5" font-weight="700">CMMI-DEV: Track, Evaluate &amp; Demonstrate Progress</text>
-
-                <text x="102" y="236" text-anchor="middle" fill="var(--coral)" font-size="12" font-weight="700">1. Initial (Year 1)</text>
-                <text x="102" y="256" text-anchor="middle" fill="var(--svg-text)" font-size="11">Unpredictable, reactive</text>
-                <text x="102" y="274" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">FinTech studio release</text>
-                <text x="102" y="289" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">firefighting</text>
-
-                <text x="270" y="193" text-anchor="middle" fill="var(--amber)" font-size="12" font-weight="700">2. Managed (Year 2)</text>
-                <text x="270" y="216" text-anchor="middle" fill="var(--svg-text)" font-size="11">Planned &amp; controlled</text>
-                <text x="270" y="233" text-anchor="middle" fill="var(--svg-text)" font-size="11" font-weight="600">at project level</text>
-                <text x="270" y="255" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">Per-team schedules;</text>
-                <text x="270" y="272" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">often reactive</text>
-
-                <text x="438" y="150" text-anchor="middle" fill="var(--cobalt)" font-size="12" font-weight="700">3. Defined (Year 3)</text>
-                <text x="438" y="174" text-anchor="middle" fill="var(--svg-text)" font-size="11">Well characterized</text>
-                <text x="438" y="191" text-anchor="middle" fill="var(--svg-text)" font-size="11">&amp; understood</text>
-                <text x="438" y="215" text-anchor="middle" fill="var(--svg-text)" font-size="11" font-weight="600">Company-wide</text>
-                <text x="438" y="232" text-anchor="middle" fill="var(--svg-text)" font-size="11">standards &amp; tools</text>
-                <text x="438" y="258" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">Proactive playbook</text>
-
-                <text x="606" y="106" text-anchor="middle" fill="var(--teal)" font-size="12" font-weight="700">4. Quantitatively</text>
-                <text x="606" y="122" text-anchor="middle" fill="var(--teal)" font-size="12" font-weight="700">Managed (Year 4)</text>
-                <text x="606" y="152" text-anchor="middle" fill="var(--svg-text)" font-size="11">Processes controlled</text>
-                <text x="606" y="170" text-anchor="middle" fill="var(--svg-text)" font-size="11">using statistical &amp;</text>
-                <text x="606" y="188" text-anchor="middle" fill="var(--svg-text)" font-size="11">quantitative methods</text>
-                <text x="606" y="216" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">FinTech quality metrics</text>
-
-                <text x="776" y="62" text-anchor="middle" fill="var(--sage)" font-size="12" font-weight="700">5. Optimizing (Year 5)</text>
-                <text x="776" y="92" text-anchor="middle" fill="var(--svg-text)" font-size="11">Continual process</text>
-                <text x="776" y="110" text-anchor="middle" fill="var(--svg-text)" font-size="11">improvement via</text>
-                <text x="776" y="132" text-anchor="middle" fill="var(--svg-text)" font-size="11" font-weight="600">incremental &amp;</text>
-                <text x="776" y="149" text-anchor="middle" fill="var(--svg-text)" font-size="11" font-weight="600">innovative upgrades</text>
-                <text x="776" y="178" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">Piloting automated</text>
-                <text x="776" y="194" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">defect-prevention tools</text>
-              </svg>
-            </div>
-          </figure>
-
-          <div class="block-c">
-            <div class="block-c-spectrum">
-              <div class="spectrum-item">
-                <div class="spectrum-top">
-                  <h4>Level 1: Initial</h4>
-                  <span class="spectrum-rank">Ad Hoc</span>
-                </div>
-                <div class="spectrum-bar-bg"><div class="spectrum-bar-fill" style="width:20%"></div></div>
-                <p>Unpredictable, reactive. Fresh: clinic patching crashes as emergencies appear.</p>
-              </div>
-              <div class="spectrum-item">
-                <div class="spectrum-top">
-                  <h4>Level 2: Managed</h4>
-                  <span class="spectrum-rank">Project Level</span>
-                </div>
-                <div class="spectrum-bar-bg"><div class="spectrum-bar-fill" style="width:40%"></div></div>
-                <p>Planned per project, often reactive. Fresh: radiology team tracking its own plan.</p>
-              </div>
-              <div class="spectrum-item">
-                <div class="spectrum-top">
-                  <h4>Level 3: Defined</h4>
-                  <span class="spectrum-rank">Org Level</span>
-                </div>
-                <div class="spectrum-bar-bg"><div class="spectrum-bar-fill" style="width:60%"></div></div>
-                <p>Org-wide standards; proactive. Fresh: hospital network sharing one playbook.</p>
-              </div>
-              <div class="spectrum-item">
-                <div class="spectrum-top">
-                  <h4>Level 4: Quantitatively Managed</h4>
-                  <span class="spectrum-rank">Statistical</span>
-                </div>
-                <div class="spectrum-bar-bg"><div class="spectrum-bar-fill" style="width:80%"></div></div>
-                <p>Statistical control. Fresh: monitoring exact defect rates every release.</p>
-              </div>
-              <div class="spectrum-item">
-                <div class="spectrum-top">
-                  <h4>Level 5: Optimizing</h4>
-                  <span class="spectrum-rank">Continual</span>
-                </div>
-                <div class="spectrum-bar-bg"><div class="spectrum-bar-fill" style="width:100%"></div></div>
-                <p>Incremental and innovative upgrades. Fresh: testing automated defect predictors.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="topic-check" data-correct="0" data-explanation="Level 4 (Quantitatively Managed) controls processes using statistical and other quantitative techniques.">
-            <div class="quiz-eyebrow">Topic Knowledge Check</div>
-            <p class="quiz-question">An aerospace team with company-wide standards now controls development using statistical quality metrics. Which CMMI-DEV level is this?</p>
-            <div class="quiz-options">
-              <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>Level 4: Quantitatively Managed via statistical control.</span></button>
-              <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>Level 1: Initial with unpredictable reactive work.</span></button>
-              <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>Level 2: Managed only at the project level.</span></button>
-              <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>Level 3: Defined without quantitative control.</span></button>
-            </div>
-            <div class="quiz-feedback" aria-live="polite"></div>
-          </div>
-        </section>
-
-        <!-- ============================================================
-             TOPIC 4: SAFETY & RISK MATH
-        ============================================================ -->
-        <section id="topic-4" class="topic-section" data-tab-label="Safety &amp; Risk Math">
-          <div class="topic-head">
-            <h2>4. Safety-Critical Systems and Risk Management</h2>
-          </div>
-          <p class="topic-summary">Safety-critical systems require extra engineering steps beyond standard methods, while quantitative risk math guides five risk-response strategies.</p>
-
-          <div class="block-a-prose">
-            <h4>Safety-Critical Systems and Safeguards</h4>
-            <ul>
-              <li><strong>Safety-critical system:</strong> failure may cause injury or death, relying on flawless software. Examples include antilock brakes, adaptive cruise control, nuclear power plant reactors, airplane navigation, elevators, and medical devices.</li>
-              <li><strong>Key assumption:</strong> safety will not automatically result from standard methodology. Tasks require (1) <strong>additional steps</strong>, (2) <strong>more thorough documentation</strong>, and (3) <strong>vigilant checking and rechecking</strong>, making builds much longer and costlier. For example: double-auditing flight code.</li>
-              <li><strong class="term-link" data-accent="coral">System safety engineer &amp; formal risk analysis:</strong> owns system safety, logs and monitors hazards from start to finish, and conducts formal risk analysis during design, build, and operation. For example: tracking valve-failure hazards throughout development.</li>
-              <li><strong class="term-link" data-accent="teal">Reliability:</strong> rate of failure rendering a system unusable over its expected lifetime. For example: certifying elevator firmware across decades.</li>
-              <li><strong class="term-link" data-accent="amber">System-human interface:</strong> one of the hardest, most vital safety-critical areas; must prevent erroneous operator judgment. For example: blocking unsafe drug-dose inputs.</li>
-            </ul>
-
-            <h4>Quantitative Risk Management</h4>
-            <p><strong>Risk</strong> is the potential of gaining or losing value, quantified by a <strong>risk event</strong>, its <strong>probability</strong>, and its positive or negative <strong>impact</strong>:</p>
-            <ul>
-              <li><strong>Annualized Rate of Occurrence (ARO):</strong> estimated probability the event occurs over one year.</li>
-              <li><strong>Single Loss Expectancy (SLE):</strong> estimated loss if the event happens once.</li>
-              <li><strong class="term-link" data-accent="cobalt">Annualized Loss Expectancy (ALE):</strong> estimated yearly loss, computed as <strong>ARO x SLE = ALE</strong>.</li>
-            </ul>
-
-            <div class="code-block">
-              <div class="code-block-head"><span>Risk Equation</span><span>Worked Pharmacy Server Example</span></div>
-              <pre><code>ARO x SLE = ALE
-0.25 (events/year) x $40,000 (loss/event) = $10,000 per year</code></pre>
-            </div>
-
-            <h4>Residual Risk and Five Risk Strategies</h4>
-            <p><strong>Risk management</strong> identifies, monitors, and limits risks to an acceptable level; whatever remains is <strong>residual risk</strong>. <strong class="term-link" data-accent="sage">Five risk strategies</strong> address risk:</p>
-            <ul>
-              <li><strong>Acceptance:</strong> accept risk when avoidance costs outweigh potential loss. For example: tolerating rare minor printer jams.</li>
-              <li><strong>Avoidance:</strong> eliminate the vulnerability altogether; most effective, though often impossible. For example: retiring an insecure protocol.</li>
-              <li><strong>Mitigation:</strong> reduce the likelihood or impact of occurrence. For example: monthly server patching.</li>
-              <li><strong>Redundancy:</strong> interchangeable components performing one function to absorb faults. For example: <strong>Redundant Array of Independent Disks (RAID)</strong>.</li>
-              <li><strong>Transference:</strong> buy insurance or outsource risk via third-party contract. For example: cyber-liability insurance.</li>
-            </ul>
-
-            <div class="anchor-box">
-              <div class="anchor-title">Putting It All Together: Hospital Infusion Pump and Pharmacy Server</div>
-              <ul class="anchor-list">
-                <li>Hazard log start to finish + formal risk analysis &rarr; <strong class="term-link" data-accent="coral">System safety engineer</strong></li>
-                <li>Failure rate over expected pump lifetime &rarr; <strong class="term-link" data-accent="teal">Reliability</strong></li>
-                <li>Blocking erroneous nurse dosing entries &rarr; <strong class="term-link" data-accent="amber">System-human interface</strong></li>
-                <li>Server ARO (0.25) x SLE ($40,000) = $10,000/yr &rarr; <strong class="term-link" data-accent="cobalt">ALE equation</strong></li>
-                <li>RAID backups, patching, or insurance leaving residual risk &rarr; <strong class="term-link" data-accent="sage">Risk strategies</strong></li>
-              </ul>
-            </div>
-
-            <div class="note-box">
-              <strong>How to Tell Them Apart: Avoidance vs. Mitigation vs. Redundancy.</strong> Avoidance eliminates the vulnerability; mitigation cuts probability or impact; redundancy adds interchangeable backup components like RAID.
-            </div>
-          </div>
-
-          <figure class="block-b-figure">
-            <div class="block-b-head"><h3 class="block-b-title">Safety-Critical Safeguards &amp; Risk Math (Infusion Pump + Server)</h3></div>
-            <div class="block-b-canvas">
-              <svg viewBox="0 0 880 320" role="img" aria-label="Safety-critical design safeguards paired with the ARO times SLE equals ALE formula and five risk strategies for a hospital infusion pump and pharmacy server">
-                <!-- 1. Background, outer containers, and connectors FIRST -->
-                <rect x="0" y="0" width="880" height="320" rx="12" fill="var(--svg-bg)" />
-                <rect x="24" y="14" width="832" height="120" rx="10" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1.2" />
-                <line x1="404" y1="212" x2="444" y2="212" stroke="var(--cobalt)" stroke-width="2.2" />
-                <line x1="692" y1="212" x2="720" y2="212" stroke="var(--sage)" stroke-width="2.2" />
-
-                <!-- 2. Opaque boxes NEXT -->
-                <rect x="40" y="48" width="252" height="72" rx="9" fill="var(--svg-card)" stroke="var(--coral)" stroke-width="2" />
-                <rect x="314" y="48" width="252" height="72" rx="9" fill="var(--svg-card)" stroke="var(--teal)" stroke-width="2" />
-                <rect x="588" y="48" width="252" height="72" rx="9" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
-
-                <rect x="24" y="150" width="380" height="124" rx="10" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
-                <rect x="444" y="150" width="248" height="124" rx="10" fill="var(--svg-card)" stroke="var(--sage)" stroke-width="2" />
-                <rect x="720" y="150" width="136" height="124" rx="10" fill="var(--svg-card)" stroke="var(--svg-border)" stroke-width="1.8" />
-                <rect x="24" y="286" width="832" height="22" rx="6" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1" />
-
-                <!-- 3. Text labels LAST -->
-                <text x="440" y="34" text-anchor="middle" fill="var(--svg-text)" font-size="13" font-weight="700">Safety-Critical Pump: Standard Method Not Enough (Extra Steps, Docs, Rechecking)</text>
-
-                <text x="166" y="71" text-anchor="middle" fill="var(--coral)" font-size="12.5" font-weight="700">System Safety Engineer</text>
-                <text x="166" y="90" text-anchor="middle" fill="var(--svg-text)" font-size="11">Logs &amp; monitors hazards</text>
-                <text x="166" y="107" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Start to finish + Risk analysis</text>
-
-                <text x="440" y="71" text-anchor="middle" fill="var(--teal)" font-size="12.5" font-weight="700">Reliability</text>
-                <text x="440" y="90" text-anchor="middle" fill="var(--svg-text)" font-size="11">Rate of unusable failures</text>
-                <text x="440" y="107" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Over expected lifetime</text>
-
-                <text x="714" y="71" text-anchor="middle" fill="var(--amber)" font-size="12.5" font-weight="700">System-Human Interface</text>
-                <text x="714" y="90" text-anchor="middle" fill="var(--svg-text)" font-size="11">Hardest safety-critical area</text>
-                <text x="714" y="107" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Blocks operator error</text>
-
-                <text x="214" y="176" text-anchor="middle" fill="var(--cobalt)" font-size="13" font-weight="700">Quantitative Risk (Event, Prob., Impact)</text>
-                <text x="214" y="203" text-anchor="middle" fill="var(--svg-text)" font-size="13" font-weight="700">ARO  x  SLE  =  ALE</text>
-                <text x="214" y="228" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">0.25 / yr  x  $40,000  =  $10,000 / yr</text>
-                <text x="214" y="252" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Guides how much to invest in controls</text>
-
-                <text x="568" y="174" text-anchor="middle" fill="var(--sage)" font-size="13" font-weight="700">5 Risk Strategies</text>
-                <text x="568" y="196" text-anchor="middle" fill="var(--svg-text)" font-size="11">Avoidance (remove flaw)</text>
-                <text x="568" y="214" text-anchor="middle" fill="var(--svg-text)" font-size="11">Mitigation (cut odds/impact)</text>
-                <text x="568" y="232" text-anchor="middle" fill="var(--svg-text)" font-size="11">Redundancy (e.g., RAID)</text>
-                <text x="568" y="250" text-anchor="middle" fill="var(--svg-text)" font-size="11">Transference | Acceptance</text>
-
-                <text x="788" y="196" text-anchor="middle" fill="var(--svg-text)" font-size="12.5" font-weight="700">Residual</text>
-                <text x="788" y="214" text-anchor="middle" fill="var(--svg-text)" font-size="12.5" font-weight="700">Risk</text>
-                <text x="788" y="238" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Remains after</text>
-                <text x="788" y="254" text-anchor="middle" fill="var(--svg-muted)" font-size="11">risk controls</text>
-
-                <text x="440" y="301" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Safety-critical examples: antilock brakes, adaptive cruise, nuclear reactors, airplane navigation, elevators, medical devices.</text>
+                <text x="765" y="148" text-anchor="middle" fill="var(--teal)" font-size="13.5" font-weight="700">Misrepresentation</text>
+                <text x="765" y="172" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">False capability claim</text>
+                <text x="765" y="194" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Brochures falsely claimed</text>
+                <text x="765" y="211" text-anchor="middle" fill="var(--svg-muted)" font-size="11">pediatric certification</text>
+                <text x="765" y="244" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">Buyer relied on false</text>
+                <text x="765" y="261" text-anchor="middle" fill="var(--svg-muted)" font-size="10.5">statements and suffered harm</text>
               </svg>
             </div>
           </figure>
@@ -627,171 +169,429 @@
               <table class="block-c-table">
                 <thead>
                   <tr>
-                    <th>Strategy</th>
-                    <th>Mechanism</th>
-                    <th>Key Trade-Off</th>
-                    <th>Fresh Example</th>
+                    <th>Claim Type</th>
+                    <th>Core Proof</th>
+                    <th>Key Limit</th>
+                    <th>Fresh Scenario</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td><strong>Avoidance</strong></td>
-                    <td>Eliminates vulnerability</td>
-                    <td>Most effective; often impossible</td>
-                    <td>Removing an unused debug port</td>
+                    <td><strong>Strict Liability</strong></td>
+                    <td>Software was defective and caused harm.</td>
+                    <td>Supervening event, government specs, or expired deadline.</td>
+                    <td>A crane firmware flaw drops a pallet on a worker.</td>
                   </tr>
                   <tr>
-                    <td><strong>Mitigation</strong></td>
-                    <td>Cuts likelihood or impact</td>
-                    <td>Lowers loss; risk remains</td>
-                    <td>Rate-limiting checkout traffic</td>
+                    <td><strong>Negligence</strong></td>
+                    <td>Developer fell below reasonable care.</td>
+                    <td>Plaintiff's own contributory negligence.</td>
+                    <td>A payroll vendor ships without basic tax-rate validation.</td>
                   </tr>
                   <tr>
-                    <td><strong>Redundancy</strong></td>
-                    <td>Interchangeable backups</td>
-                    <td>Absorbs component faults</td>
-                    <td>Dual power supplies or RAID</td>
+                    <td><strong>Breach of Warranty</strong></td>
+                    <td>Supplier broke a valid contract promise.</td>
+                    <td>Vendor-drafted clauses limit liability.</td>
+                    <td>A booking engine misses its guaranteed contract uptime.</td>
                   </tr>
                   <tr>
-                    <td><strong>Transference</strong></td>
-                    <td>Insurance or outsourcing</td>
-                    <td>Shifts financial burden</td>
-                    <td>Managed security contractor</td>
-                  </tr>
-                  <tr>
-                    <td><strong>Acceptance</strong></td>
-                    <td>Accepts risk directly</td>
-                    <td>Avoidance costs more than loss</td>
-                    <td>Rare minor report delays</td>
+                    <td><strong>Misrepresentation</strong></td>
+                    <td>False capability claims misled the buyer.</td>
+                    <td>Buyer must have relied on the claim.</td>
+                    <td>A thermostat app falsely advertises fire-code approval.</td>
                   </tr>
                 </tbody>
               </table>
             </div>
-          </div>
 
-          <div class="topic-check" data-correct="3" data-explanation="Redundancy supplies multiple interchangeable components for one function so the system handles failures and errors, such as RAID storage.">
-            <div class="quiz-eyebrow">Topic Knowledge Check</div>
-            <p class="quiz-question">An air-traffic center installs twin interchangeable navigation processors so a backup takes over if one fails. Which risk strategy is this?</p>
-            <div class="quiz-options">
-              <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>Acceptance because avoidance costs exceed loss.</span></button>
-              <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>Transference via an external insurance policy.</span></button>
-              <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>Avoidance by retiring navigation software.</span></button>
-              <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>Redundancy using interchangeable components.</span></button>
+            <div class="topic-check" data-correct="2" data-explanation="Under the doctrine of supervening event, an unexpected outside event after delivery caused the injury. Here, the unauthorized third-party rewrite introduced the fault after the manufacturer shipped safe code.">
+              <div class="quiz-eyebrow">Topic Knowledge Check</div>
+              <p class="quiz-question">A warehouse installs safe routing software, and an outside contractor later rewrites part of the code without permission, causing a forklift crash. Which strict liability defense fits the original manufacturer?</p>
+              <div class="quiz-options">
+                <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>Government contractor defense, because warehouses follow trade rules.</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>Expired statute of limitations, because the forklift ran for weeks.</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>Doctrine of supervening event, because an outside change caused the harm.</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>Breach of warranty, because the contractor signed no software license.</span></button>
+              </div>
+              <div class="quiz-feedback" aria-live="polite"></div>
             </div>
-            <div class="quiz-feedback" aria-live="polite"></div>
           </div>
         </section>
 
-        <!-- ============================================================
-             TOPIC 5: ISO 9001 & FMEA
-        ============================================================ -->
-        <section id="topic-5" class="topic-section" data-tab-label="ISO 9001 &amp; FMEA">
+        <!-- TOPIC 2 -->
+        <section id="topic-2" class="topic-section" data-tab-label="2. Methods &amp; Testing">
           <div class="topic-head">
-            <h2>5. Quality Management Standards and Manager's Checklist</h2>
+            <h2>2. Development Methodologies, Quality Assurance, and Testing</h2>
           </div>
-          <p class="topic-summary">International Organization for Standardization (ISO) 9001 standards, Failure Mode and Effects Analysis (FMEA), and an eleven-point checklist guide disciplined software quality.</p>
+          <p class="topic-summary">Structured development methodologies organize work, lower legal exposure, cut early defect-removal costs sharply, and verify code through six testing methods.</p>
 
           <div class="block-a-prose">
-            <h4>ISO 9001 and Failure Analysis</h4>
-            <ul>
-              <li><strong class="term-link" data-accent="cobalt">ISO 9001 family of standards:</strong> guide to quality products, services, and management, updated every <strong>five years</strong>. For example: aligning QA guides with current ISO releases.</li>
-              <li><strong class="term-link" data-accent="sage">External assessor certification:</strong> earning ISO 9001 certification requires passing an examination by an external assessor. For example: an accredited outside audit of records.</li>
-              <li><strong class="term-link" data-accent="amber">Failure Mode and Effects Analysis (FMEA):</strong> technique used to develop ISO 9001-compliant systems by evaluating reliability and determining effects of system and equipment failures. For example: evaluating downstream effects of sensor drops.</li>
-              <li><strong class="term-link" data-accent="coral">Failure mode:</strong> describes how a product or process could fail to perform customer-described functions. For example: a lab report omitting abnormal flags.</li>
-            </ul>
+            <p>Building dependable software requires disciplined engineering habits rather than luck. Across the rest of this chapter, organizations apply five core strategies: software development methodologies, the Capability Maturity Model Integration framework, safety-critical engineering techniques, risk management processes, and quality management standards.</p>
 
-            <h4>Manager's Checklist: Leadership and Methodology Commitment</h4>
-            <ul>
-              <li>Has senior management made a commitment to develop quality software?</li>
-              <li>Have you used CMMI to evaluate your organization's software development process?</li>
-              <li>Has your company adopted a standard software development methodology?</li>
-              <li>Does the methodology emphasize quality management (defining, measuring, and refining process and product quality)?</li>
-              <li>Are software project managers and team members trained in using this methodology?</li>
-              <li>Are software project managers and team members held accountable for following it?</li>
-            </ul>
+            <h3>Software Development Methodologies</h3>
+            <p>A <strong>software development methodology</strong> is a standard, proven work process enabling controlled progress while building quality software, such as sequential <strong>waterfall</strong> or iterative <strong>agile</strong> methods. Following an effective methodology also shields manufacturers from legal liability by reducing software errors and making negligence harder to prove in court.</p>
 
-            <h4>Manager's Checklist: Testing and Early Defect Removal</h4>
+            <h4>Core Methodology Components</h4>
+            <p>Every methodology starts by defining project <strong>activities</strong> and connects them to three pillars that keep teams disciplined.</p>
             <ul>
-              <li>Is a strong effort made to identify and remove errors as early as possible?</li>
-              <li>Are both static and dynamic software testing methods used?</li>
-              <li>Are both white-box and black-box testing methods used?</li>
+              <li><strong class="term-link" data-accent="amber">Responsibilities:</strong> assign individual and group ownership for each development activity. For example, naming a lead analyst to validate user requirements before coding starts.</li>
+              <li><strong class="term-link" data-accent="cobalt">Techniques:</strong> specify proven methods and tools used to accomplish each activity accurately. For example, conducting structured code walkthroughs during implementation.</li>
+              <li><strong class="term-link" data-accent="sage">Quality guidelines:</strong> set clear quality benchmarks deliverables must satisfy before advancing. For example, requiring zero critical defects before design sign-off.</li>
             </ul>
+          </div>
 
-            <h4>Manager's Checklist: Safety-Critical Verification</h4>
-            <ul>
-              <li>Has an honest assessment determined whether the software is safety critical?</li>
-              <li>If safety critical, are additional tools and methods employed (project safety engineer, hazard logs, safety reviews)?</li>
-            </ul>
+          <figure class="block-b-figure">
+            <div class="block-b-head"><h3 class="block-b-title">Components of a Software Development Methodology</h3></div>
+            <div class="block-b-canvas">
+              <svg viewBox="0 0 880 230" role="img" aria-label="Diagram showing Activities branching into Responsibilities, Techniques, and Quality Guidelines for fewer errors and legal protection">
+                <!-- 1. Background and connectors FIRST -->
+                <rect x="0" y="0" width="880" height="230" rx="10" fill="var(--svg-bg)" />
+                <line x1="440" y1="62" x2="440" y2="90" stroke="var(--svg-border)" stroke-width="2" />
+                <line x1="160" y1="90" x2="720" y2="90" stroke="var(--svg-border)" stroke-width="2" />
+                <line x1="160" y1="90" x2="160" y2="110" stroke="var(--amber)" stroke-width="2.5" />
+                <line x1="440" y1="90" x2="440" y2="110" stroke="var(--cobalt)" stroke-width="2.5" />
+                <line x1="720" y1="90" x2="720" y2="110" stroke="var(--sage)" stroke-width="2.5" />
+                <line x1="160" y1="172" x2="160" y2="188" stroke="var(--svg-border)" stroke-width="1.5" />
+                <line x1="440" y1="172" x2="440" y2="188" stroke="var(--svg-border)" stroke-width="1.5" />
+                <line x1="720" y1="172" x2="720" y2="188" stroke="var(--svg-border)" stroke-width="1.5" />
 
-            <div class="anchor-box">
-              <div class="anchor-title">Putting It All Together: Certifying a Diagnostics Software Vendor</div>
-              <ul class="anchor-list">
-                <li>Quality management guide updated every five years &rarr; <strong class="term-link" data-accent="cobalt">ISO 9001 family</strong></li>
-                <li>Describing how lab software could fail customer functions &rarr; <strong class="term-link" data-accent="coral">Failure mode</strong></li>
-                <li>Evaluating reliability and downstream failure effects &rarr; <strong class="term-link" data-accent="amber">FMEA</strong></li>
-                <li>Auditing all 11 leadership, testing, and safety questions &rarr; <strong>Manager's Checklist</strong></li>
-                <li>Passing an independent audit for certification &rarr; <strong class="term-link" data-accent="sage">External assessor</strong></li>
-              </ul>
+                <!-- 2. Opaque boxes NEXT -->
+                <rect x="275" y="16" width="330" height="46" rx="10" fill="var(--svg-card)" stroke="var(--svg-border)" stroke-width="1.8" />
+                <rect x="45" y="110" width="230" height="62" rx="10" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
+                <rect x="325" y="110" width="230" height="62" rx="10" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
+                <rect x="605" y="110" width="230" height="62" rx="10" fill="var(--svg-card)" stroke="var(--sage)" stroke-width="2" />
+                <rect x="45" y="188" width="790" height="28" rx="8" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1.2" />
+
+                <!-- 3. Text labels LAST -->
+                <text x="440" y="37" text-anchor="middle" fill="var(--svg-text)" font-size="14" font-weight="700">Activities (Waterfall or Agile)</text>
+                <text x="440" y="54" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Standard, proven work process</text>
+
+                <text x="160" y="136" text-anchor="middle" fill="var(--amber)" font-size="14" font-weight="700">Responsibilities</text>
+                <text x="160" y="156" text-anchor="middle" fill="var(--svg-muted)" font-size="12">Individual and group ownership</text>
+
+                <text x="440" y="136" text-anchor="middle" fill="var(--cobalt)" font-size="14" font-weight="700">Techniques</text>
+                <text x="440" y="156" text-anchor="middle" fill="var(--svg-muted)" font-size="12">Proven methods for each task</text>
+
+                <text x="720" y="136" text-anchor="middle" fill="var(--sage)" font-size="14" font-weight="700">Quality Guidelines</text>
+                <text x="720" y="156" text-anchor="middle" fill="var(--svg-muted)" font-size="12">Standards for every deliverable</text>
+
+                <text x="440" y="206" text-anchor="middle" fill="var(--svg-text)" font-size="12" font-weight="600">Legal Payoff: Fewer Software Errors + Negligence Harder to Prove</text>
+              </svg>
             </div>
+          </figure>
+
+          <div class="block-a-prose">
+            <h3>Early Defect Removal and Quality Assurance</h3>
+            <p>Removing a defect in an early development stage can cost up to <strong>100 times less</strong> than fixing that same defect after distribution to customers. Because inherent defects that harm users can trigger product liability suits, early error removal saves money while improving quality most efficiently.</p>
+            <p>Teams embed <strong>quality assurance (QA)</strong>, meaning methods within the development process designed to guarantee reliable product operation, at every single stage rather than waiting until release.</p>
+
+            <h3>Six Software Testing Methods</h3>
+            <p>Testing verifies that software works reliably before customers depend on it. Teams combine two inspection approaches (running code versus reviewing it unexecuted) with four sequential stages progressing from isolated modules to end-user approval.</p>
+
+            <h4>Dynamic vs. Static Testing</h4>
+            <ul>
+              <li><strong class="term-link" data-accent="amber">Dynamic testing:</strong> enters test data into running code and compares actual outputs with expected results using two forms:
+                <ul>
+                  <li><strong class="term-link" data-accent="cobalt">Black-box testing:</strong> views the unit as a sealed device with expected input-output behaviors while internal code stays unknown to the tester. For example, testing invalid dates in a signup form without reading source code.</li>
+                  <li><strong class="term-link" data-accent="teal">White-box testing:</strong> treats internal code as known and tests every possible logic path with thorough knowledge of its structure. For example, exercising every branch in a tax-calculation function.</li>
+                </ul>
+              </li>
+              <li><strong class="term-link" data-accent="coral">Static testing:</strong> examines software for errors without executing the code. For example, reviewing source files or flowcharts in a peer inspection before compiling.</li>
+            </ul>
+
+            <h4>Four Progressive Testing Stages</h4>
+            <ol>
+              <li><strong>Unit testing:</strong> tests individual code components (subroutines, modules, and small programs) to confirm each works as intended. For example, checking a currency-converter function alone.</li>
+              <li><strong>Integration testing:</strong> combines software units into an integrated subsystem to verify that linkages among them work properly. For example, linking shopping-cart and inventory modules to confirm stock updates.</li>
+              <li><strong>System testing:</strong> combines all subsystems to evaluate the entire system as one complete entity. For example, testing a full online banking platform end to end.</li>
+              <li><strong>User acceptance testing:</strong> has trained end users run independent tests to ensure the system operates as they expect. For example, bank tellers approving a new deposit workflow before launch.</li>
+            </ol>
 
             <div class="note-box">
-              <strong>How to Tell Them Apart: FMEA vs. Failure Mode.</strong> A failure mode describes how a product or process could fail customer functions; FMEA is the ISO 9001 technique evaluating reliability and failure effects.
+              <strong>How to Tell Them Apart: Static vs. Black-Box vs. White-Box.</strong> Unexecuted inspection is <strong>static testing</strong>; running test inputs is <strong>dynamic testing</strong>. Inside dynamic testing, inspecting internal code paths is <strong>white-box</strong>, while checking only inputs and outputs is <strong>black-box</strong>.
             </div>
           </div>
 
           <figure class="block-b-figure">
-            <div class="block-b-head"><h3 class="block-b-title">ISO 9001, FMEA &amp; Manager's Checklist (Diagnostics Vendor)</h3></div>
+            <div class="block-b-head"><h3 class="block-b-title">Software Testing Approaches Feeding Four Progressive Stages</h3></div>
             <div class="block-b-canvas">
-              <svg viewBox="0 0 880 296" role="img" aria-label="ISO 9001 five-year standards, FMEA failure mode analysis, the 11-question manager checklist, and external assessor certification for a diagnostics vendor">
+              <svg viewBox="0 0 880 262" role="img" aria-label="Diagram contrasting static testing and dynamic black-box and white-box testing feeding into unit, integration, system, and user acceptance stages">
                 <!-- 1. Background and connectors FIRST -->
-                <rect x="0" y="0" width="880" height="296" rx="12" fill="var(--svg-bg)" />
-                <line x1="256" y1="80" x2="314" y2="80" stroke="var(--cobalt)" stroke-width="2.2" />
-                <line x1="566" y1="80" x2="624" y2="80" stroke="var(--amber)" stroke-width="2.2" />
-                <line x1="440" y1="136" x2="440" y2="164" stroke="var(--svg-border)" stroke-width="2" />
-                <line x1="156" y1="164" x2="724" y2="164" stroke="var(--svg-border)" stroke-width="2" />
-                <line x1="156" y1="164" x2="156" y2="190" stroke="var(--cobalt)" stroke-width="2" />
-                <line x1="440" y1="164" x2="440" y2="190" stroke="var(--amber)" stroke-width="2" />
-                <line x1="724" y1="164" x2="724" y2="190" stroke="var(--coral)" stroke-width="2" />
+                <rect x="0" y="0" width="880" height="262" rx="10" fill="var(--svg-bg)" />
+                <line x1="154" y1="146" x2="154" y2="176" stroke="var(--coral)" stroke-width="2" />
+                <line x1="590" y1="146" x2="590" y2="176" stroke="var(--amber)" stroke-width="2" />
+                <line x1="214" y1="210" x2="246" y2="210" stroke="var(--sage)" stroke-width="2.2" />
+                <line x1="422" y1="210" x2="454" y2="210" stroke="var(--sage)" stroke-width="2.2" />
+                <line x1="630" y1="210" x2="662" y2="210" stroke="var(--sage)" stroke-width="2.2" />
 
                 <!-- 2. Opaque boxes NEXT -->
-                <rect x="24" y="24" width="232" height="112" rx="10" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
-                <rect x="314" y="24" width="252" height="112" rx="10" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
-                <rect x="624" y="24" width="232" height="112" rx="10" fill="var(--svg-card)" stroke="var(--sage)" stroke-width="2" />
-                <rect x="240" y="151" width="400" height="26" rx="13" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1.2" />
+                <rect x="24" y="18" width="260" height="128" rx="10" fill="var(--svg-card)" stroke="var(--coral)" stroke-width="2" />
+                <rect x="310" y="18" width="546" height="128" rx="10" fill="var(--svg-elev)" stroke="var(--amber)" stroke-width="2" />
+                <rect x="330" y="64" width="244" height="68" rx="8" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
+                <rect x="592" y="64" width="244" height="68" rx="8" fill="var(--svg-card)" stroke="var(--teal)" stroke-width="2" />
 
-                <rect x="24" y="190" width="264" height="88" rx="10" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="1.8" />
-                <rect x="308" y="190" width="264" height="88" rx="10" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="1.8" />
-                <rect x="592" y="190" width="264" height="88" rx="10" fill="var(--svg-card)" stroke="var(--coral)" stroke-width="1.8" />
+                <rect x="24" y="176" width="190" height="68" rx="9" fill="var(--svg-card)" stroke="var(--sage)" stroke-width="1.8" />
+                <rect x="246" y="176" width="176" height="68" rx="9" fill="var(--svg-card)" stroke="var(--sage)" stroke-width="1.8" />
+                <rect x="454" y="176" width="176" height="68" rx="9" fill="var(--svg-card)" stroke="var(--sage)" stroke-width="1.8" />
+                <rect x="662" y="176" width="194" height="68" rx="9" fill="var(--svg-card)" stroke="var(--sage)" stroke-width="1.8" />
 
                 <!-- 3. Text labels LAST -->
-                <text x="140" y="50" text-anchor="middle" fill="var(--cobalt)" font-size="13" font-weight="700">ISO 9001 Standards</text>
-                <text x="140" y="73" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Quality guide for products,</text>
-                <text x="140" y="90" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">services &amp; management</text>
-                <text x="140" y="114" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Updated every 5 years</text>
+                <text x="154" y="48" text-anchor="middle" fill="var(--coral)" font-size="14" font-weight="700">Static Testing</text>
+                <text x="154" y="76" text-anchor="middle" fill="var(--svg-text)" font-size="12">Code is NOT executed</text>
+                <text x="154" y="100" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Inspects source files,</text>
+                <text x="154" y="118" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">specs, and flowcharts</text>
 
-                <text x="440" y="50" text-anchor="middle" fill="var(--amber)" font-size="13" font-weight="700">FMEA &amp; Failure Mode</text>
-                <text x="440" y="73" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">FMEA: evaluates reliability</text>
-                <text x="440" y="90" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">&amp; downstream failure effects</text>
-                <text x="440" y="114" text-anchor="middle" fill="var(--coral)" font-size="11" font-weight="600">Mode: lab-report omits flags</text>
+                <text x="583" y="46" text-anchor="middle" fill="var(--amber)" font-size="14" font-weight="700">Dynamic Testing (Runs Test Data Against Expected Output)</text>
 
-                <text x="740" y="50" text-anchor="middle" fill="var(--sage)" font-size="13" font-weight="700">External Assessor</text>
-                <text x="740" y="73" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Independent ISO audit</text>
-                <text x="740" y="90" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">examining vendor workflows</text>
-                <text x="740" y="114" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Required for certification</text>
+                <text x="452" y="90" text-anchor="middle" fill="var(--cobalt)" font-size="13" font-weight="700">Black-Box Testing</text>
+                <text x="452" y="112" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Internal code unknown; inputs/outputs</text>
 
-                <text x="440" y="168" text-anchor="middle" fill="var(--svg-text)" font-size="11.5" font-weight="700">Diagnostics Vendor: 11-Question Manager's Audit</text>
+                <text x="714" y="90" text-anchor="middle" fill="var(--teal)" font-size="13" font-weight="700">White-Box Testing</text>
+                <text x="714" y="112" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Internal code known; all logic paths</text>
 
-                <text x="156" y="215" text-anchor="middle" fill="var(--cobalt)" font-size="12.5" font-weight="700">Checklist: Leadership (6)</text>
-                <text x="156" y="237" text-anchor="middle" fill="var(--svg-text)" font-size="11">Senior commitment, CMMI,</text>
-                <text x="156" y="255" text-anchor="middle" fill="var(--svg-muted)" font-size="11">method, training, accountability</text>
+                <text x="119" y="203" text-anchor="middle" fill="var(--sage)" font-size="12.5" font-weight="700">1. Unit Testing</text>
+                <text x="119" y="224" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Single code module</text>
 
-                <text x="440" y="215" text-anchor="middle" fill="var(--amber)" font-size="12.5" font-weight="700">Checklist: Testing (3)</text>
-                <text x="440" y="237" text-anchor="middle" fill="var(--svg-text)" font-size="11">Early error removal,</text>
-                <text x="440" y="255" text-anchor="middle" fill="var(--svg-muted)" font-size="11">static + dynamic, white + black</text>
+                <text x="334" y="203" text-anchor="middle" fill="var(--sage)" font-size="12.5" font-weight="700">2. Integration</text>
+                <text x="334" y="224" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Linked subsystems</text>
 
-                <text x="724" y="215" text-anchor="middle" fill="var(--coral)" font-size="12.5" font-weight="700">Checklist: Safety-Critical (2)</text>
-                <text x="724" y="237" text-anchor="middle" fill="var(--svg-text)" font-size="11">Honest safety assessment;</text>
-                <text x="724" y="255" text-anchor="middle" fill="var(--svg-muted)" font-size="11">safety engineer, hazard logs</text>
+                <text x="542" y="203" text-anchor="middle" fill="var(--sage)" font-size="12.5" font-weight="700">3. System Testing</text>
+                <text x="542" y="224" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Complete entity</text>
+
+                <text x="759" y="203" text-anchor="middle" fill="var(--sage)" font-size="12.5" font-weight="700">4. User Acceptance</text>
+                <text x="759" y="224" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Trained end users</text>
+              </svg>
+            </div>
+          </figure>
+
+          <div class="block-c">
+            <div class="block-c-track">
+              <div class="track-card">
+                <span class="track-step">Stage 1</span>
+                <h4>Unit Testing</h4>
+                <p>Checks one module in isolation. Fresh example: testing an airline baggage-fee calculator alone.</p>
+              </div>
+              <div class="track-card">
+                <span class="track-step">Stage 2</span>
+                <h4>Integration Testing</h4>
+                <p>Verifies linkages across combined units. Fresh example: linking seat selection to payment processing.</p>
+              </div>
+              <div class="track-card">
+                <span class="track-step">Stage 3</span>
+                <h4>System Testing</h4>
+                <p>Tests all subsystems as one complete entity. Fresh example: running an entire airline booking site end to end.</p>
+              </div>
+              <div class="track-card">
+                <span class="track-step">Stage 4</span>
+                <h4>User Acceptance Testing</h4>
+                <p>Trained end users verify real expectations. Fresh example: gate agents approving a new boarding workflow.</p>
+              </div>
+            </div>
+
+            <div class="topic-check" data-correct="0" data-explanation="White-box testing is a dynamic testing method where the tester knows the internal code structure and executes test data across every logic path.">
+              <div class="quiz-eyebrow">Topic Knowledge Check</div>
+              <p class="quiz-question">An engineer reads a loan-approval module's source code, traces every conditional branch, and runs test inputs to confirm every logic path works. Which testing method is this?</p>
+              <div class="quiz-options">
+                <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>White-box testing, because test inputs run through known internal logic paths.</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>Black-box testing, because outputs are checked against expected input rules.</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>Static testing, because the engineer reads conditional branches in the code.</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>User acceptance testing, because the module checks customer loan approvals.</span></button>
+              </div>
+              <div class="quiz-feedback" aria-live="polite"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TOPIC 3 -->
+        <section id="topic-3" class="topic-section" data-tab-label="3. Maturity Model">
+          <div class="topic-head">
+            <h2>3. Capability Maturity Model Integration (CMMI)</h2>
+          </div>
+          <p class="topic-summary">Capability Maturity Model Integration guides organizations up five maturity levels from reactive project work to proactive, data-driven continuous improvement.</p>
+
+          <div class="block-a-prose">
+            <p><strong>Capability Maturity Model Integration (CMMI)</strong> models gather proven <strong>best practices</strong>, where a best practice is a method that consistently achieves superior results compared with other means. Software teams widely apply <strong>CMMI-Development (CMMI-DEV)</strong> to assess, improve, track, and demonstrate their development process maturity over time.</p>
+
+            <h4>The Five Process Maturity Levels in CMMI-DEV</h4>
+            <p>Each ascending maturity level moves an organization further from ad-hoc firefighting toward standardized, data-controlled engineering:</p>
+            <ol>
+              <li><strong class="term-link" data-accent="coral">Level 1, Initial:</strong> processes are unpredictable, poorly controlled, and reactive. For example, a startup where developers code ad hoc and patch errors only after customers complain.</li>
+              <li><strong class="term-link" data-accent="amber">Level 2, Managed:</strong> processes are planned, documented, performed, monitored, and controlled at the project level, yet often remain reactive. For example, one mobile team tracks schedules closely while another team follows different habits.</li>
+              <li><strong class="term-link" data-accent="cobalt">Level 3, Defined:</strong> processes are well characterized and understood, with standards, procedures, and tools defined across the entire organization so work becomes proactive. For example, every engineering team shares one company-wide coding and review playbook.</li>
+              <li><strong class="term-link" data-accent="teal">Level 4, Quantitatively Managed:</strong> processes are controlled using statistical and other quantitative techniques. For example, managers track statistical defect rates per module to keep build quality inside numeric targets.</li>
+              <li><strong class="term-link" data-accent="sage">Level 5, Optimizing:</strong> process performance improves continually through incremental refinements and innovative technological upgrades. For example, teams eliminate root defect causes and adopt automated verification tools across future releases.</li>
+            </ol>
+
+            <div class="note-box">
+              <strong>How to Tell Them Apart: Level 2 (Managed) vs. Level 3 (Defined).</strong> Both levels document their processes, so look at scope and posture: Level 2 operates at the <strong>project level</strong> and stays <strong>often reactive</strong>, whereas Level 3 standardizes across the <strong>entire organization</strong> and becomes <strong>proactive</strong>.
+            </div>
+          </div>
+
+          <figure class="block-b-figure">
+            <div class="block-b-head"><h3 class="block-b-title">CMMI-DEV Five-Level Process Maturity Staircase</h3></div>
+            <div class="block-b-canvas">
+              <svg viewBox="0 0 880 295" role="img" aria-label="Staircase diagram showing CMMI-DEV Levels 1 through 5 rising from reactive project scope to proactive organization-wide continuous improvement">
+                <!-- 1. Background and connectors FIRST -->
+                <rect x="0" y="0" width="880" height="295" rx="10" fill="var(--svg-bg)" />
+                <line x1="176" y1="230" x2="200" y2="200" stroke="var(--svg-border)" stroke-width="2" />
+                <line x1="344" y1="200" x2="368" y2="168" stroke="var(--svg-border)" stroke-width="2" />
+                <line x1="512" y1="168" x2="536" y2="134" stroke="var(--svg-border)" stroke-width="2" />
+                <line x1="680" y1="134" x2="704" y2="96" stroke="var(--svg-border)" stroke-width="2" />
+                <line x1="356" y1="22" x2="356" y2="278" stroke="var(--svg-border)" stroke-width="1.5" stroke-dasharray="5 5" />
+
+                <!-- 2. Opaque boxes NEXT -->
+                <rect x="24" y="204" width="152" height="72" rx="9" fill="var(--svg-card)" stroke="var(--coral)" stroke-width="2" />
+                <rect x="192" y="170" width="152" height="74" rx="9" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
+                <rect x="368" y="136" width="152" height="76" rx="9" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
+                <rect x="536" y="96" width="152" height="88" rx="9" fill="var(--svg-card)" stroke="var(--teal)" stroke-width="2" />
+                <rect x="704" y="64" width="152" height="74" rx="9" fill="var(--svg-card)" stroke="var(--sage)" stroke-width="2" />
+
+                <!-- 3. Text labels LAST -->
+                <text x="186" y="38" text-anchor="middle" fill="var(--amber)" font-size="12" font-weight="700">Reactive / Project Scope (Levels 1-2)</text>
+                <text x="615" y="38" text-anchor="middle" fill="var(--sage)" font-size="12" font-weight="700">Proactive / Organization &amp; Data-Driven (Levels 3-5)</text>
+
+                <text x="100" y="226" text-anchor="middle" fill="var(--coral)" font-size="13" font-weight="700">1. Initial</text>
+                <text x="100" y="245" text-anchor="middle" fill="var(--svg-text)" font-size="11">Unpredictable,</text>
+                <text x="100" y="261" text-anchor="middle" fill="var(--svg-muted)" font-size="11">reactive work</text>
+
+                <text x="268" y="192" text-anchor="middle" fill="var(--amber)" font-size="13" font-weight="700">2. Managed</text>
+                <text x="268" y="211" text-anchor="middle" fill="var(--svg-text)" font-size="11">Controlled at</text>
+                <text x="268" y="227" text-anchor="middle" fill="var(--svg-muted)" font-size="11">project level</text>
+
+                <text x="444" y="158" text-anchor="middle" fill="var(--cobalt)" font-size="13" font-weight="700">3. Defined</text>
+                <text x="444" y="177" text-anchor="middle" fill="var(--svg-text)" font-size="11">Organization-wide</text>
+                <text x="444" y="193" text-anchor="middle" fill="var(--svg-muted)" font-size="11">proactive standard</text>
+
+                <text x="612" y="116" text-anchor="middle" fill="var(--teal)" font-size="12" font-weight="700">4. Quantitatively</text>
+                <text x="612" y="132" text-anchor="middle" fill="var(--teal)" font-size="12" font-weight="700">Managed</text>
+                <text x="612" y="152" text-anchor="middle" fill="var(--svg-text)" font-size="11">Statistical and</text>
+                <text x="612" y="168" text-anchor="middle" fill="var(--svg-muted)" font-size="11">numeric control</text>
+
+                <text x="780" y="86" text-anchor="middle" fill="var(--sage)" font-size="13" font-weight="700">5. Optimizing</text>
+                <text x="780" y="105" text-anchor="middle" fill="var(--svg-text)" font-size="11">Continuous</text>
+                <text x="780" y="121" text-anchor="middle" fill="var(--svg-muted)" font-size="11">innovation</text>
+              </svg>
+            </div>
+          </figure>
+
+          <div class="block-c">
+            <div class="block-c-spectrum">
+              <div class="spectrum-item">
+                <div class="spectrum-top"><h4>Level 1: Initial</h4><span class="spectrum-rank">Lowest Control</span></div>
+                <div class="spectrum-bar-bg"><div class="spectrum-bar-fill" style="width:20%"></div></div>
+                <p>Fresh sign: a clinic IT desk repairs crashing lab tools only after emergency calls.</p>
+              </div>
+              <div class="spectrum-item">
+                <div class="spectrum-top"><h4>Level 2: Managed</h4><span class="spectrum-rank">Project Level</span></div>
+                <div class="spectrum-bar-bg"><div class="spectrum-bar-fill" style="width:40%"></div></div>
+                <p>Fresh sign: billing IT documents schedules while pharmacy IT runs differently.</p>
+              </div>
+              <div class="spectrum-item">
+                <div class="spectrum-top"><h4>Level 3: Defined</h4><span class="spectrum-rank">Org Standard</span></div>
+                <div class="spectrum-bar-bg"><div class="spectrum-bar-fill" style="width:60%"></div></div>
+                <p>Fresh sign: all hospital software teams follow one proactive release playbook.</p>
+              </div>
+              <div class="spectrum-item">
+                <div class="spectrum-top"><h4>Level 4: Quantitatively Managed</h4><span class="spectrum-rank">Statistical</span></div>
+                <div class="spectrum-bar-bg"><div class="spectrum-bar-fill" style="width:80%"></div></div>
+                <p>Fresh sign: managers enforce statistical defect limits across every release.</p>
+              </div>
+              <div class="spectrum-item">
+                <div class="spectrum-top"><h4>Level 5: Optimizing</h4><span class="spectrum-rank">Continuous</span></div>
+                <div class="spectrum-bar-bg"><div class="spectrum-bar-fill" style="width:100%"></div></div>
+                <p>Fresh sign: teams adopt automated verification tech to prevent future defect classes.</p>
+              </div>
+            </div>
+
+            <div class="topic-check" data-correct="3" data-explanation="Level 4 (Quantitatively Managed) is defined by controlling development processes using statistical and quantitative techniques.">
+              <div class="quiz-eyebrow">Topic Knowledge Check</div>
+              <p class="quiz-question">A software division already uses company-wide standards and now introduces statistical control charts to keep build defect rates within numeric targets across every release. Which CMMI-DEV level is this?</p>
+              <div class="quiz-options">
+                <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>Level 1 (Initial), because charts react to errors after builds finish.</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>Level 2 (Managed), because separate teams track their own schedules.</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>Level 3 (Defined), because standard rules apply across the company.</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>Level 4 (Quantitatively Managed), because statistical tools control processes.</span></button>
+              </div>
+              <div class="quiz-feedback" aria-live="polite"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TOPIC 4 -->
+        <section id="topic-4" class="topic-section" data-tab-label="4. Safety-Critical">
+          <div class="topic-head">
+            <h2>4. Developing Safety-Critical Systems</h2>
+          </div>
+          <p class="topic-summary">When software failure can cause injury or death, standard methodologies are never enough; teams need dedicated safety engineers, formal risk analysis, high reliability, and error-proof human interfaces.</p>
+
+          <div class="block-a-prose">
+            <p>A <strong>safety-critical system</strong> is any system whose failure may cause injury or death. Safe operation requires flawless software in antilock brakes, adaptive cruise control, nuclear power plant reactors, airplane navigation, elevators, and medical devices.</p>
+
+            <h4>Why Standard Methodologies Are Not Enough</h4>
+            <p>The key assumption of safety-critical development is that safety will <strong>not</strong> occur automatically from following an organization's standard methodology. Consequently, every task takes much longer and costs far more because it requires three extra demands:</p>
+            <ul>
+              <li><strong>Additional steps:</strong> inserting extra hazard reviews and safety sign-offs that routine business projects skip. For example, running independent safety audits on elevator firmware.</li>
+              <li><strong>More thorough documentation:</strong> recording every requirement and test in full detail to trace any possible failure. For example, documenting every safety cutoff rule inside a surgical laser.</li>
+              <li><strong>Vigilant checking and rechecking:</strong> repeatedly verifying components even after minor edits. For example, re-running flight-control simulations after a small display fix.</li>
+            </ul>
+
+            <h4>Four Pillars of Safety-Critical Engineering</h4>
+            <p>Four dedicated safeguards turn those extra demands into concrete day-to-day protection:</p>
+            <ul>
+              <li><strong class="term-link" data-accent="amber">System safety engineer:</strong> holds responsibility for system safety and uses a logging and monitoring system to track hazards from project start to finish. For example, maintaining a live hazard log on a cardiac monitor until every threat closes.</li>
+              <li><strong class="term-link" data-accent="coral">Formal risk analysis:</strong> is a structured hazard evaluation required while designing, building, and operating a safety-critical system. For example, modeling how a nuclear cooling controller handles dual sensor failures.</li>
+              <li><strong class="term-link" data-accent="cobalt">Reliability:</strong> measures the rate of failure in a system that would render it unusable over its expected lifetime. For example, an implanted pacemaker needing near-zero failure rates across years of continuous use.</li>
+              <li><strong class="term-link" data-accent="teal">System-human interface:</strong> is one of the most important and difficult design areas because controls must not allow erroneous judgment by the operator. For example, an infusion pump flagging extreme dosage typos before delivering medication.</li>
+            </ul>
+
+            <div class="note-box">
+              <strong>How to Tell Them Apart: Standard Software vs. Safety-Critical Systems.</strong> Ordinary business projects balance speed and cost with standard methodologies. Safety-critical projects assume standard practices cannot guarantee safety and accept far higher costs and timelines to protect human life.
+            </div>
+          </div>
+
+          <figure class="block-b-figure">
+            <div class="block-b-head"><h3 class="block-b-title">Engineering Safeguards for Safety-Critical Systems</h3></div>
+            <div class="block-b-canvas">
+              <svg viewBox="0 0 880 260" role="img" aria-label="Diagram showing three extra development demands supporting four safety-critical engineering pillars">
+                <!-- 1. Background and connectors FIRST -->
+                <rect x="0" y="0" width="880" height="260" rx="10" fill="var(--svg-bg)" />
+                <line x1="440" y1="66" x2="440" y2="94" stroke="var(--svg-border)" stroke-width="2" />
+                <line x1="115" y1="94" x2="765" y2="94" stroke="var(--svg-border)" stroke-width="2" />
+                <line x1="115" y1="94" x2="115" y2="116" stroke="var(--amber)" stroke-width="2.5" />
+                <line x1="332" y1="94" x2="332" y2="116" stroke="var(--coral)" stroke-width="2.5" />
+                <line x1="548" y1="94" x2="548" y2="116" stroke="var(--cobalt)" stroke-width="2.5" />
+                <line x1="765" y1="94" x2="765" y2="116" stroke="var(--teal)" stroke-width="2.5" />
+
+                <!-- 2. Opaque boxes NEXT -->
+                <rect x="60" y="16" width="760" height="50" rx="10" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1.6" />
+                <rect x="20" y="116" width="190" height="124" rx="10" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
+                <rect x="237" y="116" width="190" height="124" rx="10" fill="var(--svg-card)" stroke="var(--coral)" stroke-width="2" />
+                <rect x="453" y="116" width="190" height="124" rx="10" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
+                <rect x="670" y="116" width="190" height="124" rx="10" fill="var(--svg-card)" stroke="var(--teal)" stroke-width="2" />
+
+                <!-- 3. Text labels LAST -->
+                <text x="440" y="37" text-anchor="middle" fill="var(--svg-text)" font-size="13.5" font-weight="700">Beyond Standard Methodology (Longer &amp; Costlier)</text>
+                <text x="440" y="55" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">1. Additional Steps  |  2. More Thorough Documentation  |  3. Vigilant Rechecking</text>
+
+                <text x="115" y="144" text-anchor="middle" fill="var(--amber)" font-size="12.5" font-weight="700">System Safety Engineer</text>
+                <text x="115" y="170" text-anchor="middle" fill="var(--svg-text)" font-size="12">Owns system safety</text>
+                <text x="115" y="192" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Logs &amp; monitors hazards</text>
+                <text x="115" y="212" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">start to finish</text>
+
+                <text x="332" y="144" text-anchor="middle" fill="var(--coral)" font-size="12.5" font-weight="700">Formal Risk Analysis</text>
+                <text x="332" y="170" text-anchor="middle" fill="var(--svg-text)" font-size="12">Lifecycle hazard study</text>
+                <text x="332" y="192" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">During design, build,</text>
+                <text x="332" y="212" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">and operation</text>
+
+                <text x="548" y="144" text-anchor="middle" fill="var(--cobalt)" font-size="12.5" font-weight="700">Reliability</text>
+                <text x="548" y="170" text-anchor="middle" fill="var(--svg-text)" font-size="12">Measures failure rate</text>
+                <text x="548" y="192" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Prevents unusable faults</text>
+                <text x="548" y="212" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">over expected lifetime</text>
+
+                <text x="765" y="144" text-anchor="middle" fill="var(--teal)" font-size="12.5" font-weight="700">System-Human Interface</text>
+                <text x="765" y="170" text-anchor="middle" fill="var(--svg-text)" font-size="12">Most difficult area</text>
+                <text x="765" y="192" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Prevents erroneous</text>
+                <text x="765" y="212" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">operator judgment</text>
               </svg>
             </div>
           </figure>
@@ -799,44 +599,199 @@
           <div class="block-c">
             <div class="block-c-bento">
               <div class="bento-card">
-                <h4>ISO 9001 Family</h4>
-                <p>Quality guide updated every five years.</p>
-                <div class="bento-foot">Fresh: Logistics firm aligning dispatch workflows</div>
+                <h4>System Safety Engineer</h4>
+                <p>Logs and tracks hazards start to finish.</p>
+                <div class="bento-foot">Fresh example: railway specialist tracking switch hazards.</div>
               </div>
               <div class="bento-card">
-                <h4>External Assessor</h4>
-                <p>Outside examination required for ISO 9001 certification.</p>
-                <div class="bento-foot">Fresh: Independent auditor inspecting QA logs</div>
+                <h4>Formal Risk Analysis</h4>
+                <p>Evaluates failure scenarios across every lifecycle phase.</p>
+                <div class="bento-foot">Fresh example: modeling power loss in a surgical robot.</div>
               </div>
               <div class="bento-card">
-                <h4>FMEA Technique</h4>
-                <p>Evaluates reliability and failure effects for ISO 9001.</p>
-                <div class="bento-foot">Fresh: Evaluating battery-sensor faults in electric-vehicle code</div>
+                <h4>Reliability</h4>
+                <p>Measures unusable failure rates over expected lifetime.</p>
+                <div class="bento-foot">Fresh example: ten-year failure rate of lane-keep sensors.</div>
               </div>
               <div class="bento-card">
-                <h4>Failure Mode</h4>
-                <p>How a product could fail customer functions.</p>
-                <div class="bento-foot">Fresh: Label software printing blank barcodes</div>
+                <h4>System-Human Interface</h4>
+                <p>Blocks erroneous judgment by human operators.</p>
+                <div class="bento-foot">Fresh example: clear audio-visual cockpit stall alerts.</div>
               </div>
             </div>
-          </div>
 
-          <div class="topic-check" data-correct="1" data-explanation="Becoming ISO 9001 certified requires submitting to an examination by an external assessor.">
-            <div class="quiz-eyebrow">Topic Knowledge Check</div>
-            <p class="quiz-question">A robotics firm follows ISO 9001 guides and internal audits. What is still required for ISO 9001 certification?</p>
-            <div class="quiz-options">
-              <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>Waiting five years for the next standard update.</span></button>
-              <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>Submitting to an examination by an external assessor.</span></button>
-              <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>Replacing dynamic tests with static reviews only.</span></button>
-              <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>Signing a government contractor defense contract.</span></button>
+            <div class="topic-check" data-correct="1" data-explanation="The system-human interface must prevent erroneous operator judgment. Placing an unconfirmed shutdown button right beside an identical oxygen boost button directly violates this design rule.">
+              <div class="quiz-eyebrow">Topic Knowledge Check</div>
+              <p class="quiz-question">An anesthesia machine places its oxygen boost button right beside an identical power-off button with no confirmation prompt, causing a stressed clinician to turn it off by mistake. Which safety-critical area failed?</p>
+              <div class="quiz-options">
+                <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>Reliability, because hardware failed before its expected lifetime.</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>System-human interface, because controls allowed erroneous operator judgment.</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>System safety engineering, because the team skipped agile sprint boards.</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>Thorough documentation, because the manual omitted the firmware date.</span></button>
+              </div>
+              <div class="quiz-feedback" aria-live="polite"></div>
             </div>
-            <div class="quiz-feedback" aria-live="polite"></div>
           </div>
         </section>
 
-        <!-- ============================================================
-             CHAPTER CHECKPOINT & MOCK EXAM
-        ============================================================ -->
+        <!-- TOPIC 5 -->
+        <section id="topic-5" class="topic-section" data-tab-label="5. Risk &amp; Standards">
+          <div class="topic-head">
+            <h2>5. Risk Management, Quality Standards, and Manager's Checklist</h2>
+          </div>
+          <p class="topic-summary">Teams quantify annual risk losses, choose among five response strategies, follow international quality standards, and audit readiness with an eleven-point checklist.</p>
+
+          <div class="block-a-prose">
+            <h3>Quantitative Risk Management</h3>
+            <p><strong>Risk</strong> is the potential of gaining or losing something of value, quantified by three elements: a <strong>risk event</strong>, its <strong>probability</strong> of occurring, and its positive or negative <strong>impact</strong> on business outcomes. Organizations turn these elements into annual dollar estimates with one core formula:</p>
+            <ul>
+              <li><strong class="term-link" data-accent="amber">Annualized rate of occurrence (ARO):</strong> estimates how often (or with what probability) an event will happen in one year. For example, once every two years equals an ARO of <code>0.5</code>.</li>
+              <li><strong class="term-link" data-accent="cobalt">Single loss expectancy (SLE):</strong> estimates the financial loss incurred if the event happens once. For example, one database crash costing $40,000.</li>
+              <li><strong class="term-link" data-accent="coral">Annualized loss expectancy (ALE):</strong> estimates total yearly loss from that risk using <code>ARO &times; SLE = ALE</code>. For example, <code>0.5 &times; $40,000 = $20,000/year</code>, showing a $12,000 yearly control is cost-effective.</li>
+            </ul>
+
+            <h4>Risk Management, Residual Risk, and Five Strategies</h4>
+            <p><strong>Risk management</strong> identifies, monitors, and limits risks to an acceptable level, while the smaller risk remaining after controls are applied is called <strong>residual risk</strong>. Teams address threats with five strategies:</p>
+            <ul>
+              <li><strong>Acceptance:</strong> accepts a risk when the cost of avoiding it outweighs the potential loss. For example, tolerating minor formatting glitches in an internal tool.</li>
+              <li><strong>Avoidance:</strong> eliminates the vulnerability completely; it is most effective, though often impossible. For example, removing an unused legacy login module from a hospital portal.</li>
+              <li><strong>Mitigation:</strong> reduces either the likelihood or the impact of a risk event. For example, enforcing strict input checks and automated error logging on billing servers.</li>
+              <li><strong>Redundancy:</strong> provides multiple interchangeable components performing one function to cope with failures. For example, using a <strong>redundant array of independent disks (RAID)</strong> to mirror data across drives so one failed disk causes no loss.</li>
+              <li><strong>Transference:</strong> buys insurance or outsources risk management to a third party by contract. For example, purchasing business-interruption insurance to cover outage losses.</li>
+            </ul>
+
+            <div class="anchor-box">
+              <div class="anchor-title">Putting It All Together: Protecting an Online Store Database</div>
+              <p class="anchor-scenario">Hold one e-commerce database threat constant to contrast all five strategies and residual risk:</p>
+              <ul class="anchor-list">
+                <li>Stopping all storage of customer payment-card numbers on store servers &rarr; <strong>Avoidance</strong></li>
+                <li>Patching database servers weekly and encrypting nightly snapshots &rarr; <strong>Mitigation</strong></li>
+                <li>Running a hot-standby mirrored database cluster (using RAID storage) &rarr; <strong>Redundancy</strong></li>
+                <li>Contracting a managed cloud hosting SLA to carry hardware-outage liability &rarr; <strong>Transference</strong></li>
+                <li>Skipping a third backup generator for a rare storm because cost exceeds loss &rarr; <strong>Acceptance (residual risk)</strong></li>
+              </ul>
+            </div>
+          </div>
+
+          <figure class="block-b-figure">
+            <div class="block-b-head"><h3 class="block-b-title">Quantitative Risk Formula, Online Store Strategies, and Residual Risk</h3></div>
+            <div class="block-b-canvas">
+              <svg viewBox="0 0 880 264" role="img" aria-label="Diagram showing ARO times SLE equals ALE flowing into five online store database risk strategies and residual risk">
+                <!-- 1. Background and connectors FIRST -->
+                <rect x="0" y="0" width="880" height="264" rx="10" fill="var(--svg-bg)" />
+                <path d="M 720 102 L 720 118 L 345 118 L 345 138" fill="none" stroke="var(--coral)" stroke-width="2.2" />
+                <line x1="655" y1="190" x2="690" y2="190" stroke="var(--sage)" stroke-width="2.2" />
+
+                <!-- 2. Opaque boxes NEXT -->
+                <rect x="35" y="18" width="220" height="84" rx="10" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
+                <circle cx="285" cy="60" r="16" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1.5" />
+                <rect x="315" y="18" width="220" height="84" rx="10" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
+                <circle cx="565" cy="60" r="16" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1.5" />
+                <rect x="595" y="18" width="250" height="84" rx="10" fill="var(--svg-card)" stroke="var(--coral)" stroke-width="2" />
+                <rect x="35" y="138" width="620" height="106" rx="10" fill="var(--svg-card)" stroke="var(--svg-border)" stroke-width="1.6" />
+                <rect x="690" y="138" width="155" height="106" rx="10" fill="var(--svg-elev)" stroke="var(--sage)" stroke-width="2" />
+
+                <!-- 3. Text labels LAST -->
+                <text x="145" y="43" text-anchor="middle" fill="var(--amber)" font-size="13.5" font-weight="700">ARO (Rate / Year)</text>
+                <text x="145" y="65" text-anchor="middle" fill="var(--svg-text)" font-size="13" font-weight="600">0.5 per year</text>
+                <text x="145" y="86" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Once every 2 years</text>
+
+                <text x="285" y="66" text-anchor="middle" fill="var(--svg-text)" font-size="20" font-weight="700">&times;</text>
+
+                <text x="425" y="43" text-anchor="middle" fill="var(--cobalt)" font-size="13.5" font-weight="700">SLE (Single Loss)</text>
+                <text x="425" y="65" text-anchor="middle" fill="var(--svg-text)" font-size="13" font-weight="600">$40,000</text>
+                <text x="425" y="86" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Loss per outage</text>
+
+                <text x="565" y="66" text-anchor="middle" fill="var(--svg-text)" font-size="20" font-weight="700">=</text>
+
+                <text x="720" y="43" text-anchor="middle" fill="var(--coral)" font-size="13.5" font-weight="700">ALE (Annual Loss)</text>
+                <text x="720" y="65" text-anchor="middle" fill="var(--svg-text)" font-size="13" font-weight="600">$20,000 / year</text>
+                <text x="720" y="86" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Guides control budget</text>
+
+                <text x="345" y="164" text-anchor="middle" fill="var(--svg-text)" font-size="13" font-weight="700">Five Strategies (Online Store Database)</text>
+                <text x="345" y="191" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Avoidance (No stored cards)  |  Mitigation (Patches &amp; encryption)  |  Redundancy (RAID cluster)</text>
+                <text x="345" y="217" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Transference (Managed cloud SLA)  |  Acceptance (Skip 3rd generator)</text>
+
+                <text x="767" y="172" text-anchor="middle" fill="var(--sage)" font-size="13.5" font-weight="700">Residual Risk</text>
+                <text x="767" y="196" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Risk remaining</text>
+                <text x="767" y="216" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">after controls</text>
+              </svg>
+            </div>
+          </figure>
+
+          <div class="block-a-prose">
+            <h3>Quality Management Standards</h3>
+            <p>Organizations also prove software dependability through recognized international quality certification and structured failure analysis. These tools turn abstract quality goals into auditable engineering routines.</p>
+            <ul>
+              <li><strong>International Organization for Standardization (ISO) 9001 family of standards:</strong> guides quality products, services, and management and is updated every five years. Certification requires passing an examination by an external assessor.</li>
+              <li><strong>Failure mode and effects analysis (FMEA):</strong> is a technique used to build ISO 9001-compliant quality systems by evaluating reliability and determining the effects of system and equipment failures. For example, tracing how each brake sensor fault affects stopping distance.</li>
+              <li><strong>Failure mode:</strong> describes how a product or process could fail to perform the functions expected by the customer. For example, a payment gateway freezing silently instead of confirming a charge.</li>
+            </ul>
+
+            <h3>Manager's Checklist for Improving Software Quality</h3>
+            <p>Software leaders need a practical way to test whether quality values actually reach daily project work. This eleven-point checklist audits both management discipline and hands-on testing and safety practices.</p>
+
+            <h4>Leadership, Process, and Accountability</h4>
+            <ul>
+              <li>Has senior management committed to developing quality software?</li>
+              <li>Has Capability Maturity Model Integration (CMMI) been used to evaluate the development process?</li>
+              <li>Has the company adopted a standard software development methodology?</li>
+              <li>Does the methodology emphasize defining, measuring, and refining process and product quality?</li>
+              <li>Are project managers and team members trained in using this methodology?</li>
+              <li>Are project managers and team members held accountable for following this methodology?</li>
+            </ul>
+
+            <h4>Early Error Removal, Testing, and Safety</h4>
+            <ul>
+              <li>Is a strong effort made to identify and remove errors as early as possible?</li>
+              <li>Are both static and dynamic software testing methods applied?</li>
+              <li>Are both white-box and black-box testing methods used?</li>
+              <li>Has an honest assessment determined whether the software is safety critical?</li>
+              <li>If safety critical, are extra tools used (project safety engineer, hazard logs, safety reviews)?</li>
+            </ul>
+          </div>
+
+          <div class="block-c">
+            <div class="block-c-versus">
+              <div class="versus-pair">
+                <div class="versus-card">
+                  <h4>Risk Avoidance</h4>
+                  <p>Eliminates the vulnerability entirely. Fresh example: disabling public file uploads on a static brochure site.</p>
+                </div>
+                <span class="versus-badge">VS</span>
+                <div class="versus-card">
+                  <h4>Risk Mitigation</h4>
+                  <p>Lowers likelihood or impact while keeping the activity. Fresh example: scanning uploaded files for malware.</p>
+                </div>
+              </div>
+              <div class="versus-pair">
+                <div class="versus-card">
+                  <h4>Risk Redundancy</h4>
+                  <p>Uses interchangeable backup components to survive faults. Fresh example: dual power supplies on a hospital server.</p>
+                </div>
+                <span class="versus-badge">VS</span>
+                <div class="versus-card">
+                  <h4>Risk Transference</h4>
+                  <p>Pays an insurer or third party to carry the risk. Fresh example: hiring a certified processor for card liability.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="topic-check" data-correct="1" data-explanation="Annualized loss expectancy equals ARO multiplied by SLE: 0.25 times $80,000 equals $20,000 per year.">
+              <div class="quiz-eyebrow">Topic Knowledge Check</div>
+              <p class="quiz-question">A clinic estimates a billing-server failure costs $80,000 per incident (SLE) with a 0.25 annual probability (ARO). What is its annualized loss expectancy (ALE)?</p>
+              <div class="quiz-options">
+                <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>$2,000 per year in expected annual outage losses.</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>$20,000 per year in expected annual outage losses.</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>$60,000 per year in expected annual outage losses.</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>$320,000 per year in expected annual outage losses.</span></button>
+              </div>
+              <div class="quiz-feedback" aria-live="polite"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CHECKPOINT -->
         <section id="chapter-checkpoint" class="checkpoint" data-tab-label="Checkpoint">
           <div class="checkpoint-head">
             <div>
@@ -853,100 +808,100 @@
 {
   "questions": [
     {
-      "scenario": "A software vendor rushes version 1.0 of its accounting suite to market after cutting testing budgets.",
-      "question": "Why do many organizations avoid the first release of major software in critical systems?",
+      "scenario": "A homeowner is injured when flawed alarm software fails to sound during a fire. In court, the plaintiff proves only that the software was defective and caused the injury, without proving programmer carelessness.",
+      "question": "Which product liability claim allows a plaintiff to win without proving negligence or intent?",
       "options": [
-        "First releases legally bar buyers from filing strict liability claims.",
-        "First releases cannot connect to databases or decision support tools.",
-        "First releases often contain many defects that cause user problems.",
-        "First releases must wait five years before external audits occur."
-      ],
-      "correctAnswerIndex": 2,
-      "explanation": "Time-to-market pressure cuts quality resources, so many organizations avoid version one or prohibit it in critical systems because first releases often have many defects."
-    },
-    {
-      "scenario": "A buyer sues a vendor after a purchased logistics app fails promised performance standards.",
-      "question": "Why is a breach-of-warranty claim typically difficult for software buyers to prove?",
-      "options": [
-        "A valid contract is required, and suppliers write warranties to limit liability.",
-        "The buyer must prove criminal intent and willful carelessness by engineers.",
-        "Lawsuits are barred unless physical injury occurred at the customer site.",
-        "The buyer must show the supplier skipped ISO 9001 five-year updates."
-      ],
-      "correctAnswerIndex": 0,
-      "explanation": "Winning breach of warranty requires a valid unfulfilled contract, and software suppliers draft warranty wording specifically to limit their liability."
-    },
-    {
-      "scenario": "A lead debates investing in early design reviews and Quality Assurance (QA) versus patching bugs after release.",
-      "question": "Which statement accurately reflects early defect removal and development methodologies?",
-      "options": [
-        "Fixing defects after distribution costs roughly the same as during design.",
-        "Quality Assurance (QA) should run only during final user acceptance tests.",
-        "Using a standard methodology guarantees zero defects in shipped code.",
-        "Early fixes can cost up to 100 times less and methodologies curb negligence."
-      ],
-      "correctAnswerIndex": 3,
-      "explanation": "Removing a defect early can cost up to 100 times less than post-distribution fixes, QA runs at each stage, and a methodology lowers errors and makes negligence harder to prove."
-    },
-    {
-      "scenario": "Teams previously managed plans per project, but leadership now rolls out standardized procedures and tools across the entire company proactively.",
-      "question": "Which CMMI-Development (CMMI-DEV) level transition occurred?",
-      "options": [
-        "From Level 1 (Initial) directly to Level 5 (Optimizing) with new tools.",
-        "From Level 2 (Managed) project control to Level 3 (Defined) org standards.",
-        "From Level 3 (Defined) downward to Level 2 (Managed) reactive tracking.",
-        "From Level 4 (Quantitatively Managed) to Level 1 (Initial) ad-hoc work."
+        "Breach of warranty, because every buyer receives an implied contract promise.",
+        "Strict liability, because proving a defect and resulting injury is sufficient.",
+        "Contributory negligence, because the homeowner had no access to the code.",
+        "Misrepresentation, because the alarm failed to behave as advertised."
       ],
       "correctAnswerIndex": 1,
-      "explanation": "Level 2 (Managed) controls processes at the project level (often reactive), whereas Level 3 (Defined) defines standards, procedures, and tools organization-wide proactively."
+      "explanation": "Strict liability holds the defendant responsible regardless of negligence or intent; the plaintiff only needs to prove the software was defective or unreasonably dangerous and caused the injury."
     },
     {
-      "scenario": "An engineering firm wins a contract to build software for hospital radiation therapy machines.",
-      "question": "Which assumption and role apply to this safety-critical system?",
+      "scenario": "An aviation vendor faces a strict liability lawsuit over an autopilot alert. The vendor proves the software was built word-for-word to mandatory specifications issued by a federal aviation agency.",
+      "question": "Which strict liability defense applies to this vendor?",
       "options": [
-        "Standard methodology alone ensures safety if black-box tests pass.",
-        "System-human interfaces can be simplified after coding finishes.",
-        "Standard methodology is not enough; a safety engineer tracks hazards.",
-        "Safety-critical builds finish faster because documentation is trimmed."
-      ],
-      "correctAnswerIndex": 2,
-      "explanation": "Safety does not automatically follow standard methodology; safety-critical builds require extra steps, thorough documentation, vigilant rechecking, and a system safety engineer logging hazards start to finish."
-    },
-    {
-      "scenario": "A payment gateway faces an outage risk with an Annualized Rate of Occurrence (ARO) of 0.4 per year and a Single Loss Expectancy (SLE) of $50,000.",
-      "question": "What is the Annualized Loss Expectancy (ALE)?",
-      "options": [
-        "$12,500 per year by dividing the single loss by four.",
-        "$20,000 per year by multiplying 0.4 by $50,000.",
-        "$50,000 per year because annual rates do not scale loss.",
-        "$125,000 per year by dividing $50,000 by 0.4."
-      ],
-      "correctAnswerIndex": 1,
-      "explanation": "Using ARO x SLE = ALE, multiplying 0.4 events/year by $50,000 yields an Annualized Loss Expectancy (ALE) of $20,000 per year."
-    },
-    {
-      "scenario": "A warehouse permanently disables removable drive ports on its kiosks to eliminate a tampering vulnerability, while contracting an outside firm to manage breach liability.",
-      "question": "Which two risk management strategies did the warehouse combine?",
-      "options": [
-        "Acceptance to ignore tampering and Redundancy to mirror kiosk drives.",
-        "Mitigation to lower odds slightly and Acceptance to absorb all losses.",
-        "Redundancy using RAID arrays and Mitigation via static code reviews.",
-        "Avoidance to eliminate the vulnerability and Transference via third-party contract."
+        "Doctrine of supervening event, because weather changed after delivery.",
+        "Contributory negligence, because pilots should have overridden the alert.",
+        "Expired statute of limitations, because the contract began years earlier.",
+        "Government contractor defense, because it met exact government specifications."
       ],
       "correctAnswerIndex": 3,
-      "explanation": "Eliminating the underlying vulnerability altogether is Avoidance, while contracting a third party to manage risk (or buying insurance) is Transference."
+      "explanation": "The government contractor defense protects a manufacturer sued under strict liability when the product was built strictly to exact government agency specifications."
     },
     {
-      "scenario": "A vendor prepares for ISO 9001 certification by listing how billing code could fail customer functions and evaluating each failure's reliability impact.",
-      "question": "Which technique and concept describe this work?",
+      "scenario": "A software company adopts a proven development methodology defining activities, responsibilities, techniques, and quality guidelines across every phase.",
+      "question": "How does following an effective development methodology protect the manufacturer legally?",
       "options": [
-        "Failure Mode and Effects Analysis (FMEA) examining each failure mode.",
-        "Black-box acceptance testing verifying links across subsystems.",
-        "Strict liability defense relying on the doctrine of supervening event.",
-        "Decision Support System (DSS) modeling for schedule trade-offs."
+        "It reduces software errors and makes negligence harder to prove.",
+        "It removes any need for written warranty contracts with buyers.",
+        "It guarantees automatic immunity from every strict liability claim.",
+        "It transfers all financial defect liability directly to outside insurers."
       ],
       "correctAnswerIndex": 0,
-      "explanation": "Failure Mode and Effects Analysis (FMEA) evaluates reliability and failure effects for ISO 9001 compliance, while a failure mode describes how a product or process could fail customer functions."
+      "explanation": "Using an effective methodology reduces software defects and demonstrates reasonable professional care, making negligence much harder to prove."
+    },
+    {
+      "scenario": "After checking individual modules for a university portal, engineers combine the catalog, waitlist, and billing units into one subsystem to verify that linkages among them operate properly.",
+      "question": "Which stage of software testing is the team performing?",
+      "options": [
+        "Unit testing, because individual modules are verified in isolation.",
+        "Static testing, because linkages are inspected without running code.",
+        "Integration testing, because combined units are checked for working linkages.",
+        "User acceptance testing, because students evaluate the completed portal."
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Integration testing combines individual software units into an integrated subsystem to verify that linkages among them work properly."
+    },
+    {
+      "scenario": "An organization replaces inconsistent project habits with well-understood processes, standards, procedures, and tools applied proactively across every engineering group in the company.",
+      "question": "Which CMMI-Development (CMMI-DEV) maturity level has the organization reached?",
+      "options": [
+        "Level 2 (Managed), where processes are controlled inside single projects.",
+        "Level 3 (Defined), where standards are defined proactively company-wide.",
+        "Level 4 (Quantitatively Managed), where statistical tools govern numeric targets.",
+        "Level 5 (Optimizing), where innovations continually improve process performance."
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Level 3 (Defined) establishes well-characterized processes, standards, procedures, and tools proactively across the entire organization."
+    },
+    {
+      "scenario": "On a radiation-therapy software project, one specialist operates a logging and monitoring system to track every hazard from project start to finish.",
+      "question": "Which role carries this start-to-finish hazard tracking responsibility?",
+      "options": [
+        "The system safety engineer, who owns safety and tracks hazards throughout.",
+        "The external ISO assessor, who inspects quality systems every five years.",
+        "The black-box tester, who verifies external outputs before customer shipping.",
+        "The user acceptance lead, who directs final checks by hospital operators."
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "A system safety engineer owns system safety and uses a logging and monitoring system to track hazards from project start to finish."
+    },
+    {
+      "scenario": "To keep an airline reservation database running even if a disk fails during peak travel, engineers mirror data across a redundant array of independent disks (RAID).",
+      "question": "Which risk management strategy does this design represent?",
+      "options": [
+        "Acceptance, because the airline absorbs drive failures without extra controls.",
+        "Avoidance, because the airline removes all physical storage from its servers.",
+        "Redundancy, because interchangeable backup components perform one function.",
+        "Transference, because an insurance policy pays whenever a drive fails."
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Redundancy provides multiple interchangeable components performing a single function to handle failures, with RAID as the classic example."
+    },
+    {
+      "scenario": "A medical-device firm prepares for an external assessor exam under a quality standard updated every five years, while using an analysis technique to study component reliability and failure effects.",
+      "question": "Which standard and engineering technique is the firm using?",
+      "options": [
+        "CMMI-DEV and black-box testing, to check outputs without reading code.",
+        "Waterfall methodology and static testing, to inspect designs before coding.",
+        "Strict liability defense and residual risk, to estimate annual lawsuit costs.",
+        "ISO 9001 certification and failure mode and effects analysis (FMEA)."
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "ISO 9001 is updated every five years and requires an external assessor examination, while failure mode and effects analysis (FMEA) evaluates reliability and failure effects to build ISO 9001-compliant systems."
     }
   ]
 }
@@ -954,11 +909,11 @@
         </section>
 
         <nav class="chapter-footer-nav" aria-label="Chapter navigation">
-          <div><a class="btn" href="chapter-06.html">&larr; Chapter 6: Intellectual Property</a></div>
+          <div><a class="btn" href="chapter-06.html">&larr; Prev: Chapter 6</a></div>
           <div>
             <button id="mark-complete-btn" class="btn" type="button">Mark Chapter Complete</button>
           </div>
-          <div><a class="btn btn-primary" href="chapter-08.html">Chapter 8: The Impact of Information Technology on Society &rarr;</a></div>
+          <div><a class="btn btn-primary" href="chapter-08.html">Next: Chapter 8 &rarr;</a></div>
         </nav>
       </div>
     </main>

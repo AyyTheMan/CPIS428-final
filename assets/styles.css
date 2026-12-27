@@ -444,29 +444,32 @@ kbd {
 
 .topic-summary {
   margin: 0 0 1.65rem;
-  padding-bottom: 1.25rem;
-  border-bottom: 1px solid var(--border);
+  padding: 0.95rem 1.2rem;
+  border-radius: 10px;
+  background: var(--surface-elev);
+  border: 1px solid var(--border);
   color: var(--text-muted);
-  font-size: 1.03rem;
+  font-size: 0.98rem;
+  line-height: 1.6;
   max-width: none;
 }
 
-/* Block A: Full-Width Prose, Highlighter Lead-Ins, Scannable Lists, Anchor & Pull-Quote */
+/* Block A: Full-Width Readable Prose, Clean Subheadings, Scannable Lists, Anchor & Pull-Quote */
 .block-a-prose { max-width: none; }
 .block-a-prose p { margin: 0 0 1.05rem; color: #ddd7cc; }
 .block-a-prose h3 {
-  margin: 1.6rem 0 0.6rem;
+  margin: 1.75rem 0 0.65rem;
   font-family: var(--font-serif);
   font-size: 1.32rem;
   color: #f7f3eb;
 }
 .block-a-prose h4 {
-  margin: 1.5rem 0 0.65rem;
-  font-size: 0.76rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.13em;
-  color: var(--amber);
+  margin: 1.5rem 0 0.55rem;
+  font-family: var(--font-sans);
+  font-size: 1.03rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #f4efe6;
 }
 
 .block-a-prose ul,
@@ -475,7 +478,7 @@ kbd {
   padding-left: 1.5rem;
   display: flex;
   flex-direction: column;
-  gap: 0.8rem;
+  gap: 0.78rem;
   color: #ddd7cc;
 }
 
@@ -483,8 +486,11 @@ kbd {
 .block-a-prose ul li::marker { color: var(--terracotta); }
 .block-a-prose ol li::marker { color: var(--amber); font-family: var(--font-mono); font-weight: 700; }
 
-/* Warm Highlighter emphasis on list lead-in terms & .hl spans */
-.block-a-prose li > strong:first-child,
+/* Clean bold lead-ins on list items; subtle highlight reserved for explicit .hl spans */
+.block-a-prose li > strong:first-child {
+  color: #f7f3eb;
+  font-weight: 700;
+}
 .hl {
   background: var(--amber-bg);
   color: #f8d48c;
