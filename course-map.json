@@ -2,7 +2,7 @@
   "courseTitle": "Professional Computing Issues (Final)",
   "courseCode": "CPIS 428",
   "courseSlug": "cpis428-final",
-  "description": "Plain-English study lessons, synced visual diagrams, quick references, and chapter mock exams for CPIS 428 Final Exam chapters (Chapters 3 to 10, Lectures 6 to 13).",
+  "description": "Plain-English study lessons, synced visual diagrams, quick references, and interactive Final Exam Drills (Scenario Analysis <=12 words, Repair the Action Plan, HINTS Box, Identify the Incorrect Statement) for CPIS 428 Chapters 3 to 10 (Lectures 6 to 13).",
   "chapters": [
     {
       "id": "ch03",
@@ -213,7 +213,7 @@
       "pastExamMatches": [],
       "built": true,
       "alreadyTaught": "Strictly Lecture 12 concepts: Social media definition, 8 features, 7 types, social networking platform, Top 10 global MAUs & Oct 2023 context, Feb 2025 Global Overview (5.24B identities, +0.5% QoQ/+4.1% YoY, 2h 21m/day, 6.8 platforms/mo, 63.9% pop, 86.6% 18+, 94.2% Internet, 45.4% F/54.6% M), Social network marketing (37% discovery, 2 objectives, $16B->$31B->$207.1B spend, 2 advantages), Organic & Viral marketing, Paid media (CPM vs. CPC), Earned media & Google ranking, Hiring screening (4 rejection triggers), Customer service monitoring, Social shopping platforms (revenue & 5 examples), Cyberabuse/Cyberbullying/Cyberstalking & 8 prevention tips, Inappropriate content/terms of use/revenge porn, Employee social media (U.S. First Amendment vs. private employers, ~18% firings, social media policy), 8x driving accident risk & self-image manipulation.",
-      "studyMinutes": 24
+      "studyMinutes": 25
     },
     {
       "id": "ch10",

@@ -48,7 +48,7 @@
       const h2 = pane.querySelector("h2");
       const rawTitle = pane.dataset.tabLabel || (h2 ? h2.textContent.trim() : "Topic " + (idx + 1));
       const shortLabel = isCheckpoint
-        ? "Checkpoint"
+        ? (pane.dataset.tabLabel || "Checkpoint")
         : rawTitle.length > 30
         ? rawTitle.slice(0, 28) + "…"
         : rawTitle;
@@ -895,7 +895,7 @@
     });
   }
 
-  /* 7. Chapter Checkpoint (Practice Mode with Retry + Mock Exam Mode) */
+  /* 7. Chapter Checkpoint (Final Exam Drills + Optional MCQ Practice / Mock Exam) */
   function initCheckpoint() {
     const section = document.querySelector(".checkpoint");
     if (!section) return;
@@ -905,13 +905,15 @@
     if (!dataEl || !bodyEl) return;
 
     let questions = [];
+    let examDrills = [];
     try {
       const parsed = JSON.parse(dataEl.textContent);
       questions = Array.isArray(parsed) ? parsed : parsed.questions || [];
+      examDrills = Array.isArray(parsed) ? [] : parsed.examDrills || [];
     } catch {
       return;
     }
-    if (!questions.length) return;
+    if (!questions.length && !examDrills.length) return;
 
     let timerHandle = null;
     let elapsedSeconds = 0;
@@ -925,6 +927,29 @@
 
     function formatTime(secs) {
       return String(Math.floor(secs / 60)).padStart(2, "0") + ":" + String(secs % 60).padStart(2, "0");
+    }
+
+    function countWords(text) {
+      const clean = (text || "").trim();
+      return clean ? clean.split(/\s+/).length : 0;
+    }
+
+    function renderKeyTermChips(terms, userText) {
+      if (!terms || !terms.length) return null;
+      const row = document.createElement("div");
+      row.className = "key-terms-row";
+      const label = document.createElement("span");
+      label.textContent = "Key exam terms:";
+      row.appendChild(label);
+      const low = (userText || "").toLowerCase();
+      terms.forEach((term) => {
+        const chip = document.createElement("span");
+        const matched = low && low.includes(term.toLowerCase());
+        chip.className = "key-term-chip" + (matched ? " is-hit" : "");
+        chip.textContent = matched ? "✓ " + term : term;
+        row.appendChild(chip);
+      });
+      return row;
     }
 
     function appendExplanation(container, q, isRight) {
@@ -943,6 +968,664 @@
       }
     }
 
+    function renderExamDrills(activeFilter) {
+      bodyEl.innerHTML = "";
+      const filter = activeFilter || "all";
+
+      const counts = {
+        all: examDrills.length,
+        scenario: examDrills.filter((d) => d.type === "scenario").length,
+        repair: examDrills.filter((d) => d.type === "repair").length,
+        hints: examDrills.filter((d) => d.type === "hints").length,
+        incorrect: examDrills.filter((d) => d.type === "incorrect").length
+      };
+
+      const toolbar = document.createElement("div");
+      toolbar.className = "drill-toolbar";
+
+      const filtersWrap = document.createElement("div");
+      filtersWrap.className = "drill-filters";
+      const filterDefs = [
+        { id: "all", label: "All (" + counts.all + ")" },
+        { id: "scenario", label: "Scenario <=12w (" + counts.scenario + ")" },
+        { id: "repair", label: "Repair Action Plan (" + counts.repair + ")" },
+        { id: "hints", label: "HINTS Box (" + counts.hints + ")" },
+        { id: "incorrect", label: "Incorrect Statement (" + counts.incorrect + ")" }
+      ];
+      filterDefs.forEach((f) => {
+        if (f.id !== "all" && counts[f.id] === 0) return;
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "drill-filter-btn" + (filter === f.id ? " is-active" : "");
+        btn.textContent = f.label;
+        btn.addEventListener("click", () => renderExamDrills(f.id));
+        filtersWrap.appendChild(btn);
+      });
+
+      const rightMeta = document.createElement("div");
+      rightMeta.className = "drill-meta-right";
+      const masteredStatus = document.createElement("span");
+      const resetAllBtn = document.createElement("button");
+      resetAllBtn.type = "button";
+      resetAllBtn.className = "btn btn-sm";
+      resetAllBtn.textContent = "Reset Drills";
+      resetAllBtn.addEventListener("click", () => renderExamDrills(filter));
+      rightMeta.appendChild(masteredStatus);
+      rightMeta.appendChild(resetAllBtn);
+
+      toolbar.appendChild(filtersWrap);
+      toolbar.appendChild(rightMeta);
+      bodyEl.appendChild(toolbar);
+
+      const visibleDrills = filter === "all" ? examDrills : examDrills.filter((d) => d.type === filter);
+      const states = new Array(visibleDrills.length).fill("open");
+      function syncStatus() {
+        const done = states.filter((s) => s === "done").length;
+        masteredStatus.textContent = "Completed: " + done + " / " + visibleDrills.length;
+      }
+      syncStatus();
+
+      const list = document.createElement("div");
+      list.className = "checkpoint-q-list";
+
+      visibleDrills.forEach((d, idx) => {
+        const card = document.createElement("div");
+        card.className = "drill-card";
+
+        const head = document.createElement("div");
+        head.className = "drill-card-head";
+        const badges = document.createElement("div");
+        badges.className = "drill-badges";
+
+        const typeBadge = document.createElement("span");
+        const typeLabels = {
+          scenario: "Scenario Analysis • Max 12 Words",
+          repair: "Repair the Action Plan • Detect & Replace",
+          hints: "Choose from the HINTS Box",
+          incorrect: "Identify the Incorrect Statement"
+        };
+        typeBadge.className = "drill-badge is-" + d.type;
+        typeBadge.textContent = typeLabels[d.type] || d.type;
+        badges.appendChild(typeBadge);
+
+        if (d.topic) {
+          const topicEl = document.createElement("span");
+          topicEl.className = "drill-topic-pill";
+          topicEl.textContent = d.topic;
+          badges.appendChild(topicEl);
+        }
+
+        const numEl = document.createElement("span");
+        numEl.className = "checkpoint-q-num";
+        numEl.textContent = "Drill " + (idx + 1) + " of " + visibleDrills.length;
+
+        head.appendChild(badges);
+        head.appendChild(numEl);
+        card.appendChild(head);
+
+        /* --- FORMAT 1: SCENARIO ANALYSIS (MAX 12 WORDS) --- */
+        if (d.type === "scenario") {
+          if (d.scenario) {
+            const scen = document.createElement("p");
+            scen.className = "checkpoint-scenario";
+            scen.textContent = d.scenario;
+            card.appendChild(scen);
+          }
+
+          const prompt = document.createElement("p");
+          prompt.className = "quiz-question";
+          prompt.textContent = d.prompt;
+          card.appendChild(prompt);
+
+          const wrap = document.createElement("div");
+          wrap.className = "drill-input-wrap";
+
+          const input = document.createElement("input");
+          input.type = "text";
+          input.className = "drill-text-input";
+          input.placeholder = "Write a concise short phrase (no more than 12 words)...";
+          input.setAttribute("aria-label", "Short phrase answer, maximum 12 words");
+
+          const counterRow = document.createElement("div");
+          counterRow.className = "drill-input-row";
+          const counter = document.createElement("span");
+          counter.className = "word-counter";
+          counter.textContent = "0 / 12 words";
+          counterRow.appendChild(counter);
+
+          function updateCounter() {
+            const wc = countWords(input.value);
+            counter.className = "word-counter" + (wc === 0 ? "" : wc <= 12 ? " is-ok" : " is-over");
+            counter.textContent = wc <= 12 ? wc + " / 12 words" : wc + " / 12 words (Over limit!)";
+            input.classList.toggle("is-over-limit", wc > 12);
+          }
+          input.addEventListener("input", updateCounter);
+
+          wrap.appendChild(input);
+          wrap.appendChild(counterRow);
+          card.appendChild(wrap);
+
+          const actions = document.createElement("div");
+          actions.className = "drill-actions";
+          const checkBtn = document.createElement("button");
+          checkBtn.type = "button";
+          checkBtn.className = "btn btn-primary btn-sm";
+          checkBtn.textContent = "Check Answer";
+
+          const retryBtn = document.createElement("button");
+          retryBtn.type = "button";
+          retryBtn.className = "btn btn-sm";
+          retryBtn.textContent = "Retry";
+          retryBtn.hidden = true;
+
+          actions.appendChild(checkBtn);
+          actions.appendChild(retryBtn);
+          card.appendChild(actions);
+
+          const ansBox = document.createElement("div");
+          ansBox.className = "drill-answer-box";
+          card.appendChild(ansBox);
+
+          function revealScenario() {
+            const wc = countWords(input.value);
+            const modelWc = countWords(d.modelAnswer);
+            ansBox.innerHTML = "";
+            ansBox.className = "drill-answer-box is-visible" + (wc > 12 ? " is-wrong" : "");
+
+            if (wc > 12) {
+              const warn = document.createElement("div");
+              warn.innerHTML = "<strong>Word-limit warning:</strong> Your draft has " + wc + " words. Trim it to 12 words or fewer on the exam.";
+              ansBox.appendChild(warn);
+            }
+
+            const modelLabel = document.createElement("div");
+            modelLabel.innerHTML = "<strong>Model Short-Phrase Answer (" + modelWc + " words):</strong>";
+            ansBox.appendChild(modelLabel);
+
+            const phrase = document.createElement("div");
+            phrase.className = "model-phrase";
+            phrase.textContent = d.modelAnswer;
+            ansBox.appendChild(phrase);
+
+            const chips = renderKeyTermChips(d.keyTerms, input.value);
+            if (chips) ansBox.appendChild(chips);
+
+            if (d.explanation) {
+              const why = document.createElement("div");
+              why.textContent = d.explanation;
+              ansBox.appendChild(why);
+            }
+
+            const selfRow = document.createElement("div");
+            selfRow.className = "self-grade-row";
+            const selfTxt = document.createElement("span");
+            selfTxt.textContent = "Self-check:";
+            const gotBtn = document.createElement("button");
+            gotBtn.type = "button";
+            gotBtn.className = "btn btn-sm";
+            gotBtn.textContent = "Got It";
+            const revBtn = document.createElement("button");
+            revBtn.type = "button";
+            revBtn.className = "btn btn-sm";
+            revBtn.textContent = "Review Again";
+            gotBtn.addEventListener("click", () => {
+              states[idx] = "done";
+              card.classList.add("is-mastered");
+              card.classList.remove("is-review");
+              ansBox.className = "drill-answer-box is-visible is-correct";
+              syncStatus();
+            });
+            revBtn.addEventListener("click", () => {
+              states[idx] = "review";
+              card.classList.add("is-review");
+              card.classList.remove("is-mastered");
+              syncStatus();
+            });
+            selfRow.appendChild(selfTxt);
+            selfRow.appendChild(gotBtn);
+            selfRow.appendChild(revBtn);
+            ansBox.appendChild(selfRow);
+
+            retryBtn.hidden = false;
+          }
+
+          checkBtn.addEventListener("click", revealScenario);
+          input.addEventListener("keydown", (e) => {
+            if (e.key === "Enter") {
+              e.preventDefault();
+              revealScenario();
+            }
+          });
+          retryBtn.addEventListener("click", () => {
+            input.value = "";
+            updateCounter();
+            ansBox.className = "drill-answer-box";
+            ansBox.innerHTML = "";
+            retryBtn.hidden = true;
+            states[idx] = "open";
+            card.classList.remove("is-mastered", "is-review");
+            syncStatus();
+            input.focus();
+          });
+        }
+
+        /* --- FORMAT 2: REPAIR THE ACTION PLAN (DETECT & REPLACE) --- */
+        else if (d.type === "repair") {
+          if (d.scenario) {
+            const scen = document.createElement("p");
+            scen.className = "checkpoint-scenario";
+            scen.textContent = d.scenario;
+            card.appendChild(scen);
+          }
+
+          if (d.planTitle) {
+            const title = document.createElement("h4");
+            title.className = "repair-plan-title";
+            title.textContent = d.planTitle;
+            card.appendChild(title);
+          }
+
+          const step1Label = document.createElement("div");
+          step1Label.className = "repair-sub-label";
+          step1Label.textContent = "Step 1: Click the ONE incorrect step in this action plan";
+          card.appendChild(step1Label);
+
+          let pickedIdx = null;
+          let checked = false;
+          const stepsWrap = document.createElement("div");
+          stepsWrap.className = "repair-steps";
+          const stepBtns = [];
+
+          (d.steps || []).forEach((st, sIdx) => {
+            const sBtn = document.createElement("button");
+            sBtn.type = "button";
+            sBtn.className = "repair-step-btn";
+            const badge = document.createElement("span");
+            badge.className = "repair-step-num";
+            badge.textContent = "Step " + (sIdx + 1);
+            const txt = document.createElement("span");
+            txt.textContent = st;
+            sBtn.appendChild(badge);
+            sBtn.appendChild(txt);
+            sBtn.addEventListener("click", () => {
+              if (checked) return;
+              pickedIdx = sIdx;
+              stepBtns.forEach((b, i) => b.classList.toggle("is-selected", i === sIdx));
+            });
+            stepBtns.push(sBtn);
+            stepsWrap.appendChild(sBtn);
+          });
+          card.appendChild(stepsWrap);
+
+          const step2Label = document.createElement("div");
+          step2Label.className = "repair-sub-label";
+          step2Label.textContent = "Step 2: Write the corrected replacement for that step";
+          card.appendChild(step2Label);
+
+          const repInput = document.createElement("textarea");
+          repInput.className = "drill-textarea";
+          repInput.rows = 2;
+          repInput.placeholder = "Write how the incorrect step should be replaced...";
+          card.appendChild(repInput);
+
+          const actions = document.createElement("div");
+          actions.className = "drill-actions";
+          const checkBtn = document.createElement("button");
+          checkBtn.type = "button";
+          checkBtn.className = "btn btn-primary btn-sm";
+          checkBtn.textContent = "Check Repair";
+          const revealBtn = document.createElement("button");
+          revealBtn.type = "button";
+          revealBtn.className = "btn btn-sm";
+          revealBtn.textContent = "Reveal Solution";
+          const retryBtn = document.createElement("button");
+          retryBtn.type = "button";
+          retryBtn.className = "btn btn-sm";
+          retryBtn.textContent = "Retry";
+          retryBtn.hidden = true;
+          actions.appendChild(checkBtn);
+          actions.appendChild(revealBtn);
+          actions.appendChild(retryBtn);
+          card.appendChild(actions);
+
+          const ansBox = document.createElement("div");
+          ansBox.className = "drill-answer-box";
+          card.appendChild(ansBox);
+
+          function evaluateRepair(forceReveal) {
+            if (!forceReveal && pickedIdx === null) {
+              ansBox.className = "drill-answer-box is-visible is-wrong";
+              ansBox.innerHTML = "<strong>Select a step first:</strong> Click the step in the action plan that you believe is incorrect, then press Check Repair.";
+              return;
+            }
+            checked = true;
+            const isRightStep = pickedIdx === d.wrongStepIndex;
+            stepBtns.forEach((b, i) => {
+              b.disabled = true;
+              b.classList.remove("is-selected");
+              if (i === d.wrongStepIndex) {
+                b.classList.add(isRightStep ? "is-detected" : "is-faulty-reveal");
+              } else if (i === pickedIdx && !isRightStep) {
+                b.classList.add("is-wrong-pick");
+              }
+            });
+
+            ansBox.innerHTML = "";
+            ansBox.className = "drill-answer-box is-visible " + (isRightStep ? "is-correct" : "is-wrong");
+
+            const verdict = document.createElement("div");
+            const vStrong = document.createElement("strong");
+            if (isRightStep) {
+              vStrong.textContent = "Incorrect step detected (Step " + (d.wrongStepIndex + 1) + "): ";
+            } else if (pickedIdx === null) {
+              vStrong.textContent = "Faulty step is Step " + (d.wrongStepIndex + 1) + ": ";
+            } else {
+              vStrong.textContent = "Not Step " + (pickedIdx + 1) + ". The faulty step is Step " + (d.wrongStepIndex + 1) + ": ";
+            }
+            verdict.appendChild(vStrong);
+            verdict.appendChild(document.createTextNode(d.whyWrong || ""));
+            ansBox.appendChild(verdict);
+
+            const repLabel = document.createElement("div");
+            repLabel.innerHTML = "<strong>Correct Replacement for Step " + (d.wrongStepIndex + 1) + ":</strong>";
+            ansBox.appendChild(repLabel);
+
+            const repBox = document.createElement("div");
+            repBox.className = "model-phrase";
+            repBox.textContent = d.correctReplacement;
+            ansBox.appendChild(repBox);
+
+            const chips = renderKeyTermChips(d.keyTerms, repInput.value);
+            if (chips) ansBox.appendChild(chips);
+
+            const selfRow = document.createElement("div");
+            selfRow.className = "self-grade-row";
+            const selfTxt = document.createElement("span");
+            selfTxt.textContent = "Did your replacement match?";
+            const gotBtn = document.createElement("button");
+            gotBtn.type = "button";
+            gotBtn.className = "btn btn-sm";
+            gotBtn.textContent = "Got It";
+            const revBtn = document.createElement("button");
+            revBtn.type = "button";
+            revBtn.className = "btn btn-sm";
+            revBtn.textContent = "Review Again";
+            gotBtn.addEventListener("click", () => {
+              states[idx] = "done";
+              card.classList.add("is-mastered");
+              card.classList.remove("is-review");
+              syncStatus();
+            });
+            revBtn.addEventListener("click", () => {
+              states[idx] = "review";
+              card.classList.add("is-review");
+              card.classList.remove("is-mastered");
+              syncStatus();
+            });
+            selfRow.appendChild(selfTxt);
+            selfRow.appendChild(gotBtn);
+            selfRow.appendChild(revBtn);
+            ansBox.appendChild(selfRow);
+
+            retryBtn.hidden = false;
+          }
+
+          checkBtn.addEventListener("click", () => evaluateRepair(false));
+          revealBtn.addEventListener("click", () => evaluateRepair(true));
+          retryBtn.addEventListener("click", () => {
+            pickedIdx = null;
+            checked = false;
+            repInput.value = "";
+            stepBtns.forEach((b) => {
+              b.disabled = false;
+              b.classList.remove("is-selected", "is-detected", "is-faulty-reveal", "is-wrong-pick");
+            });
+            ansBox.className = "drill-answer-box";
+            ansBox.innerHTML = "";
+            retryBtn.hidden = true;
+            states[idx] = "open";
+            card.classList.remove("is-mastered", "is-review");
+            syncStatus();
+          });
+        }
+
+        /* --- FORMAT 3: CHOOSE FROM THE HINTS BOX --- */
+        else if (d.type === "hints") {
+          const prompt = document.createElement("p");
+          prompt.className = "quiz-question";
+          prompt.textContent = d.prompt || "Choose the best matching term from the HINTS Box for each statement.";
+          card.appendChild(prompt);
+
+          const bank = document.createElement("div");
+          bank.className = "hints-bank";
+          const bankTitle = document.createElement("div");
+          bankTitle.className = "hints-bank-title";
+          bankTitle.textContent = "HINTS BOX (Includes extra distractors)";
+          const chipList = document.createElement("div");
+          chipList.className = "hints-chip-list";
+          const chipMap = {};
+          (d.hints || []).forEach((h) => {
+            const chip = document.createElement("span");
+            chip.className = "hint-chip";
+            chip.textContent = h;
+            chipMap[h] = chip;
+            chipList.appendChild(chip);
+          });
+          bank.appendChild(bankTitle);
+          bank.appendChild(chipList);
+          card.appendChild(bank);
+
+          const itemsWrap = document.createElement("div");
+          itemsWrap.className = "hints-items";
+          const selects = [];
+          const itemCards = [];
+          const itemNotes = [];
+
+          function syncUsedChips() {
+            const used = new Set(selects.map((s) => s.value).filter(Boolean));
+            Object.keys(chipMap).forEach((k) => {
+              chipMap[k].classList.toggle("is-used", used.has(k));
+            });
+          }
+
+          (d.items || []).forEach((item, iIdx) => {
+            const row = document.createElement("div");
+            row.className = "hints-item";
+            const num = document.createElement("strong");
+            num.textContent = (iIdx + 1) + ". ";
+            row.appendChild(num);
+            row.appendChild(document.createTextNode(item.before || ""));
+
+            const sel = document.createElement("select");
+            sel.className = "hints-select";
+            sel.setAttribute("aria-label", "Select term from HINTS Box for statement " + (iIdx + 1));
+            const defOpt = document.createElement("option");
+            defOpt.value = "";
+            defOpt.textContent = "-- Select from HINTS --";
+            sel.appendChild(defOpt);
+            (d.hints || []).forEach((h) => {
+              const opt = document.createElement("option");
+              opt.value = h;
+              opt.textContent = h;
+              sel.appendChild(opt);
+            });
+            sel.addEventListener("change", syncUsedChips);
+            row.appendChild(sel);
+            row.appendChild(document.createTextNode(item.after || ""));
+
+            const note = document.createElement("div");
+            note.className = "hints-item-note";
+            note.hidden = true;
+            row.appendChild(note);
+
+            selects.push(sel);
+            itemCards.push(row);
+            itemNotes.push(note);
+            itemsWrap.appendChild(row);
+          });
+          card.appendChild(itemsWrap);
+
+          const actions = document.createElement("div");
+          actions.className = "drill-actions";
+          const checkBtn = document.createElement("button");
+          checkBtn.type = "button";
+          checkBtn.className = "btn btn-primary btn-sm";
+          checkBtn.textContent = "Check HINTS Box";
+          const retryBtn = document.createElement("button");
+          retryBtn.type = "button";
+          retryBtn.className = "btn btn-sm";
+          retryBtn.textContent = "Retry";
+          retryBtn.hidden = true;
+          const scorePill = document.createElement("span");
+          scorePill.className = "hints-score-pill";
+          actions.appendChild(checkBtn);
+          actions.appendChild(retryBtn);
+          actions.appendChild(scorePill);
+          card.appendChild(actions);
+
+          checkBtn.addEventListener("click", () => {
+            let rightCount = 0;
+            (d.items || []).forEach((item, iIdx) => {
+              const chosen = selects[iIdx].value;
+              const isRight = chosen === item.answer;
+              if (isRight) rightCount += 1;
+              selects[iIdx].disabled = true;
+              itemCards[iIdx].classList.remove("is-correct", "is-wrong");
+              itemCards[iIdx].classList.add(isRight ? "is-correct" : "is-wrong");
+              itemNotes[iIdx].hidden = false;
+              itemNotes[iIdx].innerHTML = "";
+              const nStrong = document.createElement("strong");
+              nStrong.textContent = isRight
+                ? "Correct (" + item.answer + "): "
+                : "Correct term: " + item.answer + ". ";
+              itemNotes[iIdx].appendChild(nStrong);
+              itemNotes[iIdx].appendChild(document.createTextNode(item.reason || ""));
+            });
+            scorePill.textContent = "Score: " + rightCount + " / " + (d.items || []).length;
+            retryBtn.hidden = false;
+            if (rightCount === (d.items || []).length) {
+              states[idx] = "done";
+              card.classList.add("is-mastered");
+              card.classList.remove("is-review");
+            } else {
+              states[idx] = "review";
+              card.classList.add("is-review");
+              card.classList.remove("is-mastered");
+            }
+            syncStatus();
+          });
+
+          retryBtn.addEventListener("click", () => {
+            selects.forEach((s) => {
+              s.value = "";
+              s.disabled = false;
+            });
+            itemCards.forEach((r) => r.classList.remove("is-correct", "is-wrong"));
+            itemNotes.forEach((n) => {
+              n.hidden = true;
+              n.innerHTML = "";
+            });
+            scorePill.textContent = "";
+            retryBtn.hidden = true;
+            states[idx] = "open";
+            card.classList.remove("is-mastered", "is-review");
+            syncUsedChips();
+            syncStatus();
+          });
+        }
+
+        /* --- FORMAT 4: IDENTIFY THE INCORRECT STATEMENT --- */
+        else if (d.type === "incorrect") {
+          const prompt = document.createElement("p");
+          prompt.className = "quiz-question";
+          prompt.textContent = d.prompt;
+          card.appendChild(prompt);
+
+          const optsWrap = document.createElement("div");
+          optsWrap.className = "incorrect-options";
+          const feedback = document.createElement("div");
+          feedback.className = "quiz-feedback";
+          const retryBtn = document.createElement("button");
+          retryBtn.type = "button";
+          retryBtn.className = "btn btn-sm";
+          retryBtn.textContent = "Retry";
+          retryBtn.hidden = true;
+
+          const letters = ["A", "B", "C", "D"];
+          const optButtons = [];
+          (d.statements || []).forEach((stmt, sIdx) => {
+            const btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "quiz-option";
+            const letter = document.createElement("span");
+            letter.className = "opt-letter";
+            letter.textContent = letters[sIdx] || String(sIdx + 1);
+            const txt = document.createElement("span");
+            txt.textContent = stmt;
+            btn.appendChild(letter);
+            btn.appendChild(txt);
+            btn.addEventListener("click", () => {
+              const isRight = sIdx === d.incorrectIndex;
+              optButtons.forEach((b, i) => {
+                b.disabled = true;
+                if (i === d.incorrectIndex) b.classList.add("is-correct");
+                else if (i === sIdx && !isRight) b.classList.add("is-wrong");
+              });
+              feedback.className = "quiz-feedback is-visible " + (isRight ? "is-correct" : "is-wrong");
+              feedback.innerHTML = "";
+              const lead = document.createElement("strong");
+              lead.textContent = isRight
+                ? "Correct: Statement " + letters[d.incorrectIndex] + " is the INCORRECT statement. "
+                : "Not quite: Statement " + letters[d.incorrectIndex] + " is the INCORRECT statement. ";
+              feedback.appendChild(lead);
+              feedback.appendChild(document.createTextNode(d.whyIncorrect || ""));
+              if (d.whyOthersTrue) {
+                const rest = document.createElement("div");
+                rest.style.marginTop = "0.45rem";
+                const rStrong = document.createElement("strong");
+                rStrong.textContent = "Why the other three are true: ";
+                rest.appendChild(rStrong);
+                rest.appendChild(document.createTextNode(d.whyOthersTrue));
+                feedback.appendChild(rest);
+              }
+              retryBtn.hidden = false;
+              states[idx] = isRight ? "done" : "review";
+              card.classList.toggle("is-mastered", isRight);
+              card.classList.toggle("is-review", !isRight);
+              syncStatus();
+            });
+            optButtons.push(btn);
+            optsWrap.appendChild(btn);
+          });
+
+          const actions = document.createElement("div");
+          actions.className = "drill-actions";
+          actions.appendChild(retryBtn);
+
+          retryBtn.addEventListener("click", () => {
+            optButtons.forEach((b) => {
+              b.disabled = false;
+              b.classList.remove("is-correct", "is-wrong");
+            });
+            feedback.className = "quiz-feedback";
+            feedback.innerHTML = "";
+            retryBtn.hidden = true;
+            states[idx] = "open";
+            card.classList.remove("is-mastered", "is-review");
+            syncStatus();
+          });
+
+          card.appendChild(optsWrap);
+          card.appendChild(feedback);
+          card.appendChild(actions);
+        }
+
+        list.appendChild(card);
+      });
+
+      bodyEl.appendChild(list);
+    }
+
     function renderMode(mode) {
       stopTimer();
       modeBtns.forEach((b) => {
@@ -951,6 +1634,11 @@
         b.setAttribute("aria-pressed", String(on));
       });
       bodyEl.innerHTML = "";
+
+      if (mode === "drills" && examDrills.length) {
+        renderExamDrills("all");
+        return;
+      }
 
       const answers = new Array(questions.length).fill(null);
       let submitted = false;
@@ -1172,7 +1860,7 @@
     }
 
     modeBtns.forEach((btn) => btn.addEventListener("click", () => renderMode(btn.dataset.mode)));
-    renderMode("practice");
+    renderMode(examDrills.length ? "drills" : "practice");
   }
 
   /* 8. Mark Chapter Complete & Dashboard Progress Sync */

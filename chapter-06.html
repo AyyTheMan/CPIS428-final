@@ -756,20 +756,180 @@
         <!-- ============================================================
              CHAPTER CHECKPOINT & MOCK EXAM
         ============================================================ -->
-        <section id="chapter-checkpoint" class="checkpoint" data-tab-label="Checkpoint">
+        <section id="chapter-checkpoint" class="checkpoint" data-tab-label="Exam Drills">
           <div class="checkpoint-head">
             <div>
-              <h2>Chapter Checkpoint &amp; Mock Exam</h2>
-              <p>Use Practice Mode for instant explanations (with Retry on any question), or switch to Mock Exam Mode to test yourself under exam conditions and get scored at the end.</p>
+              <h2>Final Exam Drills &amp; Checkpoint</h2>
+              <p>Focused practice on the four written and analytical final exam formats: Scenario Analysis (max 12 words), Repair the Action Plan, Choose from the HINTS Box, and Identify the Incorrect Statement. Optional MCQ modes remain available.</p>
             </div>
             <div class="mode-switch" role="group" aria-label="Checkpoint mode">
-              <button type="button" class="mode-btn is-active" data-mode="practice" aria-pressed="true">Practice Mode</button>
-              <button type="button" class="mode-btn" data-mode="mock" aria-pressed="false">Mock Exam</button>
+              <button type="button" class="mode-btn is-active" data-mode="drills" aria-pressed="true">Exam Drills</button>
+              <button type="button" class="mode-btn" data-mode="practice" aria-pressed="false">MCQ Practice</button>
+              <button type="button" class="mode-btn" data-mode="mock" aria-pressed="false">MCQ Mock</button>
             </div>
           </div>
           <div class="checkpoint-body"></div>
           <script type="application/json" class="checkpoint-data">
 {
+  "examDrills": [
+    {
+      "type": "scenario",
+      "topic": "Software Copyright & Fair Use",
+      "scenario": "A mobile game studio launches a block-stacking app whose brick colors, shapes, piece movement, and screen layout closely mirror a rival's copyrighted title, claiming it only reused general game mechanics.",
+      "prompt": "In no more than 12 words, state what the copyright owner must prove for software infringement.",
+      "modelAnswer": "Show striking resemblance that could be explained only by copying.",
+      "keyTerms": [
+        "striking resemblance",
+        "only by copying",
+        "copyright infringement"
+      ],
+      "explanation": "In software copyright cases such as Mino vs. Tetris, basic game rules are unprotected, so infringement requires showing a striking resemblance explained only by copying original expressive elements."
+    },
+    {
+      "type": "scenario",
+      "topic": "Trade Secrets vs. Patents",
+      "scenario": "A biotech startup invents a unique industrial process and wants protection with no expiration date and no public disclosure, while recognizing that a rival could still independently discover it.",
+      "prompt": "In no more than 12 words, name the IP protection and two employee exit safeguards.",
+      "modelAnswer": "Use trade secret protection with nondisclosure clauses and noncompete agreements.",
+      "keyTerms": [
+        "trade secret",
+        "nondisclosure clause",
+        "noncompete agreement"
+      ],
+      "explanation": "Trade secrets have no time limitations and require no public filing or disclosure, unlike patents that block independent creation; because employees are the greatest threat, firms use nondisclosure clauses and noncompete agreements when staff leave."
+    },
+    {
+      "type": "scenario",
+      "topic": "Reverse Engineering",
+      "scenario": "A software vendor's license forbids taking its program apart, yet a developer disassembles the binary to make a competing tool communicate with it and to identify hidden security flaws.",
+      "prompt": "In no more than 12 words, state two recognized justifications for reverse engineering software.",
+      "modelAnswer": "Enabling software interoperability and detecting software bugs or security holes.",
+      "keyTerms": [
+        "interoperability",
+        "software bugs",
+        "security holes"
+      ],
+      "explanation": "Although reverse engineering can violate copyright or trade secret laws and is typically forbidden by software licenses, courts have ruled in favor of using it to enable interoperability, and it also helps detect software bugs and security holes."
+    },
+    {
+      "type": "repair",
+      "topic": "Ethical Competitive Intelligence",
+      "scenario": "A software company launches a competitive intelligence unit to monitor rival pricing and product roadmaps. The manager drafts a five-step governance plan before analysts begin fieldwork.",
+      "planTitle": "Manager's Ethical Competitive Intelligence Action Plan",
+      "steps": [
+        "Develop a clear mission statement, objectives, goals, and code of ethics, and obtain approval from the legal department.",
+        "Require rigorous analyst training and certification covering the Uniform Trade Secrets Act, Defend Trade Secrets Act, and Economic Espionage Act.",
+        "Instruct analysts to pose as prospective customers or students during competitor interviews so rivals reveal confidential pricing freely.",
+        "Obtain legal department approval for all data-gathering processes and rely only on legally obtained public and database sources.",
+        "Carefully review and manage any third parties hired to gather competitive intelligence, and deliver honest recommendations."
+      ],
+      "wrongStepIndex": 2,
+      "whyWrong": "Deceiving interviewees by hiding identity or employer violates the Manager's Ethical Competitive Intelligence Checklist and crosses toward unethical deception or illegal industrial espionage.",
+      "correctReplacement": "Require analysts to disclose their true identity and organization name prior to any interviews, and respect all requests for anonymity and confidentiality.",
+      "keyTerms": [
+        "true identity",
+        "organization",
+        "prior to any interviews",
+        "confidentiality"
+      ]
+    },
+    {
+      "type": "repair",
+      "topic": "Combating Student Plagiarism",
+      "scenario": "A computer science department noticed rising cases of students submitting copied essays and code write-ups. The academic committee drafted a five-step plan to reduce plagiarism across all courses.",
+      "planTitle": "School Anti-Plagiarism Action Plan",
+      "steps": [
+        "Educate students clearly on what constitutes plagiarism and why they must properly cite all borrowed words and ideas.",
+        "Collect major writing assignments only as a single final submission at the end of the term to avoid interrupting student workflow.",
+        "Teach students specifically how to document and cite material found on online websites and digital sources.",
+        "Inform students upfront that instructors are aware of Internet paper mills and plagiarism detection services.",
+        "Incorporate plagiarism detection software and services consistently across course submissions."
+      ],
+      "wrongStepIndex": 1,
+      "whyWrong": "Accepting only a single final paper at the end of the term makes it easy for students to copy or purchase completed papers from Internet paper mills without showing incremental progress.",
+      "correctReplacement": "Schedule major writing assignments in smaller portions due over the course of the term so instructors can track authentic student progress.",
+      "keyTerms": [
+        "portions",
+        "over the course of the term",
+        "major writing assignments"
+      ]
+    },
+    {
+      "type": "hints",
+      "topic": "Core IP Law & Practice Terms",
+      "prompt": "Select the exact term from the HINTS Box that completes each intellectual property statement. Three extra terms are distractors.",
+      "hints": [
+        "Fair use doctrine",
+        "Prior art",
+        "Noncompete agreement",
+        "Industrial espionage",
+        "Cross-licensing agreement",
+        "Reverse engineering",
+        "Nominative fair use",
+        "Nondisclosure clause"
+      ],
+      "items": [
+        {
+          "before": "Before granting a patent, the USPTO searches the ",
+          "after": ", which is the existing body of knowledge including prior patents and published material.",
+          "answer": "Prior art",
+          "reason": "Prior art is the existing body of knowledge available to a person of ordinary skill in the art that the USPTO searches before issuing a patent."
+        },
+        {
+          "before": "Large technology firms such as Samsung, Google, and Cisco often sign a ",
+          "after": " in which each party agrees not to sue the other over patent infringements.",
+          "answer": "Cross-licensing agreement",
+          "reason": "Under a cross-licensing agreement, each party agrees not to sue the other over patent infringements, which typically favors large companies over small businesses."
+        },
+        {
+          "before": "To prevent a departing employee from revealing confidential formulas or business methods, an organization includes a ",
+          "after": " in its employment exit terms.",
+          "answer": "Nondisclosure clause",
+          "reason": "A nondisclosure clause prohibits a departing employee from revealing company secrets, whereas a noncompete agreement restricts working for competitors for a set period."
+        },
+        {
+          "before": "Unlike lawful competitive intelligence gathered from public reports and databases, ",
+          "after": " relies on illegal means to obtain confidential business information from rivals.",
+          "answer": "Industrial espionage",
+          "reason": "Industrial espionage is the use of illegal means to obtain business information, which strictly distinguishes it from legal competitive intelligence."
+        },
+        {
+          "before": "In a trademark infringement case, a defendant may invoke ",
+          "after": " by proving the plaintiff's product is not readily identifiable without the mark, use is minimal, and no endorsement is suggested.",
+          "answer": "Nominative fair use",
+          "reason": "Nominative fair use is a three-part trademark defense requiring necessary identification, minimal use of the mark, and no implied endorsement or sponsorship."
+        }
+      ]
+    },
+    {
+      "type": "incorrect",
+      "topic": "Patents, SAIP Rules & TRIPS",
+      "prompt": "Identify the ONE INCORRECT statement about patents, SAIP protection durations, and international IP agreements.",
+      "statements": [
+        "Under the Saudi Authority for Intellectual Property (SAIP), patents and plant variety patents each last 20 years from application filing.",
+        "Under SAIP patent rules, computer programs, mathematical methods, and methods of doing business are excluded from patentable inventions.",
+        "Under the WTO TRIPS agreement, computer programs are protected as literary works and authors can prohibit commercial rental to the public.",
+        "Under U.S. patent law, independent creation of an invention without copying is a valid defense against patent infringement damages."
+      ],
+      "incorrectIndex": 3,
+      "whyIncorrect": "A patent prevents independent creation as well as copying, so independently inventing the same patented mechanism without permission still constitutes infringement and can trigger up to three times the claimed damages.",
+      "whyOthersTrue": "SAIP grants 20 years from filing for patents and plant variety patents (A), excludes computer programs, mathematical methods, and business methods from patentability (B), and the WTO TRIPS agreement protects computer programs as literary works with the right to prohibit commercial rental (C)."
+    },
+    {
+      "type": "incorrect",
+      "topic": "Trade Secrets, Open Source & Trademarks",
+      "prompt": "Identify the ONE INCORRECT statement about trade secrets, open-source software, and trademark protection.",
+      "statements": [
+        "Trade secrets require filing a public application with a government office and expire automatically after 20 years of protection.",
+        "A trademark can protect a logo, package design, phrase, sound, or word and can be renewed forever as long as it remains in use.",
+        "Trade secret laws protect more technology worldwide than patent laws do, and they protect only against misappropriation.",
+        "Developers create open-source code for reasons such as earning respect, paying back the community, attracting clients, or recovering maintenance costs."
+      ],
+      "incorrectIndex": 0,
+      "whyIncorrect": "Trade secrets have no time limitations, require no government filing or public disclosure to gain protection, and cannot be ruled invalid by the courts.",
+      "whyOthersTrue": "Trademarks cover logos, phrases, sounds, words, or package designs and renew indefinitely while in use (B), trade secret laws protect more technology globally than patents and guard strictly against misappropriation (C), and earning respect, community payback, client promotion, and maintenance cost recovery are listed open-source motivations (D)."
+    }
+  ],
   "questions": [
     {
       "scenario": "In the Mino vs. Tetris lawsuit, Xio Interactive built an unlicensed iPhone version of Tetris and argued that it only replicated the game's basic rules and functionality.",

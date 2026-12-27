@@ -22,7 +22,7 @@
         </div>
         <div class="chapter-eyebrow">
           <span class="tag tag-cobalt">Chapter 9</span>
-          <span class="tag">~24 min study</span>
+          <span class="tag">~25 min study</span>
         </div>
         <h1>Social Media</h1>
         <p class="chapter-overview">Social media connects billions of people across borders while giving businesses channels to promote products, hire talent, and support customers. This chapter covers platform fundamentals, global usage, business applications, and major ethical and safety risks.</p>
@@ -620,20 +620,158 @@
         <!-- ============================================================
              CHAPTER CHECKPOINT & MOCK EXAM
         ============================================================ -->
-        <section id="chapter-checkpoint" class="checkpoint" data-tab-label="Checkpoint">
+        <section id="chapter-checkpoint" class="checkpoint" data-tab-label="Exam Drills">
           <div class="checkpoint-head">
             <div>
-              <h2>Chapter Checkpoint &amp; Mock Exam</h2>
-              <p>Use Practice Mode for instant explanations and Retry, or switch to Mock Exam Mode to test yourself and get scored at the end.</p>
+              <h2>Final Exam Drills &amp; Checkpoint</h2>
+              <p>Focused practice on the four written and analytical final exam formats: Scenario Analysis (max 12 words), Repair the Action Plan, Choose from the HINTS Box, and Identify the Incorrect Statement. Optional MCQ modes remain available.</p>
             </div>
             <div class="mode-switch" role="group" aria-label="Checkpoint mode">
-              <button type="button" class="mode-btn is-active" data-mode="practice" aria-pressed="true">Practice Mode</button>
-              <button type="button" class="mode-btn" data-mode="mock" aria-pressed="false">Mock Exam</button>
+              <button type="button" class="mode-btn is-active" data-mode="drills" aria-pressed="true">Exam Drills</button>
+              <button type="button" class="mode-btn" data-mode="practice" aria-pressed="false">MCQ Practice</button>
+              <button type="button" class="mode-btn" data-mode="mock" aria-pressed="false">MCQ Mock</button>
             </div>
           </div>
           <div class="checkpoint-body"></div>
           <script type="application/json" class="checkpoint-data">
 {
+  "examDrills": [
+    {
+      "type": "scenario",
+      "topic": "Social Media Marketing",
+      "scenario": "A coffee roaster pays a social network a flat rate per 1,000 ad displays, clicked or not, while customer reviews and reposts lift its Google search rank.",
+      "prompt": "Identify both the paid billing method and the unpaid exposure category.",
+      "modelAnswer": "Cost per thousand impressions (CPM) and earned media.",
+      "keyTerms": ["CPM", "impressions", "earned media", "Google"],
+      "explanation": "Cost per thousand impressions (CPM) bills a flat rate per 1,000 ad displays regardless of clicks. Earned media comes from press mentions, positive reviews, and reposts, and its volume factors into Google search rankings."
+    },
+    {
+      "type": "scenario",
+      "topic": "Workplace Speech & Hiring",
+      "scenario": "A private tech firm dismisses an employee over an offensive social media post, and the employee claims protection under the U.S. First Amendment.",
+      "prompt": "Explain why this constitutional claim fails and what the firm should adopt.",
+      "modelAnswer": "First Amendment binds government only; firm needs social media policy.",
+      "keyTerms": ["First Amendment", "government", "private", "social media policy"],
+      "explanation": "The U.S. First Amendment protects freedom of expression from government interference, not from private employers, and roughly 18% of surveyed private employers have dismissed staff over posts. Organizations should adopt a social media policy to avoid legal issues and set clear expectations."
+    },
+    {
+      "type": "scenario",
+      "topic": "Cyberabuse & Daily Risks",
+      "scenario": "For months, an ex-partner uses fake accounts to persistently track a student's locations, posts intimate photos without consent, and texts social updates while driving.",
+      "prompt": "Name the two online abuses shown and the driving crash risk multiplier.",
+      "modelAnswer": "Cyberstalking, revenge porn, and eight times higher accident risk.",
+      "keyTerms": ["cyberstalking", "revenge porn", "eight times", "accident risk"],
+      "explanation": "Cyberstalking is a long-term pattern of unwanted, persistent pursuit causing fear, and revenge porn is posting intimate photos or videos without permission to shame or harass. Texting or using social media while driving makes accident risk eight times higher."
+    },
+    {
+      "type": "repair",
+      "topic": "Avoiding Cyberabuse",
+      "scenario": "A student group drafted a personal safety checklist based on Lecture 12 to help classmates avoid cyberabuse, cyberbullying, and cyberstalking. One step violates the chapter's prevention tips.",
+      "planTitle": "Personal Cyberabuse Prevention Action Plan",
+      "steps": [
+        "Create a strong, unique password for every social media site and reset all account passwords after breaking up with an intimate partner.",
+        "Review account privacy settings regularly and ask friends not to post your personal information on their feeds.",
+        "Accept friend requests from strangers to grow your network, post photos showing your home's location, and share live current or future activities.",
+        "Avoid filling out online surveys that ask for personal information.",
+        "Report sexually explicit, defamatory, hateful, violent, or non-consensual intimate uploads under the platform's terms of use."
+      ],
+      "wrongStepIndex": 2,
+      "whyWrong": "Accepting stranger requests, posting home photos that reveal your location, and sharing current or future locations or activities directly expose you to cyberstalking and cyberabuse.",
+      "correctReplacement": "Reject friend requests from strangers, avoid posting home photos that reveal your location, and do not share current or future locations or activities.",
+      "keyTerms": ["strangers", "home", "location", "current or future"]
+    },
+    {
+      "type": "repair",
+      "topic": "Hiring & Workplace Policy",
+      "scenario": "An HR manager at a private company wrote a four-step social media governance plan covering candidate screening and employee speech. One step contains a critical legal error.",
+      "planTitle": "Corporate Social Media Hiring & Employee Policy Plan",
+      "steps": [
+        "Screen job candidates' public social media profiles for job-relevant red flags such as confidential information leaks, discriminatory remarks, provocative photos, or substance abuse posts.",
+        "Inform HR and managers that the U.S. First Amendment prohibits a private employer from dismissing employees over social media posts.",
+        "Adopt a clear written corporate social media policy to avoid legal issues and define guidelines and expectations for employees.",
+        "Actively monitor company social media channels to respond to customer experiences and product-use questions so buyers are not lost."
+      ],
+      "wrongStepIndex": 1,
+      "whyWrong": "The First Amendment of the U.S. Constitution protects freedom of expression from government interference, not from private employers; about 18% of private employers surveyed have dismissed employees over a social media post.",
+      "correctReplacement": "Clarify that the U.S. First Amendment protects expression only from government interference, so private employers may discipline or dismiss employees who violate company social media policy.",
+      "keyTerms": ["First Amendment", "government", "private employers", "dismiss"]
+    },
+    {
+      "type": "hints",
+      "topic": "Chapter 9 Core Terms",
+      "prompt": "Choose the exact matching Chapter 9 term from the HINTS Box for each statement (three distractors will remain unused).",
+      "hints": [
+        "Organic media marketing",
+        "Viral marketing",
+        "Cost per click",
+        "Earned media",
+        "Social shopping platforms",
+        "Cyberbullying",
+        "Cyberstalking",
+        "Revenge porn"
+      ],
+      "items": [
+        {
+          "before": "Building a social community and interacting with it using tools tailored to a particular social platform is called ",
+          "after": ".",
+          "answer": "Organic media marketing",
+          "reason": "Organic media marketing employs platform-specific tools to build and interact with a social community without paying a third party to broadcast ads."
+        },
+        {
+          "before": "An approach to social media marketing that encourages individuals to pass along a marketing message to others is ",
+          "after": ".",
+          "answer": "Viral marketing",
+          "reason": "Viral marketing motivates users to forward or share a marketing message with their own contacts."
+        },
+        {
+          "before": "Under the paid media pricing model known as ",
+          "after": ", an organization pays only when a user clicks the ad and pays nothing for unclicked displays.",
+          "answer": "Cost per click",
+          "reason": "Cost per click bills strictly on a per-click basis, whereas Cost per thousand impressions (CPM) bills per 1,000 displays whether clicked or not."
+        },
+        {
+          "before": "Sites such as Fancy, MyDeco, Pinterest, Polyvore, and Wanelo are examples of ",
+          "after": " that earn revenue through retailer advertising and sharing member likes and dislikes.",
+          "answer": "Social shopping platforms",
+          "reason": "Social shopping platforms combine online shopping and social networking so shoppers and sellers share information and recommendations."
+        },
+        {
+          "before": "A form of cyberabuse involving humiliating, hurtful, intimidating, malicious, or offensive behavior that causes substantial emotional distress is ",
+          "after": ".",
+          "answer": "Cyberbullying",
+          "reason": "Cyberbullying causes substantial emotional distress through humiliating or intimidating acts, whereas cyberstalking is a long-term pattern of unwanted persistent pursuit causing fear."
+        }
+      ]
+    },
+    {
+      "type": "incorrect",
+      "topic": "Social Media Stats & Marketing",
+      "prompt": "Select the ONE INCORRECT statement about global social media usage and marketing models in Chapter 9.",
+      "statements": [
+        "In February 2025, global social media user identities reached 5.24 billion, averaging 2 hours 21 minutes daily across 6.8 platforms per month.",
+        "The two primary objectives of social media marketers are raising brand awareness and driving traffic to a website to increase sales.",
+        "Cost per thousand impressions (CPM) charges an advertiser only when a viewer clicks the sponsored message, with no fee for unclicked views.",
+        "Social networking platforms break down barriers created by time, distance, and cultural differences, and Facebook leads globally with 3.07 billion monthly active users."
+      ],
+      "incorrectIndex": 2,
+      "whyIncorrect": "Cost per thousand impressions (CPM) bills a flat rate per 1,000 ad displays whether or not the ad is clicked; charging only per click with no fee for unclicked displays describes Cost per click.",
+      "whyOthersTrue": "Statement A matches the February 2025 global overview (5.24 billion identities, 2h 21m daily, 6.8 platforms per month), Statement B states the two primary social media marketing objectives, and Statement D matches the social networking platform definition and Facebook's 3.07 billion monthly active users."
+    },
+    {
+      "type": "incorrect",
+      "topic": "Content Moderation, Ethics & Daily Risks",
+      "prompt": "Select the ONE INCORRECT statement about social media content moderation, ethics, and daily risks.",
+      "statements": [
+        "Most social media platforms have sufficient staffing and technical resources to review all user-uploaded material before it appears online.",
+        "Platform terms of use typically give sites the right to delete inappropriate material and terminate user accounts for sexually explicit, defamatory, hateful, violent, or illegal content.",
+        "Social media platforms enable self-image manipulation regarding both physical appearance and overall quality of life.",
+        "Texting or using social media while driving makes the risk of being involved in an accident eight times higher."
+      ],
+      "incorrectIndex": 0,
+      "whyIncorrect": "Lecture 12 states that most social media sites do not have sufficient resources to review all material posted, even though their terms of use authorize deleting prohibited content and terminating accounts.",
+      "whyOthersTrue": "Statement B accurately reflects platform terms of use and prohibited content limits, Statement C covers both dimensions of self-image manipulation, and Statement D states the eight-times higher distracted-driving accident risk."
+    }
+  ],
   "questions": [
     {
       "scenario": "An analyst is summarizing the February 2025 global social media overview.",

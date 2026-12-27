@@ -696,20 +696,159 @@
           </div>
         </section>
 
-        <section id="chapter-checkpoint" class="checkpoint" data-tab-label="Checkpoint">
+        <section id="chapter-checkpoint" class="checkpoint" data-tab-label="Exam Drills">
           <div class="checkpoint-head">
             <div>
-              <h2>Chapter Checkpoint &amp; Mock Exam</h2>
-              <p>Use Practice Mode for instant explanations (with Retry on any question), or switch to Mock Exam Mode to test yourself under exam conditions and get scored at the end.</p>
+              <h2>Final Exam Drills &amp; Checkpoint</h2>
+              <p>Focused practice on the four written and analytical final exam formats: Scenario Analysis (max 12 words), Repair the Action Plan, Choose from the HINTS Box, and Identify the Incorrect Statement. Optional MCQ modes remain available.</p>
             </div>
             <div class="mode-switch" role="group" aria-label="Checkpoint mode">
-              <button type="button" class="mode-btn is-active" data-mode="practice" aria-pressed="true">Practice Mode</button>
-              <button type="button" class="mode-btn" data-mode="mock" aria-pressed="false">Mock Exam</button>
+              <button type="button" class="mode-btn is-active" data-mode="drills" aria-pressed="true">Exam Drills</button>
+              <button type="button" class="mode-btn" data-mode="practice" aria-pressed="false">MCQ Practice</button>
+              <button type="button" class="mode-btn" data-mode="mock" aria-pressed="false">MCQ Mock</button>
             </div>
           </div>
           <div class="checkpoint-body"></div>
           <script type="application/json" class="checkpoint-data">
 {
+  "examDrills": [
+    {
+      "type": "scenario",
+      "topic": "Labor Productivity",
+      "scenario": "A regional logistics company keeps its existing fleet and driver hours unchanged, but uses route-scheduling software to take on higher-margin expedited deliveries and keep previously idle trucks busy all week.",
+      "prompt": "In 12 words or fewer, identify the fundamental productivity driver and how this firm raises output value.",
+      "modelAnswer": "Increase output value by selling higher-value services and maximizing capacity.",
+      "keyTerms": ["output value", "higher-value", "capacity"],
+      "explanation": "Labor productivity grows when output rises faster than labor hours. With input fixed, selling higher-value services and increasing capacity use of existing resources raises productivity by increasing output value."
+    },
+    {
+      "type": "scenario",
+      "topic": "Machine Learning",
+      "scenario": "A fraud-detection program scores card transactions and misses several stolen cards. After each batch, an automated component measures the error against confirmed fraud labels and updates internal weights before the next cycle.",
+      "prompt": "In 12 words or fewer, explain how the learner improves the model's future predictions.",
+      "modelAnswer": "The learner compares predictions with reality and modifies parameters repeatedly.",
+      "keyTerms": ["learner", "reality", "parameters", "predictions"],
+      "explanation": "In machine learning, input enters the model to produce a prediction, and the learner compares that prediction with reality to adjust the parameters. Repeating this loop continues until the system achieves sufficiently accurate predictions."
+    },
+    {
+      "type": "scenario",
+      "topic": "Computerized Patient Records",
+      "scenario": "A patient visits an urgent-care clinic after surgery at a different city hospital, but urgent-care doctors cannot access the surgery summary because the hospital only maintains a single-organization record.",
+      "prompt": "In 12 words or fewer, name the limitation and what sharing model solves it.",
+      "modelAnswer": "EMR fits one organization; EHR and HIE share records across organizations.",
+      "keyTerms": ["EMR", "EHR", "HIE", "organizations"],
+      "explanation": "An Electronic Medical Record (EMR) is created and consulted only within a single healthcare organization. An Electronic Health Record (EHR) shared through Health Information Exchange (HIE) gives providers across multiple organizations a comprehensive medical history."
+    },
+    {
+      "type": "repair",
+      "topic": "Healthcare IT & Cost Control",
+      "scenario": "A multi-hospital network faces rising operating expenses, duplicate diagnostic tests, and prescribing errors. The CIO drafts an action plan to modernize clinical IT and curb soaring healthcare costs, but one step directly contradicts Lecture 11 principles.",
+      "planTitle": "Hospital Clinical IT & Cost-Control Action Plan",
+      "steps": [
+        "Raise patient awareness and actively manage medical technology costs to help control soaring healthcare spending.",
+        "Deploy Electronic Health Records (EHRs) connected via Health Information Exchange (HIE) so multiple organizations can share complete patient histories and reduce care redundancies.",
+        "Keep all drug, lab, radiology, and physical therapy orders handwritten on paper charts so physicians avoid electronic order entry and clinical alerts.",
+        "Share routine portions of the EHR, such as medication history, provider contacts, and test results, with patients through a Personal Health Record (PHR) portal.",
+        "Use legible, complete electronic documentation and real-time reporting tools to improve coding accuracy, billing, and coordinated care."
+      ],
+      "wrongStepIndex": 2,
+      "whyWrong": "Handwritten paper orders increase errors and forfeit electronic tracking. Lecture 11 highlights CPOE for transmitting drug, lab, radiology, and physical therapy orders electronically, paired with CDS to prevent errors and adverse events while cutting costs.",
+      "correctReplacement": "Implement Computerized Provider Order Entry (CPOE) to transmit drug, lab, radiology, and physical therapy orders electronically alongside Clinical Decision Support (CDS) tools to prevent errors and enhance care quality.",
+      "keyTerms": ["CPOE", "electronic orders", "CDS", "prevent errors"]
+    },
+    {
+      "type": "repair",
+      "topic": "Telemedicine & Machine Learning",
+      "scenario": "A regional health network is launching a cross-state telemedicine service backed by a machine learning triage assistant. Review the deployment plan and repair the one step that violates Lecture 11 guidance on telemedicine governance or machine learning.",
+      "planTitle": "Telemedicine & Intelligent Systems Deployment Plan",
+      "steps": [
+        "Use store-and-forward telemedicine to capture patient images and videos for later specialist evaluation when simultaneous presence is unnecessary.",
+        "Provide live telemedicine over a real-time video link when patient and provider must interact at the same time from different sites, and use remote monitoring for ongoing home vital signs and glucose tracking.",
+        "Verify whether physicians advising remote patients and any virtual facility require state or country medical licenses, and confirm minimum technological standards such as transmitted image resolution.",
+        "Lock the machine learning model's initial parameters permanently after launch and disable the learner component so predictions never change when compared against real clinical outcomes.",
+        "Establish critical system certification requirements and clarify crisis-failure ramifications so essential telemedicine systems perform reliably during emergencies."
+      ],
+      "wrongStepIndex": 3,
+      "whyWrong": "Freezing parameters and disabling the learner prevents the machine learning system from learning with experience. Per Lecture 11, the learner must compare predictions with reality and adjust parameters repeatedly until predictions are sufficiently accurate.",
+      "correctReplacement": "Keep the machine learning feedback loop active so the learner compares model predictions against reality and repeatedly modifies the parameters until accuracy is sufficient.",
+      "keyTerms": ["learner", "reality", "modify", "parameters"]
+    },
+    {
+      "type": "hints",
+      "topic": "Chapter 8 Core Terminology",
+      "prompt": "Choose the exact matching Lecture 11 term from the HINTS Box for each statement below.",
+      "hints": [
+        "Clinical decision support (CDS)",
+        "GDP per capita",
+        "Labor productivity",
+        "Natural language processing",
+        "Personal health record (PHR)",
+        "Remote monitoring",
+        "Robotics",
+        "Store-and-forward telemedicine"
+      ],
+      "items": [
+        {
+          "before": "The most widely used measurement of the material standard of living of a country is ",
+          "after": ", whereas national GDP measures the total annual output of a nation's economy.",
+          "answer": "GDP per capita",
+          "reason": "Lecture 11 defines GDP per capita as the most widely used measure of a country's material standard of living, while labor productivity measures real output per labor hour."
+        },
+        {
+          "before": "An aspect of artificial intelligence that enables computers to understand, analyze, manipulate, and generate human languages such as English is called ",
+          "after": ".",
+          "answer": "Natural language processing",
+          "reason": "Natural language processing handles understanding, analyzing, manipulating, and generating natural languages like English, whereas robotics develops devices for precise, tedious, or hazardous tasks."
+        },
+        {
+          "before": "The specific portions of an Electronic Health Record routinely shared directly with patients, such as medication history, provider contacts, and test results, form the ",
+          "after": ".",
+          "answer": "Personal health record (PHR)",
+          "reason": "Lecture 11 defines a PHR as the portions of the EHR routinely shared with the patient, including contact info, provider details, medication history, and test results."
+        },
+        {
+          "before": "A process and set of tools that combines clinical knowledge with patient-specific information to enhance healthcare decision making, cut costs, and help prevent adverse events is ",
+          "after": ".",
+          "answer": "Clinical decision support (CDS)",
+          "reason": "CDS combines clinical knowledge with patient-specific data to improve care quality, cut costs, prevent errors and adverse events, and boost provider and patient satisfaction."
+        },
+        {
+          "before": "Acquiring clinical data, images, and video from a patient and sending them to a specialist for later evaluation without simultaneous presence is known as ",
+          "after": ".",
+          "answer": "Store-and-forward telemedicine",
+          "reason": "Store-and-forward telemedicine transmits captured data, images, and video for later specialist review without requiring patient and provider to be present at the same time."
+        }
+      ]
+    },
+    {
+      "type": "incorrect",
+      "topic": "Productivity & AI Systems",
+      "prompt": "Identify the ONE INCORRECT statement about productivity, artificial intelligence, robotics, and machine learning.",
+      "statements": [
+        "Labor productivity measures real output per labor hour and grows when output increases faster than the labor hours required to produce it.",
+        "IT investments always produce immediate, tangible output gains that are easier to measure in service-based economies than in manufacturing.",
+        "Artificial intelligence systems combine people, procedures, hardware, software, data, and knowledge to simulate human learning, reasoning, and self-correction.",
+        "Robotics focuses on developing mechanical or computer devices for tasks requiring high precision or tasks that are tedious or hazardous for humans."
+      ],
+      "incorrectIndex": 1,
+      "whyIncorrect": "Statement B reverses two Lecture 11 productivity factors: IT investments do not always yield tangible results (they often create intangible benefits), and output is more difficult to measure in service-based economies.",
+      "whyOthersTrue": "Statement A accurately defines labor productivity and growth (Slide 5), Statement C lists all six components and three simulated processes of AI systems (Slide 8), and Statement D matches Lecture 11's definition of robotics (Slide 10)."
+    },
+    {
+      "type": "incorrect",
+      "topic": "Healthcare IT & Telehealth",
+      "prompt": "Identify the ONE INCORRECT statement regarding U.S. healthcare spending, patient records, and telehealth.",
+      "statements": [
+        "Telehealth is limited strictly to live video clinical consultations and excludes health-related training for professionals and patients as well as healthcare administration.",
+        "U.S. healthcare spending reached an estimated $3.2 trillion (17.8% of GDP) in 2015 and is projected to grow 5.6% annually to reach 19.9% of GDP by 2025.",
+        "Growth in U.S. healthcare spending is driven largely by population aging, government policy, and lifestyle changes, alongside new medical technology.",
+        "For insurance companies, computerized records and HIE enable more accurate cost allocation and lower healthcare costs by reducing care redundancies and readmissions."
+      ],
+      "incorrectIndex": 0,
+      "whyIncorrect": "Statement A is false because telehealth is broader than live video consultations: Lecture 11 states that telehealth supports at-a-distance healthcare, professional and patient health-related training, and healthcare administration.",
+      "whyOthersTrue": "Statement B cites the exact 2015 spending ($3.2 trillion, 17.8% of GDP), 5.6% annual growth, and 2025 projection (19.9% of GDP) from Slide 11; Statement C lists the exact spending drivers from Slide 12; and Statement D states the exact insurer benefits from Slide 14."
+    }
+  ],
   "questions": [
     {
       "scenario": "An electronics retailer merges three overlapping regional warehouses into one automated hub so fixed software and building costs are spread across a larger shipment volume.",

@@ -626,20 +626,159 @@
         <!-- ============================================================
              CHAPTER CHECKPOINT & MOCK EXAM
         ============================================================ -->
-        <section id="chapter-checkpoint" class="checkpoint" data-tab-label="Checkpoint">
+        <section id="chapter-checkpoint" class="checkpoint" data-tab-label="Exam Drills">
           <div class="checkpoint-head">
             <div>
-              <h2>Chapter Checkpoint &amp; Mock Exam</h2>
-              <p>Use Practice Mode for instant explanations with Retry, or switch to Mock Exam Mode to test yourself and get scored at the end.</p>
+              <h2>Final Exam Drills &amp; Checkpoint</h2>
+              <p>Focused practice on the four written and analytical final exam formats: Scenario Analysis (max 12 words), Repair the Action Plan, Choose from the HINTS Box, and Identify the Incorrect Statement. Optional MCQ modes remain available.</p>
             </div>
             <div class="mode-switch" role="group" aria-label="Checkpoint mode">
-              <button type="button" class="mode-btn is-active" data-mode="practice" aria-pressed="true">Practice Mode</button>
-              <button type="button" class="mode-btn" data-mode="mock" aria-pressed="false">Mock Exam</button>
+              <button type="button" class="mode-btn is-active" data-mode="drills" aria-pressed="true">Exam Drills</button>
+              <button type="button" class="mode-btn" data-mode="practice" aria-pressed="false">MCQ Practice</button>
+              <button type="button" class="mode-btn" data-mode="mock" aria-pressed="false">MCQ Mock</button>
             </div>
           </div>
           <div class="checkpoint-body"></div>
           <script type="application/json" class="checkpoint-data">
 {
+  "examDrills": [
+    {
+      "type": "scenario",
+      "topic": "Contingent Workers & Coemployment",
+      "scenario": "A regional bank transfers its existing 25-person network support team to an outside agency that assumes all payroll and HR activities, leaving both firms with legal rights and duties over those workers.",
+      "prompt": "Name the staffing arrangement and the shared legal relationship created. (Max 12 words)",
+      "modelAnswer": "Employee leasing creates a coemployment relationship between both employers.",
+      "keyTerms": ["employee leasing", "coemployment", "two employers"],
+      "explanation": "In employee leasing, a subscribing firm transfers its workforce to a leasing firm that handles all HR activities and costs, creating a coemployment relationship in which two employers share legal rights and duties over the same workers."
+    },
+    {
+      "type": "scenario",
+      "topic": "Offshore Outsourcing Strategies",
+      "scenario": "A hospital contracts a foreign software vendor for multi-year development, but repeated requirement misunderstandings due to language and cultural gaps delay every sprint.",
+      "prompt": "Which offshore outsourcing success strategy directly resolves this communication problem? (Max 12 words)",
+      "modelAnswer": "Require a project manager who speaks the employer's native language.",
+      "keyTerms": ["project manager", "native language", "misunderstandings"],
+      "explanation": "One of the five strategies for successful offshore outsourcing is ensuring the vendor provides a project manager who speaks the employer's native language, directly preventing cultural and language misunderstandings."
+    },
+    {
+      "type": "scenario",
+      "topic": "Green Computing & EPEAT",
+      "scenario": "A university IT office wants to compare laptops, printers, and smartphones across 51 environmental criteria before upgrading its fleet to cut energy costs and toxic waste.",
+      "prompt": "Name the rating tool and its three environmental performance tiers. (Max 12 words)",
+      "modelAnswer": "Use EPEAT and its Gold, Silver, and Bronze tiers.",
+      "keyTerms": ["EPEAT", "Gold", "Silver", "Bronze"],
+      "explanation": "The Electronic Product Environmental Assessment Tool (EPEAT) lets purchasers compare electronic products on 51 environmental criteria and ranks qualifying products into Gold, Silver, and Bronze tiers."
+    },
+    {
+      "type": "repair",
+      "topic": "Whistle-Blowing Steps",
+      "scenario": "A QA engineer discovers that her company's healthcare software intentionally suppresses critical safety alerts. She drafts a five-step plan to expose the misconduct.",
+      "planTitle": "Whistle-Blowing Response Action Plan",
+      "steps": [
+        "Assess the seriousness of the alert-suppression defect and confirm it poses real harm.",
+        "Begin careful documentation of objective dates, defect logs, and internal emails.",
+        "Post the unverified logs publicly on social media immediately without consulting legal counsel or trying internal channels.",
+        "Assess the personal and career implications of becoming a whistle-blower and consult experienced resources to develop an action plan.",
+        "Execute the prepared action plan carefully and prepare to live with the consequences."
+      ],
+      "wrongStepIndex": 2,
+      "whyWrong": "Because no comprehensive federal law protects whistle-blowers from retaliation, going public immediately without seeking legal counsel or trying internal channels invites severe legal and career backlash.",
+      "correctReplacement": "Attempt to address the situation internally first, consider escalating it within the company, and seek legal counsel before any external disclosure.",
+      "keyTerms": ["address internally", "escalating", "legal counsel"]
+    },
+    {
+      "type": "repair",
+      "topic": "Manager's Contingent Worker Checklist",
+      "scenario": "An IT operations manager brings in leased technicians and contingent contractors for a six-month cloud migration and writes a management plan to avoid employee misclassification.",
+      "planTitle": "Manager's Contingent Worker Compliance Plan",
+      "steps": [
+        "Review company policy and pension plan definitions so contingent workers are not broadly classified as benefit-eligible employees.",
+        "Require contingent workers to use company laptops and email, attend internal employee training, and receive direct daily supervision and performance counseling from you.",
+        "Keep contingent assignments finite with scheduled break periods instead of using the same workers continuously on an extended basis.",
+        "Use explicit contracts designating the workers as contingent while recognizing that actual working circumstances decide legal status.",
+        "Ensure all managers and staff follow antidiscrimination laws covering staffing firm workers on race, color, religion, sex, national origin, or disability."
+      ],
+      "wrongStepIndex": 1,
+      "whyWrong": "Controlling daily work, providing company computers and email, training contingent staff, and handling counseling or supervision creates actual employee working conditions that can cause courts or agencies to reclassify them as regular employees.",
+      "correctReplacement": "Request that contingent workers use their own equipment and email, avoid training them, communicate requirements through their agency manager, and let the leasing agency handle supervision and counseling.",
+      "keyTerms": ["own equipment", "avoid training", "agency manager", "supervision"]
+    },
+    {
+      "type": "hints",
+      "topic": "Lecture 13 Key Terminology",
+      "prompt": "Select the exact Lecture 13 term from the HINTS Box that completes each statement.",
+      "hints": [
+        "Temporary staffing firms",
+        "Coemployment relationship",
+        "The gig economy",
+        "Employee leasing",
+        "Offshore outsourcing",
+        "Whistle-blowing",
+        "Green computing",
+        "EPEAT"
+      ],
+      "items": [
+        {
+          "before": "A ",
+          "after": " occurs when two employers share legal rights and duties with respect to the same employee or group of employees.",
+          "answer": "Coemployment relationship",
+          "reason": "A coemployment relationship specifically describes two employers sharing legal rights and duties over the same workers, such as after employee leasing."
+        },
+        {
+          "before": "",
+          "after": " refers to a work environment in which temporary positions are common and organizations contract with independent workers for short-term engagements.",
+          "answer": "The gig economy",
+          "reason": "The gig economy is the broader work environment defined by frequent temporary roles and short-term contracts with independent workers."
+        },
+        {
+          "before": "",
+          "after": " is a long-term business arrangement in which services are provided by an outside organization whose employees are located in a foreign country.",
+          "answer": "Offshore outsourcing",
+          "reason": "Offshore outsourcing specifically contracts services to a provider whose staff work in a foreign country."
+        },
+        {
+          "before": "",
+          "after": " is an effort to attract public attention to a negligent, illegal, unethical, abusive, or dangerous act by an organization.",
+          "answer": "Whistle-blowing",
+          "reason": "Whistle-blowing seeks to draw public attention to organizational wrongdoing based on personal knowledge from an inside role."
+        },
+        {
+          "before": "Purchasers use ",
+          "after": " to compare and select electronic products across 51 environmental criteria ranked into Gold, Silver, and Bronze tiers.",
+          "answer": "EPEAT",
+          "reason": "The Electronic Product Environmental Assessment Tool (EPEAT) evaluates electronics against 51 environmental criteria across Gold, Silver, and Bronze tiers."
+        }
+      ]
+    },
+    {
+      "type": "incorrect",
+      "topic": "Contingent Work & Offshore Outsourcing",
+      "prompt": "Identify the ONE INCORRECT statement regarding contingent workers and offshore outsourcing:",
+      "statements": [
+        "A company's written label calling a worker contingent may be rejected by a government agency or court if actual working conditions resemble regular employment.",
+        "Staffing firm employees are covered by antidiscrimination laws protecting against discrimination by race, color, religion, sex, national origin, or disability.",
+        "Offshore outsourcing can speed up software development and enable continuous application support by using teams working across different time zones.",
+        "Hiring an offshore outsourcing vendor lowers labor expenses while automatically eliminating vendor selection, travel, and communication overhead costs."
+      ],
+      "incorrectIndex": 3,
+      "whyIncorrect": "Offshore outsourcing introduces new time and resource costs for selecting an offshore vendor, travel and communication, and developing a good working relationship with the vendor.",
+      "whyOthersTrue": "Actual working circumstances override company labels in court (A), antidiscrimination laws cover staffing firm workers (B), and cross-time-zone teams are a key pro of offshore outsourcing (C)."
+    },
+    {
+      "type": "incorrect",
+      "topic": "Whistle-Blowing & Green Computing",
+      "prompt": "Identify the ONE INCORRECT statement regarding whistle-blowing and green computing:",
+      "statements": [
+        "A comprehensive federal law protects all private and public whistle-blowers from every form of employer retaliation once they document misconduct.",
+        "A whistle-blower does not have to be an employee and may gain personal knowledge from a role as an auditor or business partner.",
+        "Green computing covers laptops, smartphones, storage devices, printers, and printer supplies such as cartridges and toner across manufacture, operation, and disposal.",
+        "Electronic devices contain hazardous materials including beryllium, cadmium, lead, mercury, brominated flame retardants, selenium, and polyvinyl chloride."
+      ],
+      "incorrectIndex": 0,
+      "whyIncorrect": "No comprehensive federal law protects whistle-blowers from retaliatory acts, which is why anyone considering becoming a whistle-blower should seek legal counsel.",
+      "whyOthersTrue": "Auditors and business partners with personal knowledge can be whistle-blowers (B), green computing includes printers, cartridges, and toner (C), and all seven listed substances are hazardous materials in electronics (D)."
+    }
+  ],
   "questions": [
     {
       "scenario": "An architectural firm transfers its 35-person IT crew to an outside agency that runs payroll and HR costs, while both organizations share legal rights and duties over those workers.",

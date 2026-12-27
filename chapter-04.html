@@ -612,20 +612,159 @@
         </section>
 
         <!-- ==================== CHECKPOINT ==================== -->
-        <section id="chapter-checkpoint" class="checkpoint" data-tab-label="Checkpoint">
+        <section id="chapter-checkpoint" class="checkpoint" data-tab-label="Exam Drills">
           <div class="checkpoint-head">
             <div>
-              <h2>Chapter Checkpoint &amp; Mock Exam</h2>
-              <p>Use Practice Mode for instant explanations (with Retry on any question), or switch to Mock Exam Mode to test yourself under exam conditions and get scored at the end.</p>
+              <h2>Final Exam Drills &amp; Checkpoint</h2>
+              <p>Focused practice on the four written and analytical final exam formats: Scenario Analysis (max 12 words), Repair the Action Plan, Choose from the HINTS Box, and Identify the Incorrect Statement. Optional MCQ modes remain available.</p>
             </div>
             <div class="mode-switch" role="group" aria-label="Checkpoint mode">
-              <button type="button" class="mode-btn is-active" data-mode="practice" aria-pressed="true">Practice Mode</button>
-              <button type="button" class="mode-btn" data-mode="mock" aria-pressed="false">Mock Exam</button>
+              <button type="button" class="mode-btn is-active" data-mode="drills" aria-pressed="true">Exam Drills</button>
+              <button type="button" class="mode-btn" data-mode="practice" aria-pressed="false">MCQ Practice</button>
+              <button type="button" class="mode-btn" data-mode="mock" aria-pressed="false">MCQ Mock</button>
             </div>
           </div>
           <div class="checkpoint-body"></div>
           <script type="application/json" class="checkpoint-data">
 {
+  "examDrills": [
+    {
+      "type": "scenario",
+      "topic": "Saudi NDMO & PDPL",
+      "scenario": "A Riyadh retail chain sells customers' National ID numbers, bank account details, and phone numbers to an outside advertising broker without asking customers or having a regulatory basis.",
+      "prompt": "In 12 words or fewer, state the core NDMO and PDPL violation.",
+      "modelAnswer": "Unauthorized personal data disclosure without consent violates NDMO and PDPL.",
+      "keyTerms": ["Choice and Consent", "Data Disclosure Limitation", "PDPL", "NDMO"],
+      "explanation": "Under SDAIA's NDMO Personal Data Protection Policy, entities must uphold Choice and Consent and Data Disclosure Limitation. Under the Saudi PDPL, National IDs, contact numbers, and bank account numbers are protected personal data whose sharing must be regulated lawfully to prevent misuse."
+    },
+    {
+      "type": "scenario",
+      "topic": "EU GDPR & Consumer Profiling",
+      "scenario": "A Jeddah e-commerce platform uses cookies and tracking software to store and transfer personal browsing data of European Union citizens, claiming EU privacy rules do not apply outside Europe.",
+      "prompt": "In 12 words or fewer, explain why this claim fails legally.",
+      "modelAnswer": "GDPR applies worldwide to any organization handling EU citizens' personal data.",
+      "keyTerms": ["GDPR", "EU citizens", "worldwide", "compliant"],
+      "explanation": "Passed in 2016, the EU General Data Protection Regulation (GDPR) has global reach: organizations anywhere in the world that collect, store, or transfer personal data of EU citizens must ensure their systems and procedures are compliant."
+    },
+    {
+      "type": "scenario",
+      "topic": "E-Discovery & Predictive Coding",
+      "scenario": "During a civil lawsuit, a legal team must review millions of archived corporate emails, chat logs, and server files stored as ESI before production to the court.",
+      "prompt": "In 12 words or fewer, name the technology that accelerates review and how it works.",
+      "modelAnswer": "Predictive coding uses machine learning to automate relevant ESI document categorization.",
+      "keyTerms": ["Predictive coding", "machine learning", "ESI", "e-discovery"],
+      "explanation": "Predictive coding is an advanced machine-learning technique in electronic discovery (e-discovery) that automates identifying and categorizing relevant electronically stored information (ESI), improving efficiency and accuracy while reducing manual review."
+    },
+    {
+      "type": "repair",
+      "topic": "NDMO & PDPL Compliance",
+      "scenario": "A Saudi healthcare clinic drafts a five-step action plan to bring its patient registration portal into compliance with SDAIA's NDMO Personal Data Protection Policy and the Saudi PDPL.",
+      "planTitle": "NDMO & PDPL Personal Data Protection Action Plan",
+      "steps": [
+        "Inform patients transparently about why their personal data is collected and obtain their clear choice and consent.",
+        "Limit collection to only the personal data strictly needed for patient care, and maintain accurate data quality.",
+        "Collect patients' bank account numbers, property records, and unrelated personal photos so the clinic can sell insights to marketing partners later.",
+        "Protect stored and transmitted patient records with strong data security controls and allow patients appropriate access to their data.",
+        "Enforce clear rules for use, retention, and destruction alongside ongoing monitoring, compliance audits, and accountability."
+      ],
+      "wrongStepIndex": 2,
+      "whyWrong": "Step 3 violates NDMO principles (Limiting data collection, Choice and Consent, and Data Disclosure Limitation) and contradicts the Saudi PDPL objectives of protecting privacy, regulating lawful sharing, and preventing misuse of protected personal data such as bank accounts, property records, and personal images.",
+      "correctReplacement": "Restrict personal data disclosure strictly to lawful, regulated sharing with explicit consent, and forbid collecting excess personal identifiers or selling patient records to third parties.",
+      "keyTerms": ["Limiting data collection", "Data Disclosure Limitation", "PDPL", "consent"]
+    },
+    {
+      "type": "repair",
+      "topic": "Workplace Monitoring",
+      "scenario": "An enterprise IT department drafts a five-step workplace monitoring plan to protect company assets and measure productivity without creating an unethical surveillance culture.",
+      "planTitle": "Ethical Workplace Monitoring & Privacy Safeguards Plan",
+      "steps": [
+        "Inform all employees clearly in advance about what workplace activities are monitored and why monitoring is used to protect assets.",
+        "Limit monitoring strictly to work-related systems so continuous observation does not intrude on employees' personal boundaries.",
+        "Apply anonymisation whenever possible when analyzing aggregate team productivity trends to preserve employee trust.",
+        "Run covert, continuous monitoring across employees' personal devices and store raw logs indefinitely on an open shared drive without security controls.",
+        "Review monitoring procedures regularly to ensure full compliance with privacy laws and ethical guidelines, balancing organizational needs with employee rights."
+      ],
+      "wrongStepIndex": 3,
+      "whyWrong": "Workplace monitoring must keep employees informed, avoid intruding on personal boundaries through continuous covert tracking, and ensure collected data is securely stored and handled so it does not erode trust or build a culture of surveillance.",
+      "correctReplacement": "Store and handle all collected workplace monitoring data securely with restricted access, avoid invasive continuous surveillance of personal boundaries, and retain records only as permitted by policy.",
+      "keyTerms": ["securely stored", "personal boundaries", "informed", "anonymisation"]
+    },
+    {
+      "type": "hints",
+      "topic": "Lecture 7 Privacy Key Terms",
+      "prompt": "Select the exact Lecture 7 term from the HINTS Box to complete each privacy statement.",
+      "hints": [
+        "Tracking Software",
+        "Information Privacy",
+        "Identity Theft",
+        "Cookies",
+        "Vehicle Event Data Recorder (EDR)",
+        "Predictive Coding",
+        "Electronically Stored Information (ESI)",
+        "Stalking App"
+      ],
+      "items": [
+        {
+          "before": "",
+          "after": " integrates communications privacy and data privacy so that both the transmission and storage of personal information stay protected from unauthorized access and misuse.",
+          "answer": "Information Privacy",
+          "reason": "Lecture 7 defines Information Privacy as integrating communications privacy (transmission) and data privacy (storage) against unauthorized access and misuse."
+        },
+        {
+          "before": "Websites download small text files called ",
+          "after": " onto a visitor's hard drive so the site can identify the user on subsequent visits.",
+          "answer": "Cookies",
+          "reason": "Lecture 7 defines cookies as text files downloaded to users' hard drives to identify visitors on subsequent visits, whereas tracking software analyzes browsing habits to deduce personal interests."
+        },
+        {
+          "before": "In electronic discovery, ",
+          "after": " refers to any form of digital information stored on any form of electronic storage device for use in criminal and civil actions.",
+          "answer": "Electronically Stored Information (ESI)",
+          "reason": "Lecture 7 defines ESI as any form of digital information stored on any electronic storage device that is collected, prepared, reviewed, and produced in e-discovery."
+        },
+        {
+          "before": "A ",
+          "after": " records vehicle and occupant data around crash events for performance improvement and legal evidence, raising concerns over collection without explicit consent and third-party misuse.",
+          "answer": "Vehicle Event Data Recorder (EDR)",
+          "reason": "Lecture 7 cites the Vehicle Event Data Recorder (EDR) as an advanced surveillance technology that collects sensitive crash-event data without explicit consent."
+        },
+        {
+          "before": "Covertly installing a ",
+          "after": " to track location, record calls, capture text messages, and log visited URLs violates privacy rights and constitutes illegal surveillance.",
+          "answer": "Stalking App",
+          "reason": "Lecture 7 explains that a stalking app covertly monitors cell phone activities without the owner's explicit consent, constituting illegal surveillance."
+        }
+      ]
+    },
+    {
+      "type": "incorrect",
+      "topic": "Privacy Laws & Foundations",
+      "prompt": "Which ONE of the following statements about privacy foundations, Saudi PDPL, NDMO, and GDPR is INCORRECT?",
+      "statements": [
+        "In 1977, the Privacy Protection Study Commission warned that automating, integrating, and interconnecting many small, seemingly innocuous record-keeping systems gradually erodes individual liberties.",
+        "The Saudi Personal Data Protection Law (PDPL) enters into force 30 days after publication and covers only digital financial accounts, excluding still or moving images.",
+        "The NDMO Personal Data Protection Policy issued under SDAIA adopts 10 principles including Accountability, Transparency, Choice and Consent, and Data Disclosure Limitation.",
+        "Passed in 2016, the EU General Data Protection Regulation (GDPR) applies to organizations anywhere in the world that collect, store, or transfer personal data of EU citizens."
+      ],
+      "incorrectIndex": 1,
+      "whyIncorrect": "The Saudi PDPL enters into force 6 months (180 days) after its publication date and protects personal data of all kinds that directly or indirectly identify an individual, explicitly including still or moving images along with names, National IDs, addresses, contact numbers, personal records, and bank or credit card numbers.",
+      "whyOthersTrue": "Statement A matches the 1977 Privacy Protection Study Commission warning; Statement C accurately reflects SDAIA's NDMO 10-principle policy; Statement D accurately states GDPR's 2016 passage and global compliance reach."
+    },
+    {
+      "type": "incorrect",
+      "topic": "Profiling, Monitoring & Surveillance",
+      "prompt": "Which ONE of the following statements about consumer profiling, workplace monitoring, and advanced surveillance is INCORRECT?",
+      "statements": [
+        "Consumer profiling obtains information about web surfers through voluntary methods (registrations, surveys, contests, social media), cookies, and tracking software.",
+        "A data breach is the unintended release or unauthorized access of sensitive data, whereas identity theft is stealing personal information and using it without permission to commit fraud or other crimes.",
+        "Camera surveillance is used in major cities to deter crime and terrorist activities, but critics argue it violates civil liberties and entails excessive equipment and monitoring staff costs.",
+        "Workplace monitoring always eliminates employee privacy concerns as long as managers run continuous covert surveillance without informing staff."
+      ],
+      "incorrectIndex": 3,
+      "whyIncorrect": "Lecture 7 explains that continuous monitoring can intrude on employees' personal boundaries and erode trust into a culture of surveillance; employers must address whether employees are informed, secure collected data, use anonymisation if possible, and follow privacy laws and ethical guidelines.",
+      "whyOthersTrue": "Statement A lists all three consumer profiling channels from Lecture 7; Statement B accurately distinguishes a data breach from identity theft; Statement C captures both the purpose and criticisms of city camera surveillance."
+    }
+  ],
   "questions": [
     {
       "scenario": "A city connects its public library checkout database, commuter rail card logs, and municipal parking records into one automated analytics system.",

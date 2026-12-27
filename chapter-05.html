@@ -627,20 +627,159 @@
         <!-- ================================================================
              CHAPTER CHECKPOINT & MOCK EXAM
              ================================================================ -->
-        <section id="chapter-checkpoint" class="checkpoint" data-tab-label="Checkpoint">
+        <section id="chapter-checkpoint" class="checkpoint" data-tab-label="Exam Drills">
           <div class="checkpoint-head">
             <div>
-              <h2>Chapter Checkpoint &amp; Mock Exam</h2>
-              <p>Use Practice Mode for instant explanations (with Retry on any question), or switch to Mock Exam Mode to test yourself under exam conditions and get scored at the end.</p>
+              <h2>Final Exam Drills &amp; Checkpoint</h2>
+              <p>Focused practice on the four written and analytical final exam formats: Scenario Analysis (max 12 words), Repair the Action Plan, Choose from the HINTS Box, and Identify the Incorrect Statement. Optional MCQ modes remain available.</p>
             </div>
             <div class="mode-switch" role="group" aria-label="Checkpoint mode">
-              <button type="button" class="mode-btn is-active" data-mode="practice" aria-pressed="true">Practice Mode</button>
-              <button type="button" class="mode-btn" data-mode="mock" aria-pressed="false">Mock Exam</button>
+              <button type="button" class="mode-btn is-active" data-mode="drills" aria-pressed="true">Exam Drills</button>
+              <button type="button" class="mode-btn" data-mode="practice" aria-pressed="false">MCQ Practice</button>
+              <button type="button" class="mode-btn" data-mode="mock" aria-pressed="false">MCQ Mock</button>
             </div>
           </div>
           <div class="checkpoint-body"></div>
           <script type="application/json" class="checkpoint-data">
 {
+  "examDrills": [
+    {
+      "type": "scenario",
+      "topic": "Saudi Qadhf & Jurisdiction",
+      "scenario": "A Twitter user posts an explicit accusation of adultery against a colleague, believing that posting online removes the case from Sharia courts.",
+      "prompt": "Identify the offense, its fixed penalty, and the Saudi authority holding jurisdiction.",
+      "modelAnswer": "Qadhf (80 lashes), adjudicated by Ministry of Justice Sharia courts.",
+      "keyTerms": ["Qadhf", "80 lashes", "Sharia courts", "Ministry of Justice"],
+      "explanation": "Qadhf is explicitly accusing someone of adultery or implying it, punished by 80 lashes. According to judicial expert Dr. Mohammed Al-Amri, Sharia courts (Ministry of Justice) hear every Qadhf claim requesting Hadd al-Qadhf, even on Twitter."
+    },
+    {
+      "type": "scenario",
+      "topic": "Defamation: Slander vs. Libel",
+      "scenario": "During a live radio interview, a competitor falsely states that a local clinic reuses unsterilized needles, causing the clinic to lose half of its paying patients.",
+      "prompt": "Name this specific type of defamation and the core elements that establish it.",
+      "modelAnswer": "Slander: a false oral statement of fact causing financial harm.",
+      "keyTerms": ["Slander", "false", "oral", "financial harm"],
+      "explanation": "Defamation occurs when a false statement of alleged fact harms another person, often financially by reducing their ability to earn a living. Because the untrue claim was spoken on radio rather than written, it is classified as slander rather than libel."
+    },
+    {
+      "type": "scenario",
+      "topic": "US Hate Speech & Foreign Jurisdiction",
+      "scenario": "A United States citizen posts broad statements expressing hatred toward an ethnic group online, then later travels to a European country that enforces hate speech laws.",
+      "prompt": "State how United States law treats this speech and the legal risk faced abroad.",
+      "modelAnswer": "Protected in the US; prosecutable abroad under foreign jurisdiction.",
+      "keyTerms": ["Protected", "US", "prosecutable", "foreign jurisdiction"],
+      "explanation": "In the United States, broad statements expressing hatred toward a racial, ethnic, or religious group cannot be prosecuted unless they become targeted threats or malicious harassment. However, a US citizen who posts content illegal in a foreign country can be prosecuted if they subject themselves to that country's jurisdiction."
+    },
+    {
+      "type": "repair",
+      "topic": "Workplace & Child Pornography",
+      "scenario": "A US firm creates a compliance plan after reports of explicit browsing on office workstations and an IT technician discovering suspected child pornography on a client's laptop brought in for repair.",
+      "planTitle": "Workplace Pornography & Child Pornography Response Action Plan",
+      "steps": [
+        "Establish and communicate a clear acceptable use policy prohibiting employee access to pornography sites on company computers and networks.",
+        "Monitor policy compliance to identify employees who violate the acceptable use policy so the company avoids being treated as a purveyor of pornography.",
+        "Take consistent disciplinary action against employees found violating the workplace acceptable use policy.",
+        "Instruct IT technicians who discover child pornography on a client's computer to silently delete the files and keep the incident internal to protect company reputation.",
+        "Train staff that possessing child pornography is a US federal offense carrying up to 5 years in prison and that sexting involving minors risks child pornography prosecution."
+      ],
+      "wrongStepIndex": 3,
+      "whyWrong": "Silently deleting child pornography destroys evidence of a serious federal offense and violates state laws that require computer technicians discovering child pornography on clients' computers to report it to law enforcement officials.",
+      "correctReplacement": "Require IT technicians who discover child pornography on a client's computer to preserve the evidence and report it immediately to law enforcement officials.",
+      "keyTerms": ["report", "law enforcement", "technicians", "child pornography"]
+    },
+    {
+      "type": "repair",
+      "topic": "Online Defamation & Anonymity",
+      "scenario": "A Saudi citizen discovers an anonymous Twitter account impersonating her with her personal photo and posting severe defamatory insults against her and her parents, similar to the Amani Al-Ajlan case.",
+      "planTitle": "Online Defamation & Anonymity Legal Response Action Plan",
+      "steps": [
+        "Document and save screenshots of all stolen photos, offending posts, and defamatory tweets as evidence before the account removes them.",
+        "Use doxing to publicly post the anonymous user's private home address and family details online instead of seeking a court subpoena or police investigation.",
+        "Block the abusive account and report the impersonation and harassment to the social media platform so it can suspend the profile.",
+        "File a formal police complaint following Ministry of Interior procedures and cite Article 3, Clause 5 of the Saudi Anti-Cybercrime Law for online defamation and harm.",
+        "Route the legal claim to the proper Saudi authority: Sharia courts for Qadhf, the Ministry of Media Judicial Committee for non-criminal media insults, or Anti-Cybercrime courts for criminal cybercrime offenses."
+      ],
+      "wrongStepIndex": 1,
+      "whyWrong": "Publishing someone's private details through retaliatory doxing bypasses lawful authority and risks committing a privacy or defamation offense; unmasking an anonymous wrongdoer legally requires law enforcement investigation or filing a lawsuit with subpoena power.",
+      "correctReplacement": "Pursue lawful identification of the anonymous poster through official law enforcement investigation or by filing a lawsuit with subpoena power requiring the host to release poster records.",
+      "keyTerms": ["lawsuit", "subpoena", "law enforcement", "host"]
+    },
+    {
+      "type": "hints",
+      "topic": "Core Concepts & Legal Terms",
+      "prompt": "Choose the best matching Lecture 8 term from the HINTS Box for each statement.",
+      "hints": [
+        "Doxing",
+        "Miller v. California",
+        "Ta'zir",
+        "Sexting",
+        "Hadd al-Qadhf",
+        "Anonymous Remailer",
+        "Sedition",
+        "Free Market of Ideas"
+      ],
+      "items": [
+        {
+          "before": "To hide their origin when sending email, users can route messages through an ",
+          "after": " service, which uses a computer program to strip the originating header and IP number.",
+          "answer": "Anonymous Remailer",
+          "reason": "An anonymous remailer strips the originating email header and/or IP address from a message before delivering it."
+        },
+        {
+          "before": "United States courts apply the three-part ",
+          "after": " test to determine whether sexually explicit material is legally obscene and unprotected by the First Amendment.",
+          "answer": "Miller v. California",
+          "reason": "Miller v. California established the three questions testing prurient interest, patently offensive depiction under state law, and lack of serious literary, artistic, political, or scientific value."
+        },
+        {
+          "before": "Under Saudi law and Sharia, hurtful disrespectful insults (Al-Shatm wa Al-Sabb) are punished by discretionary ",
+          "after": " depending on the case, unlike Qadhf which carries a fixed penalty of 80 lashes.",
+          "answer": "Ta'zir",
+          "reason": "Insult and premature accusation carry discretionary Ta'zir penalties based on the case, whereas Qadhf carries the fixed 80-lash Hadd al-Qadhf."
+        },
+        {
+          "before": "Legal scholar Sheldon Nahmod explains that the US approach to hate speech avoids regulating ideas to promote a ",
+          "after": " where citizens act as sellers and buyers and better ideas eventually win out.",
+          "answer": "Free Market of Ideas",
+          "reason": "Sheldon Nahmod describes the US approach as promoting a free market of ideas rather than defining or legislating against general hate speech."
+        },
+        {
+          "before": "Sending sexual messages, nude or seminude photos, or sexually explicit videos over a cell phone is called ",
+          "after": ", and participants involving minors can face prosecution for child pornography.",
+          "answer": "Sexting",
+          "reason": "Sexting involves sending sexually explicit messages, photos, or videos via cell phone and exposes sexters to child pornography prosecution."
+        }
+      ]
+    },
+    {
+      "type": "incorrect",
+      "topic": "Saudi Cybercrime & Free Speech Rights",
+      "prompt": "Identify the ONE INCORRECT statement regarding Saudi cybercrime law, international human rights treaties, and the US First Amendment.",
+      "statements": [
+        "Article 6, Clause 1 of the Saudi Anti-Cybercrime Law imposes up to 5 years in prison and/or a 3,000,000 SAR fine for producing or transmitting material impinging on public order, religious values, public morals, or privacy.",
+        "Article 10 of the European Convention on Human Rights protects freedom of expression subject to restrictions that are in accordance with law and necessary in a democratic society.",
+        "Under the US First Amendment, perjury, fraud, fighting words, and sedition remain constitutionally protected as long as the speaker expresses them anonymously.",
+        "Article 3, Clause 4 of the Saudi Anti-Cybercrime Law penalizes invading private life by misusing camera-equipped mobile phones with up to 1 year in prison and/or a 500,000 SAR fine."
+      ],
+      "incorrectIndex": 2,
+      "whyIncorrect": "Although the US Supreme Court ruled that the First Amendment protects the right to speak anonymously, it explicitly does not protect perjury, fraud, fighting words, sedition, defamation, obscene speech, or incitement to panic or crime.",
+      "whyOthersTrue": "Saudi Article 6 Clause 1 imposes up to 5 years and/or 3,000,000 SAR for content violating public order, religious values, morals, or privacy (A); ECHR Article 10 allows lawful restrictions necessary in a democratic society (B); and Saudi Article 3 Clause 4 imposes up to 1 year and/or 500,000 SAR for camera-phone privacy violations (D)."
+    },
+    {
+      "type": "incorrect",
+      "topic": "Hate Speech & Obscenity Standards",
+      "prompt": "Identify the ONE INCORRECT statement regarding regional hate speech laws, historical warnings, and United States obscenity standards.",
+      "statements": [
+        "United States courts have reached clear agreement that a single uniform national community standard must always be used to judge whether online pornography is legally obscene.",
+        "Egyptian Penal Code Article 176 punishes by imprisonment anyone who incites discrimination against a group based on gender, origin, language, religion, or creed if it disturbs public peace.",
+        "Bahraini Penal Code Article 172 punishes publicly inciting hatred or contempt against a group that disrupts public peace with up to 2 years in prison and/or a fine up to 200 dinars.",
+        "In the 1994 Rwanda genocide, more than one million people were killed following hate radio broadcasts that dehumanized victims by referring to them as cockroaches."
+      ],
+      "incorrectIndex": 0,
+      "whyIncorrect": "There is no clear agreement within US courts on whether local community standards or national community standards should be used to judge obscenity.",
+      "whyOthersTrue": "Egyptian Penal Code Article 176 punishes group discrimination incitement disturbing public peace with imprisonment (B); Bahraini Penal Code Article 172 imposes up to 2 years and/or 200 dinars for publicly inciting group hatred or contempt disturbing public peace (C); and more than one million people were killed in 1994 Rwanda after hate radio referred to victims as cockroaches (D)."
+    }
+  ],
   "questions": [
     {
       "scenario": "A criminal group builds a website on an information network to facilitate communication with terrorist leaders and share instructions for making incendiary devices.",

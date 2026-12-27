@@ -792,20 +792,183 @@
         </section>
 
         <!-- CHECKPOINT -->
-        <section id="chapter-checkpoint" class="checkpoint" data-tab-label="Checkpoint">
+        <section id="chapter-checkpoint" class="checkpoint" data-tab-label="Exam Drills">
           <div class="checkpoint-head">
             <div>
-              <h2>Chapter Checkpoint &amp; Mock Exam</h2>
-              <p>Use Practice Mode for instant explanations (with Retry on any question), or switch to Mock Exam Mode to test yourself under exam conditions and get scored at the end.</p>
+              <h2>Final Exam Drills &amp; Checkpoint</h2>
+              <p>Focused practice on the four written and analytical final exam formats: Scenario Analysis (max 12 words), Repair the Action Plan, Choose from the HINTS Box, and Identify the Incorrect Statement. Optional MCQ modes remain available.</p>
             </div>
             <div class="mode-switch" role="group" aria-label="Checkpoint mode">
-              <button type="button" class="mode-btn is-active" data-mode="practice" aria-pressed="true">Practice Mode</button>
-              <button type="button" class="mode-btn" data-mode="mock" aria-pressed="false">Mock Exam</button>
+              <button type="button" class="mode-btn is-active" data-mode="drills" aria-pressed="true">Exam Drills</button>
+              <button type="button" class="mode-btn" data-mode="practice" aria-pressed="false">MCQ Practice</button>
+              <button type="button" class="mode-btn" data-mode="mock" aria-pressed="false">MCQ Mock</button>
             </div>
           </div>
           <div class="checkpoint-body"></div>
           <script type="application/json" class="checkpoint-data">
 {
+  "examDrills": [
+    {
+      "type": "scenario",
+      "topic": "Software Product Liability",
+      "scenario": "A delivery drone's navigation software contains a coding defect that causes it to crash and injure a bystander. The bystander has no contract with the vendor and cannot prove programmer carelessness, yet sues the distributor.",
+      "prompt": "Name the applicable liability claim and the two facts the plaintiff must prove. (Max 12 words)",
+      "modelAnswer": "Strict liability: prove the software was defective and caused injury.",
+      "keyTerms": [
+        "strict liability",
+        "defective",
+        "caused",
+        "injury"
+      ],
+      "explanation": "Under strict liability, anyone in the line of distribution can be held responsible regardless of negligence, intent, or contract. The foreseeable victim only needs to prove the software was defective or unreasonably dangerous and that the defect caused the injury."
+    },
+    {
+      "type": "scenario",
+      "topic": "Quantitative Risk & Strategy",
+      "scenario": "A logistics firm estimates a warehouse-software outage has a 0.20 annual probability (ARO) and a $50,000 single loss expectancy (SLE). Preventing the outage permanently would cost $45,000 per year, so management decides not to buy controls.",
+      "prompt": "Calculate the ALE and identify the risk management strategy used. (Max 12 words)",
+      "modelAnswer": "ALE is $10,000 per year; strategy is risk acceptance.",
+      "keyTerms": [
+        "$10,000",
+        "ALE",
+        "acceptance"
+      ],
+      "explanation": "Using ARO x SLE = ALE, 0.20 x $50,000 equals $10,000 per year. Because the $45,000 prevention cost outweighs the $10,000 potential annual loss, the organization applies risk acceptance."
+    },
+    {
+      "type": "scenario",
+      "topic": "CMMI-DEV Maturity Levels",
+      "scenario": "A bank's software division already uses company-wide engineering standards, and it now tracks defect rates and cycle times using statistical metrics to control process performance across projects.",
+      "prompt": "Identify the CMMI-DEV maturity level and its key defining feature. (Max 12 words)",
+      "modelAnswer": "Level 4 Quantitatively Managed: controlled using statistical and quantitative techniques.",
+      "keyTerms": [
+        "Level 4",
+        "Quantitatively Managed",
+        "statistical",
+        "quantitative"
+      ],
+      "explanation": "CMMI-DEV Level 4 (Quantitatively Managed) advances beyond Level 3's organization-wide standards by controlling processes using statistical and other quantitative techniques, before reaching Level 5 (Optimizing) continuous technological improvement."
+    },
+    {
+      "type": "repair",
+      "topic": "Testing & Quality Assurance",
+      "scenario": "A software project manager under intense time-to-market pressure drafts a five-step QA and testing plan for a new enterprise payroll release. One step violates Lecture 10 software quality engineering principles.",
+      "planTitle": "Enterprise Payroll QA & Testing Action Plan",
+      "steps": [
+        "Adopt a standard software development methodology that defines activities, responsibilities, techniques, and quality guidelines.",
+        "Delay defect removal and quality assurance checks until after customer release so the team can hit its market deadline first.",
+        "Combine static testing without executing code with dynamic testing that covers both white-box logic paths and black-box input/output behavior.",
+        "Progress sequentially from unit testing of individual modules to integration testing of subsystem linkages and full system testing.",
+        "Complete user acceptance testing by having trained end users independently verify that the system operates as expected."
+      ],
+      "wrongStepIndex": 1,
+      "whyWrong": "Removing a defect after software is distributed to customers can cost up to 100 times more than removing it early, degrades software quality, and risks product liability lawsuits if defects harm users.",
+      "correctReplacement": "Apply quality assurance at each stage of development to identify and remove defects as early as possible before customer release.",
+      "keyTerms": [
+        "quality assurance",
+        "each stage",
+        "early",
+        "defects"
+      ]
+    },
+    {
+      "type": "repair",
+      "topic": "Safety-Critical & ISO 9001",
+      "scenario": "A medical-device manufacturer prepares a five-step action plan to develop a safety-critical infusion pump controller and obtain ISO 9001 certification. One step contradicts Lecture 10 safety and certification requirements.",
+      "planTitle": "Safety-Critical Development & ISO 9001 Action Plan",
+      "steps": [
+        "Add extra verification steps, more thorough documentation, and vigilant checking and rechecking beyond the company's standard development methodology.",
+        "Assign a system safety engineer to track hazards from project start to finish using a logging and monitoring system, supported by a formal risk analysis.",
+        "Design the system-human interface to prevent erroneous operator judgment and apply FMEA to evaluate reliability and failure effects.",
+        "Complete ISO 9001 certification through an internal self-audit signed by senior management instead of hiring an outside examiner.",
+        "Train project managers and team members on the methodology and hold them accountable for following quality and safety procedures."
+      ],
+      "wrongStepIndex": 3,
+      "whyWrong": "Internal self-audits cannot grant ISO 9001 certification; Lecture 10 explicitly states that an organization must submit to an examination by an external assessor to become ISO 9001 certified.",
+      "correctReplacement": "Submit the organization's ISO 9001 quality management system to a formal examination by an external assessor to achieve certification.",
+      "keyTerms": [
+        "external assessor",
+        "examination",
+        "ISO 9001",
+        "certification"
+      ]
+    },
+    {
+      "type": "hints",
+      "topic": "Lecture 10 Key Terms",
+      "prompt": "Select the exact Lecture 10 term from the HINTS Box that completes each statement.",
+      "hints": [
+        "Black-box testing",
+        "Contributory negligence",
+        "Residual risk",
+        "Mitigation",
+        "Failure mode",
+        "Transference",
+        "Breach of warranty",
+        "White-box testing"
+      ],
+      "items": [
+        {
+          "before": "The level of risk that still remains after an organization identifies, monitors, and limits its risks is called ",
+          "after": ".",
+          "answer": "Residual risk",
+          "reason": "Lecture 10 defines residual risk as the level of risk remaining after risk management controls are applied."
+        },
+        {
+          "before": "In a negligence dispute, when the plaintiff's own actions contribute to their injuries, the legal concept is ",
+          "after": ".",
+          "answer": "Contributory negligence",
+          "reason": "Contributory negligence applies when plaintiffs' own actions contribute to the injuries they suffer."
+        },
+        {
+          "before": "Testing all possible logic paths through a software unit with thorough knowledge of its internal code structure is known as ",
+          "after": ".",
+          "answer": "White-box testing",
+          "reason": "White-box testing treats internal workings as known and tests all logic paths, unlike black-box testing where internal code is unknown."
+        },
+        {
+          "before": "Within FMEA and ISO 9001 quality systems, a ",
+          "after": " describes how a product or process could fail to perform the functions specified by the customer.",
+          "answer": "Failure mode",
+          "reason": "Lecture 10 defines a failure mode as a description of how a product or process could fail to perform customer-described functions."
+        },
+        {
+          "before": "Purchasing insurance or outsourcing a risk by contracting with a third party to manage it is the risk strategy called ",
+          "after": ".",
+          "answer": "Transference",
+          "reason": "Transference shifts risk via insurance or a third-party contract, whereas mitigation lowers the likelihood or impact directly."
+        }
+      ]
+    },
+    {
+      "type": "incorrect",
+      "topic": "Software Quality & Liability",
+      "prompt": "Select the ONE statement that is INCORRECT according to Lecture 10.",
+      "statements": [
+        "Many organizations avoid buying the first release of a major software product because first releases often contain many defects.",
+        "Defendants in a strict liability lawsuit may raise defenses such as the doctrine of supervening event, government contractor defense, or expired statute of limitations.",
+        "Breach of warranty claims are easy for software buyers to win because no valid contract is required and suppliers write broad warranties.",
+        "Using an effective software development methodology helps protect manufacturers from legal liability by reducing errors and making negligence harder to prove."
+      ],
+      "incorrectIndex": 2,
+      "whyIncorrect": "Breach of warranty requires a valid unfulfilled contract with the supplier and is difficult to prove because software suppliers write warranties to limit their liability.",
+      "whyOthersTrue": "Statement A reflects why organizations avoid first releases, Statement B lists all three strict liability defenses from Lecture 10, and Statement D states both legal protections of an effective development methodology."
+    },
+    {
+      "type": "incorrect",
+      "topic": "CMMI, Safety-Critical & Risk",
+      "prompt": "Select the ONE statement that is INCORRECT according to Lecture 10.",
+      "statements": [
+        "Following an organization's standard software development methodology is sufficient to guarantee safety in safety-critical systems without extra steps or documentation.",
+        "At CMMI-DEV Level 2 (Managed), processes are planned, documented, performed, monitored, and controlled at the project level and remain often reactive.",
+        "Risk avoidance eliminates the underlying vulnerability altogether and is the most effective strategy, although it is often not possible in practice.",
+        "Reliability measures the rate of failure in a safety-critical system that would render it unusable over its expected lifetime."
+      ],
+      "incorrectIndex": 0,
+      "whyIncorrect": "Lecture 10's key assumption for safety-critical systems is that safety will not automatically result from following a standard methodology; every task requires additional steps, more thorough documentation, and vigilant checking and rechecking.",
+      "whyOthersTrue": "Statement B matches CMMI-DEV Level 2 (Managed) at the project level, Statement C states Lecture 10's definition and caveat for risk avoidance, and Statement D matches the slide definition of reliability."
+    }
+  ],
   "questions": [
     {
       "scenario": "A homeowner is injured when flawed alarm software fails to sound during a fire. In court, the plaintiff proves only that the software was defective and caused the injury, without proving programmer carelessness.",

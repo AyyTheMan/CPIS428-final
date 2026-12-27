@@ -716,20 +716,183 @@
         <!-- ============================================================ -->
         <!-- CHAPTER CHECKPOINT & MOCK EXAM                               -->
         <!-- ============================================================ -->
-        <section id="chapter-checkpoint" class="checkpoint" data-tab-label="Checkpoint">
+        <section id="chapter-checkpoint" class="checkpoint" data-tab-label="Exam Drills">
           <div class="checkpoint-head">
             <div>
-              <h2>Chapter Checkpoint &amp; Mock Exam</h2>
-              <p>Use Practice Mode for instant explanations (with Retry on any question), or switch to Mock Exam Mode to test yourself under exam conditions and get scored at the end.</p>
+              <h2>Final Exam Drills &amp; Checkpoint</h2>
+              <p>Focused practice on the four written and analytical final exam formats: Scenario Analysis (max 12 words), Repair the Action Plan, Choose from the HINTS Box, and Identify the Incorrect Statement. Optional MCQ modes remain available.</p>
             </div>
             <div class="mode-switch" role="group" aria-label="Checkpoint mode">
-              <button type="button" class="mode-btn is-active" data-mode="practice" aria-pressed="true">Practice Mode</button>
-              <button type="button" class="mode-btn" data-mode="mock" aria-pressed="false">Mock Exam</button>
+              <button type="button" class="mode-btn is-active" data-mode="drills" aria-pressed="true">Exam Drills</button>
+              <button type="button" class="mode-btn" data-mode="practice" aria-pressed="false">MCQ Practice</button>
+              <button type="button" class="mode-btn" data-mode="mock" aria-pressed="false">MCQ Mock</button>
             </div>
           </div>
           <div class="checkpoint-body"></div>
           <script type="application/json" class="checkpoint-data">
 {
+  "examDrills": [
+    {
+      "type": "scenario",
+      "topic": "Exploits & Perpetrators",
+      "scenario": "An unknown attacker slips inside a military contractor's internal network and quietly steals classified aircraft designs undetected for four months without disrupting daily operations.",
+      "prompt": "Identify the stealth intrusion exploit and the national-scale threat category shown here (max 12 words).",
+      "modelAnswer": "Advanced persistent threat (APT) conducting cyberespionage against a military contractor.",
+      "keyTerms": [
+        "Advanced persistent threat",
+        "APT",
+        "cyberespionage"
+      ],
+      "explanation": "An advanced persistent threat (APT) stays undetected inside a network to steal data over weeks or months. Deploying malware to steal data from military contractors or government agencies is cyberespionage."
+    },
+    {
+      "type": "scenario",
+      "topic": "CIA Triad & Implementation Levels",
+      "scenario": "Because a hospital billing app assigns every clinic receptionist full viewing rights to unencrypted payroll records, unauthorized staff read private doctor salaries.",
+      "prompt": "Name the violated CIA triad pillar and the missing security implementation level control (max 12 words).",
+      "modelAnswer": "Confidentiality violated; strengthen application level user roles and data encryption.",
+      "keyTerms": [
+        "Confidentiality",
+        "application level",
+        "user roles",
+        "data encryption"
+      ],
+      "explanation": "Confidentiality ensures only individuals with proper authority can access sensitive data. At the application level, CIA security relies on authentication methods, user roles and accounts, and data encryption."
+    },
+    {
+      "type": "scenario",
+      "topic": "Computer Forensics",
+      "scenario": "After catching an employee stealing customer records, an IT technician copies files directly onto a personal flash drive without preserving data integrity or following legal collection procedures.",
+      "prompt": "Explain the core risk to prosecuting this crime in court (max 12 words).",
+      "modelAnswer": "Broken data integrity makes computer forensics evidence inadmissible in court.",
+      "keyTerms": [
+        "data integrity",
+        "computer forensics",
+        "admissible",
+        "court"
+      ],
+      "explanation": "Computer forensics combines law and computer science to collect, examine, and preserve data in a manner that preserves data integrity so it is admissible as evidence in court."
+    },
+    {
+      "type": "repair",
+      "topic": "General Risk Assessment Process",
+      "scenario": "A regional logistics company is running an organization-level risk assessment for its shipment tracking database and drafts the following five-step action plan.",
+      "planTitle": "Shipment Database Risk Assessment Plan",
+      "steps": [
+        "Identify the set of IT assets of most concern, focusing on the shipment tracking database.",
+        "Identify the potential loss events and threats that could strike those database assets.",
+        "Assess the likelihood or frequency of each threat, determine its impact, and list how each threat can be mitigated.",
+        "Immediately purchase and implement every proposed countermeasure right after listing mitigation options, skipping feasibility checks and cost comparisons.",
+        "Record the final decision on which countermeasures to implement in the organization's risk-based security strategy."
+      ],
+      "wrongStepIndex": 3,
+      "whyWrong": "In the 8-step General Risk Assessment Process, Steps 6 and 7 require assessing the feasibility of implementing mitigation options and performing a cost-benefit analysis before Step 8 decides whether or not to implement a countermeasure.",
+      "correctReplacement": "Assess the feasibility of implementing each mitigation option and perform a cost-benefit analysis to ensure efforts are cost effective before deciding whether to implement a countermeasure.",
+      "keyTerms": [
+        "feasibility",
+        "cost-benefit analysis",
+        "cost effective",
+        "countermeasure"
+      ]
+    },
+    {
+      "type": "repair",
+      "topic": "Cyberattack Incident Response & Recovery",
+      "scenario": "After detecting malware on an active customer billing server, an IT security team drafts the following five-step incident response and recovery action plan.",
+      "planTitle": "Billing Server Incident Response & Recovery Plan",
+      "steps": [
+        "Regain control of the breached billing server and limit ongoing damage immediately rather than keeping the intruder connected to monitor them.",
+        "Follow the notification plan for approved internal staff, affected partners, and law enforcement while logging all system events, actions, and external conversations (what, when, and who) in a logbook.",
+        "Begin full malware eradication and wipe the compromised server immediately, then check backups and gather any remaining criminal evidence afterward.",
+        "Determine how the organization's security was compromised during incident follow-up so the same vulnerability does not allow a repeat breach.",
+        "Prepare a formal incident report containing a detailed chronology of events and the overall impact of the incident."
+      ],
+      "wrongStepIndex": 2,
+      "whyWrong": "Wiping or eradicating an infected server before collecting evidence destroys criminal proof, and restoring unverified backups risks reintroducing malware or losing current data.",
+      "correctReplacement": "Before beginning eradication efforts, collect and log all possible criminal evidence and verify that all backups are current, complete, and free of malware.",
+      "keyTerms": [
+        "criminal evidence",
+        "backups",
+        "malware",
+        "eradication"
+      ]
+    },
+    {
+      "type": "hints",
+      "topic": "Exploits & Defense Terms",
+      "prompt": "Select the best matching Lecture 6 term from the HINTS Box to complete each statement. Three extra terms are distractors.",
+      "hints": [
+        "Blended threat",
+        "CAPTCHA",
+        "Logic bomb",
+        "Phishing",
+        "Rootkit",
+        "US-CERT",
+        "Worm",
+        "Zero-day attack"
+      ],
+      "items": [
+        {
+          "before": "An attack that strikes before the security community or software developer becomes aware of and repairs a vulnerability is called a ",
+          "after": ".",
+          "answer": "Zero-day attack",
+          "reason": "A zero-day attack takes place before the security community or software developer becomes aware of and repairs a vulnerability."
+        },
+        {
+          "before": "A single attack payload that combines the features of a virus, worm, Trojan horse, and other malicious code is known as a ",
+          "after": ".",
+          "answer": "Blended threat",
+          "reason": "A blended threat combines the features of a virus, worm, Trojan horse, and other malicious code into a single payload."
+        },
+        {
+          "before": "A set of programs enabling its user to gain administrator-level access to a computer without the end user's consent or knowledge is a ",
+          "after": ".",
+          "answer": "Rootkit",
+          "reason": "A rootkit enables its user to gain administrator-level access to a computer without the end user's consent or knowledge."
+        },
+        {
+          "before": "Software that generates and grades tests humans can pass but computer programs cannot pass is called ",
+          "after": ".",
+          "answer": "CAPTCHA",
+          "reason": "CAPTCHA (Completely Automated Public Turing Test to Tell Computers and Humans Apart) generates and grades tests that humans can pass but computer programs cannot."
+        },
+        {
+          "before": "A partnership between the Department of Homeland Security and the public and private sectors that serves as a clearinghouse for information on new security threats is ",
+          "after": ".",
+          "answer": "US-CERT",
+          "reason": "The U.S. Computer Emergency Readiness Team (US-CERT) is a DHS and public/private sector partnership serving as a clearinghouse for information on new security threats."
+        }
+      ]
+    },
+    {
+      "type": "incorrect",
+      "topic": "Trade-Offs, Perpetrators & Exploits",
+      "prompt": "Three of the following statements accurately reflect Lecture 6 on cybersecurity trade-offs, perpetrators, and exploits. Identify the ONE INCORRECT statement.",
+      "statements": [
+        "In the Security vs. Usability trade-off, stricter controls can create new vulnerabilities because users may attempt to circumvent them.",
+        "The CAN-SPAM Act completely bans all unsolicited commercial email, even when the sender includes a real return address and an opt-out mechanism.",
+        "An industrial spy captures trade secrets to gain an unfair competitive advantage, whereas a malicious insider is an employee or contractor seeking financial gain or system disruption.",
+        "A worm resides in the active memory of a computer and duplicates itself, whereas a logic bomb executes only when triggered by a specific event."
+      ],
+      "incorrectIndex": 1,
+      "whyIncorrect": "The CAN-SPAM Act actually makes spam legal under specific restrictions: the email must include a real return address, a label specifying that it is an ad or solicitation, and a way for recipients to opt out of future emails.",
+      "whyOthersTrue": "Statement A matches the Security vs. Usability trade-off (strict controls can push users to circumvent them); Statement C accurately contrasts industrial spies and malicious insiders; Statement D accurately defines worms and logic bombs."
+    },
+    {
+      "type": "incorrect",
+      "topic": "CIA Levels, Saudi NCA & Incident Response",
+      "prompt": "Three of the following statements accurately reflect Lecture 6 on CIA implementation levels, Saudi Arabia's National Cybersecurity Authority (NCA), and incident response. Identify the ONE INCORRECT statement.",
+      "statements": [
+        "Saudi Arabia's National Cybersecurity Authority (NCA) includes Capacity Building, Raising Awareness, Incident Response Frameworks, and Information Sharing among its eight official competencies.",
+        "At the Organization level, implementing the CIA security triad relies on controls such as security strategy, disaster recovery, security audits, security dashboards, risk assessment, policies, and regulatory compliance.",
+        "Firewalls, routers, proxy servers-VPN, and intrusion detection systems are End User level controls, while antivirus software and security education belong solely to the Network level.",
+        "During a security incident, responders should record all system events, specific actions taken (what, when, and who), and all external conversations (what, when, and who) in a logbook."
+      ],
+      "incorrectIndex": 2,
+      "whyIncorrect": "This statement swaps the Network and End User levels of CIA security implementation: firewalls, routers, proxy servers-VPN, and intrusion detection systems are Network-level controls, whereas security education and antivirus software belong to the End User level.",
+      "whyOthersTrue": "Statement A lists four genuine competencies of Saudi Arabia's National Cybersecurity Authority (NCA); Statement B accurately names the seven Organization-level CIA controls; Statement D matches the exact logbook documentation requirements for protecting evidence."
+    }
+  ],
   "questions": [
     {
       "scenario": "A company introduces complex password changes every five days along with three separate login prompts. Frustrated employees begin writing their passwords on desk notes and sharing accounts to finish their work on time.",
