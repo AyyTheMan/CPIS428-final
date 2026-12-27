@@ -1377,7 +1377,7 @@ pre code { background: transparent; padding: 0; font-size: inherit; color: inher
 .hints-select {
   display: inline-block;
   margin: 0 0.25rem;
-  padding: 0.24rem 0.55rem;
+  padding: 0.24rem 1.65rem 0.24rem 0.55rem;
   border-radius: 7px;
   border: 1px solid var(--teal);
   background: var(--surface);
@@ -1386,6 +1386,7 @@ pre code { background: transparent; padding: 0; font-size: inherit; color: inher
   font-size: 0.87rem;
   font-weight: 600;
   max-width: 100%;
+  vertical-align: baseline;
   cursor: pointer;
 }
 
