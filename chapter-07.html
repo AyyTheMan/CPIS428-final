@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Chapter 7: Ethical Decisions in Software Development | Professional Computing Issues (Final)</title>
+  <title>Chapter 7: Ethical Decisions in Software Development</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
@@ -16,16 +16,16 @@
         <div class="chapter-mast-top">
           <a class="brand" href="index.html">
             <span class="brand-pill">CPIS 428</span>
-            <span>Professional Computing Issues (Final)</span>
+            <span>Professional Computing Issues</span>
           </a>
           <a class="btn btn-sm" href="index.html">All Chapters</a>
         </div>
         <div class="chapter-eyebrow">
           <span class="tag tag-cobalt">Chapter 7</span>
-          <span class="tag">~35 min study</span>
+          <span class="tag">~16 min study</span>
         </div>
         <h1>Ethical Decisions in Software Development</h1>
-        <p class="chapter-overview">Software controls payrolls, medical devices, brakes, and aircraft navigation, turning schedule and budget shortcuts into ethical risks. This chapter explains software quality, product liability laws, structured development methodologies, maturity models, safety-critical engineering, quantitative risk management, and international quality standards.</p>
+        <p class="chapter-overview">Software quality, liability law, testing, maturity models, safety-critical engineering, risk math, and quality standards.</p>
       </header>
 
       <div class="topic-tabbar-wrap">
@@ -37,73 +37,68 @@
 
       <div class="sheet-body">
         <!-- TOPIC 1 -->
-        <section id="topic-1" class="topic-section" data-tab-label="1. Quality &amp; Law">
+        <section id="topic-1" class="topic-section" data-tab-label="1. Quality &amp; Liability">
           <div class="topic-head">
             <h2>1. Software Quality and Product Liability</h2>
           </div>
-          <p class="topic-summary">Quality software meets user needs safely and reliably, whereas defective releases expose vendors to lawsuits under four legal claims.</p>
+          <p class="topic-summary">Quality software meets user needs safely, whereas defective releases create legal liability.</p>
 
           <div class="block-a-prose">
-            <p>Software manufacturers constantly balance project schedules, budgets, and reliability. Cutting quality to ship early harms users and raises an ethical dilemma for executives deciding how much effort to invest in dependable systems.</p>
+            <div class="mini-table-wrap">
+              <table class="mini-table">
+                <thead>
+                  <tr>
+                    <th>Term</th>
+                    <th>Plain-English Meaning</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>High-quality system</strong></td>
+                    <td>Easy to learn and use, fast, meets user needs, and runs safely with minimal downtime.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Software defect</strong></td>
+                    <td>Any unremoved error that could keep software from meeting user needs (for example, payroll math bugs).</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Software quality</strong></td>
+                    <td>The degree to which software meets its users' needs.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Quality management</strong></td>
+                    <td>Defining, measuring, and refining product and process quality.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Deliverables</strong></td>
+                    <td>Development outputs, such as requirement statements and flowcharts.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
 
-            <h4>Five Core Software Quality Terms</h4>
-            <p>Professionals rely on five core terms to separate user satisfaction and hidden bugs from management routines and project outputs.</p>
+            <h4>Poor Quality and Business Systems</h4>
             <ul>
-              <li><strong>High-quality software systems:</strong> are easy to learn and use, run quickly and efficiently, meet user needs, and operate safely and reliably with minimal downtime. For example, a hospital portal that stays online cleanly during peak shifts.</li>
-              <li><strong>Software defect:</strong> is any error that, if not removed, could cause a system to fail to meet its users' needs. For example, a payroll bug that miscalculates overtime pay.</li>
-              <li><strong>Software quality:</strong> is the degree to which a software product meets its users' needs. For example, a simple tax app that produces accurate returns every filing season.</li>
-              <li><strong>Quality management:</strong> defines, measures, and refines the quality of both products and the development process. For example, tracking bug rates each cycle to strengthen design reviews.</li>
-              <li><strong>Deliverables:</strong> are concrete products of the development process, such as statements of requirements and flowcharts. For example, an approved design diagram handed to programmers before coding.</li>
-            </ul>
-
-            <h4>Causes of Poor Quality and First-Release Risks</h4>
-            <p>Defects persist because weak engineering habits combine with intense commercial pressure to ship ahead of rivals.</p>
-            <ul>
-              <li><strong>Lack of design discipline or time:</strong> many developers do not know how to design quality into software or fail to take the time. Teams must follow engineering principles, learn from mistakes, understand the operating environment, and build systems immune to human error.</li>
-              <li><strong>Extreme time-to-market pressure:</strong> companies racing to ship often slash the time and budget reserved for quality checks. For example, skipping final error verification to launch before a trade show.</li>
-              <li><strong>Avoiding first releases:</strong> because consistent quality is rare, many organizations avoid buying the first release of major software or ban it from critical systems, expecting numerous early defects.</li>
-            </ul>
-
-            <h4>Business Information Systems and Decision Support Systems</h4>
-            <p>A <strong>business information system</strong> is a set of interrelated components (hardware, software, databases, networks, people, and procedures) that collects and processes data and disseminates output. Mismanaged software inside these systems causes missed deadlines, higher costs, and low-quality products.</p>
-            <ul>
-              <li><strong>Transaction processing:</strong> captures and records everyday business transactions accurately. For example, a retail checkout system logging sales and receipts.</li>
-              <li><strong>Operational control:</strong> controls industrial processes and consumer products in real time. For example, embedded software guiding factory robotics or washing machines.</li>
-              <li><strong>Decision support system (DSS):</strong> helps managers analyze data to improve decision making. For example, a logistics dashboard forecasting warehouse shortages before restocking.</li>
+              <li><strong>Causes and first releases:</strong> poor quality happens when developers lack quality-design skills or do not take the time to apply them, and intense time-to-market pressure often cuts the time and resources needed for quality. Developers must follow engineering principles, learn from mistakes, know the operating environment, and design against human error. Because early versions hold many bugs, organizations avoid buying a first release or ban it from critical systems.</li>
+              <li><strong>Business information systems:</strong> link hardware, software, databases, networks, people, and procedures to process data and share output. They record transactions, control industrial or consumer products, or run a <strong>decision support system (DSS)</strong> that improves decisions. Mismanaged software causes missed deadlines, higher costs, and low quality, forcing executives to decide ethically how much money and effort to invest in software quality.</li>
             </ul>
 
             <h3>Software Product Liability</h3>
-            <p><strong>Product liability</strong> holds manufacturers, sellers, <strong>lessors</strong> (companies leasing software), and others legally responsible for injuries caused by defective products. In court, the <strong>defendant</strong> can be anyone in the <strong>line of distribution</strong> (manufacturers, wholesalers, retailers, or lessors), and the <strong>plaintiff</strong> can be any foreseeable user or victim harmed by the software.</p>
-
-            <h4>Four Legal Bases for Liability Claims</h4>
-            <p>Injured users can sue software suppliers under four distinct legal theories. Each theory focuses on a different issue: the defect itself, developer conduct, written contract promises, or misleading sales claims.</p>
+            <p><strong>Product liability</strong> holds makers, sellers, <strong>lessors</strong> (companies leasing software), and others in the <strong>line of distribution</strong> (the full sales and leasing chain, as <strong>defendants</strong>) liable when defective software harms a foreseeable user or victim (<strong>plaintiff</strong>).</p>
             <ul>
-              <li><strong class="term-link" data-accent="coral">Strict liability:</strong> holds the defendant responsible for injury regardless of negligence or intent; the plaintiff only proves the software was defective or unreasonably dangerous and caused the injury. For example, a patient harmed by a faulty radiation-therapy dose need not prove programmer carelessness.</li>
-              <li><strong class="term-link" data-accent="amber">Negligence:</strong> is failing to do what a reasonable person would do, or doing what a reasonable person would not do. Courts also check <strong>contributory negligence</strong>, where the plaintiff's own actions helped cause the injury. For example, skipping brake-software tests is negligence, while ignoring dashboard warnings for months suggests contributory negligence.</li>
-              <li><strong class="term-link" data-accent="cobalt">Warranty and breach of warranty:</strong> a <strong>warranty</strong> assures buyers or <strong>lessees</strong> (customers leasing software) that a product meets quality standards, and a <strong>breach of warranty</strong> lets them sue if it falls short. Winning requires an unfulfilled valid contract, which is hard to prove because suppliers draft warranties to limit liability. For example, a clinic suing after a leased scheduling app breaks a written contract guarantee.</li>
-              <li><strong class="term-link" data-accent="teal">Misrepresentation:</strong> occurs when a supplier makes false or misleading claims about what software can safely do, and a buyer suffers harm relying on them. For example, claiming an accounting tool passed compliance audits that never occurred.</li>
+              <li><strong class="term-link" data-accent="coral">Strict liability:</strong> holds defendants responsible regardless of negligence or intent; plaintiffs prove only that defective or unreasonably dangerous software caused injury. Three defenses apply: <strong>doctrine of supervening event</strong> (an outside event after delivery caused the injury), <strong>government contractor defense</strong> (built strictly to government specs), and <strong>expired statute of limitations</strong> (filing deadline passed).</li>
+              <li><strong class="term-link" data-accent="amber">Negligence:</strong> failing to do what a reasonable person would do, or doing what a reasonable person would not do; <strong>contributory negligence</strong> applies when a plaintiff's own actions contributed to their injury.</li>
+              <li><strong class="term-link" data-accent="cobalt">Warranty and breach of warranty:</strong> a <strong>warranty</strong> assures buyers or <strong>lessees</strong> (customers leasing software) of quality, and <strong>breach of warranty</strong> lets them sue the seller or lessor over an unfulfilled valid contract; claims are hard to prove because suppliers write warranties to limit liability.</li>
+              <li><strong class="term-link" data-accent="teal">Misrepresentation:</strong> false capability claims that a buyer relies on to their harm.</li>
             </ul>
-
-            <h4>Three Defenses Against Strict Liability</h4>
-            <p>Courts recognize three legal defenses that can protect defendants facing a strict liability claim.</p>
-            <ul>
-              <li><strong>Doctrine of supervening event:</strong> argues that an unexpected outside event after the software left the maker's control actually caused the harm. For example, a buyer's technician alters the code without permission and introduces the bug.</li>
-              <li><strong>Government contractor defense:</strong> protects a maker that built the software strictly to exact specifications required by a government agency. For example, a defense vendor coding flight alerts mandated word-for-word by government engineers.</li>
-              <li><strong>Expired statute of limitations:</strong> means the legal time window to file a lawsuit has already passed. For example, suing eight years after an injury when local law sets a three-year limit.</li>
-            </ul>
-
-            <div class="note-box">
-              <strong>How to Tell Them Apart: Strict Liability vs. Negligence vs. Breach of Warranty.</strong> Strict liability checks only whether the software was defective and caused harm. Negligence evaluates whether the developer acted carelessly, whereas breach of warranty requires a broken promise inside a valid contract.
-            </div>
 
             <div class="anchor-box">
-              <div class="anchor-title">Putting It All Together: A Faulty Pharmacy Dosing App</div>
-              <p class="anchor-scenario">Hold one hospital pharmacy software failure constant to compare all four liability claims:</p>
+              <div class="anchor-title">Putting It All Together: Faulty Pharmacy Dosing App</div>
               <ul class="anchor-list">
-                <li>A dosing bug injures a patient, who proves only the defect and resulting harm &rarr; <strong class="term-link" data-accent="coral">Strict liability</strong></li>
-                <li>Auditors find the maker skipped basic error checks any reasonable developer would run &rarr; <strong class="term-link" data-accent="amber">Negligence</strong></li>
-                <li>The hospital sues because the app broke written accuracy terms in its signed purchase contract &rarr; <strong class="term-link" data-accent="cobalt">Breach of warranty</strong></li>
-                <li>Brochures falsely claimed the app was certified for children when it was never tested for pediatrics &rarr; <strong class="term-link" data-accent="teal">Misrepresentation</strong></li>
+                <li>Dosing bug injures a patient, proving defect and harm &rarr; <strong class="term-link" data-accent="coral">Strict liability</strong></li>
+                <li>Maker skipped basic checks reasonable developers run &rarr; <strong class="term-link" data-accent="amber">Negligence</strong></li>
+                <li>App broke signed accuracy guarantees in the contract &rarr; <strong class="term-link" data-accent="cobalt">Breach of warranty</strong></li>
+                <li>Brochures falsely claimed untested pediatric approval &rarr; <strong class="term-link" data-accent="teal">Misrepresentation</strong></li>
               </ul>
             </div>
           </div>
@@ -169,49 +164,39 @@
               <table class="block-c-table">
                 <thead>
                   <tr>
-                    <th>Claim Type</th>
-                    <th>Core Proof</th>
-                    <th>Key Limit</th>
+                    <th>Claim</th>
                     <th>Fresh Scenario</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
                     <td><strong>Strict Liability</strong></td>
-                    <td>Software was defective and caused harm.</td>
-                    <td>Supervening event, government specs, or expired deadline.</td>
-                    <td>A crane firmware flaw drops a pallet on a worker.</td>
+                    <td>Crane firmware drops a pallet on a worker.</td>
                   </tr>
                   <tr>
                     <td><strong>Negligence</strong></td>
-                    <td>Developer fell below reasonable care.</td>
-                    <td>Plaintiff's own contributory negligence.</td>
-                    <td>A payroll vendor ships without basic tax-rate validation.</td>
+                    <td>Payroll vendor skips tax-rate checks.</td>
                   </tr>
                   <tr>
                     <td><strong>Breach of Warranty</strong></td>
-                    <td>Supplier broke a valid contract promise.</td>
-                    <td>Vendor-drafted clauses limit liability.</td>
-                    <td>A booking engine misses its guaranteed contract uptime.</td>
+                    <td>Booking engine misses contracted uptime.</td>
                   </tr>
                   <tr>
                     <td><strong>Misrepresentation</strong></td>
-                    <td>False capability claims misled the buyer.</td>
-                    <td>Buyer must have relied on the claim.</td>
-                    <td>A thermostat app falsely advertises fire-code approval.</td>
+                    <td>Thermostat app falsely claims fire-code approval.</td>
                   </tr>
                 </tbody>
               </table>
             </div>
 
-            <div class="topic-check" data-correct="2" data-explanation="Under the doctrine of supervening event, an unexpected outside event after delivery caused the injury. Here, the unauthorized third-party rewrite introduced the fault after the manufacturer shipped safe code.">
+            <div class="topic-check" data-correct="2" data-explanation="Under the doctrine of supervening event, an unexpected outside change after delivery caused the injury rather than the original software.">
               <div class="quiz-eyebrow">Topic Knowledge Check</div>
-              <p class="quiz-question">A warehouse installs safe routing software, and an outside contractor later rewrites part of the code without permission, causing a forklift crash. Which strict liability defense fits the original manufacturer?</p>
+              <p class="quiz-question">An outside contractor alters safe code without permission, causing a crash. Which strict liability defense fits?</p>
               <div class="quiz-options">
-                <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>Government contractor defense, because warehouses follow trade rules.</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>Expired statute of limitations, because the forklift ran for weeks.</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>Doctrine of supervening event, because an outside change caused the harm.</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>Breach of warranty, because the contractor signed no software license.</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>Government contractor defense</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>Expired statute of limitations</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>Doctrine of supervening event</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>Breach of warranty defense</span></button>
               </div>
               <div class="quiz-feedback" aria-live="polite"></div>
             </div>
@@ -219,211 +204,98 @@
         </section>
 
         <!-- TOPIC 2 -->
-        <section id="topic-2" class="topic-section" data-tab-label="2. Methods &amp; Testing">
+        <section id="topic-2" class="topic-section" data-tab-label="2. Testing &amp; CMMI">
           <div class="topic-head">
-            <h2>2. Development Methodologies, Quality Assurance, and Testing</h2>
+            <h2>2. Methodologies, Testing, and Maturity Models</h2>
           </div>
-          <p class="topic-summary">Structured development methodologies organize work, lower legal exposure, cut early defect-removal costs sharply, and verify code through six testing methods.</p>
+          <p class="topic-summary">Methodologies lower legal risk, catch bugs cheaply, verify code, and raise maturity.</p>
 
           <div class="block-a-prose">
-            <p>Building dependable software requires disciplined engineering habits rather than luck. Across the rest of this chapter, organizations apply five core strategies: software development methodologies, the Capability Maturity Model Integration framework, safety-critical engineering techniques, risk management processes, and quality management standards.</p>
+            <p>Five strategies build quality software: development methodologies, the Capability Maturity Model Integration (CMMI) model, safety-critical techniques, risk management, and quality standards.</p>
 
-            <h3>Software Development Methodologies</h3>
-            <p>A <strong>software development methodology</strong> is a standard, proven work process enabling controlled progress while building quality software, such as sequential <strong>waterfall</strong> or iterative <strong>agile</strong> methods. Following an effective methodology also shields manufacturers from legal liability by reducing software errors and making negligence harder to prove in court.</p>
-
-            <h4>Core Methodology Components</h4>
-            <p>Every methodology starts by defining project <strong>activities</strong> and connects them to three pillars that keep teams disciplined.</p>
-            <ul>
-              <li><strong class="term-link" data-accent="amber">Responsibilities:</strong> assign individual and group ownership for each development activity. For example, naming a lead analyst to validate user requirements before coding starts.</li>
-              <li><strong class="term-link" data-accent="cobalt">Techniques:</strong> specify proven methods and tools used to accomplish each activity accurately. For example, conducting structured code walkthroughs during implementation.</li>
-              <li><strong class="term-link" data-accent="sage">Quality guidelines:</strong> set clear quality benchmarks deliverables must satisfy before advancing. For example, requiring zero critical defects before design sign-off.</li>
-            </ul>
-          </div>
-
-          <figure class="block-b-figure">
-            <div class="block-b-head"><h3 class="block-b-title">Components of a Software Development Methodology</h3></div>
-            <div class="block-b-canvas">
-              <svg viewBox="0 0 880 230" role="img" aria-label="Diagram showing Activities branching into Responsibilities, Techniques, and Quality Guidelines for fewer errors and legal protection">
-                <!-- 1. Background and connectors FIRST -->
-                <rect x="0" y="0" width="880" height="230" rx="10" fill="var(--svg-bg)" />
-                <line x1="440" y1="62" x2="440" y2="90" stroke="var(--svg-border)" stroke-width="2" />
-                <line x1="160" y1="90" x2="720" y2="90" stroke="var(--svg-border)" stroke-width="2" />
-                <line x1="160" y1="90" x2="160" y2="110" stroke="var(--amber)" stroke-width="2.5" />
-                <line x1="440" y1="90" x2="440" y2="110" stroke="var(--cobalt)" stroke-width="2.5" />
-                <line x1="720" y1="90" x2="720" y2="110" stroke="var(--sage)" stroke-width="2.5" />
-                <line x1="160" y1="172" x2="160" y2="188" stroke="var(--svg-border)" stroke-width="1.5" />
-                <line x1="440" y1="172" x2="440" y2="188" stroke="var(--svg-border)" stroke-width="1.5" />
-                <line x1="720" y1="172" x2="720" y2="188" stroke="var(--svg-border)" stroke-width="1.5" />
-
-                <!-- 2. Opaque boxes NEXT -->
-                <rect x="275" y="16" width="330" height="46" rx="10" fill="var(--svg-card)" stroke="var(--svg-border)" stroke-width="1.8" />
-                <rect x="45" y="110" width="230" height="62" rx="10" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
-                <rect x="325" y="110" width="230" height="62" rx="10" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
-                <rect x="605" y="110" width="230" height="62" rx="10" fill="var(--svg-card)" stroke="var(--sage)" stroke-width="2" />
-                <rect x="45" y="188" width="790" height="28" rx="8" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1.2" />
-
-                <!-- 3. Text labels LAST -->
-                <text x="440" y="37" text-anchor="middle" fill="var(--svg-text)" font-size="14" font-weight="700">Activities (Waterfall or Agile)</text>
-                <text x="440" y="54" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Standard, proven work process</text>
-
-                <text x="160" y="136" text-anchor="middle" fill="var(--amber)" font-size="14" font-weight="700">Responsibilities</text>
-                <text x="160" y="156" text-anchor="middle" fill="var(--svg-muted)" font-size="12">Individual and group ownership</text>
-
-                <text x="440" y="136" text-anchor="middle" fill="var(--cobalt)" font-size="14" font-weight="700">Techniques</text>
-                <text x="440" y="156" text-anchor="middle" fill="var(--svg-muted)" font-size="12">Proven methods for each task</text>
-
-                <text x="720" y="136" text-anchor="middle" fill="var(--sage)" font-size="14" font-weight="700">Quality Guidelines</text>
-                <text x="720" y="156" text-anchor="middle" fill="var(--svg-muted)" font-size="12">Standards for every deliverable</text>
-
-                <text x="440" y="206" text-anchor="middle" fill="var(--svg-text)" font-size="12" font-weight="600">Legal Payoff: Fewer Software Errors + Negligence Harder to Prove</text>
-              </svg>
-            </div>
-          </figure>
-
-          <div class="block-a-prose">
-            <h3>Early Defect Removal and Quality Assurance</h3>
-            <p>Removing a defect in an early development stage can cost up to <strong>100 times less</strong> than fixing that same defect after distribution to customers. Because inherent defects that harm users can trigger product liability suits, early error removal saves money while improving quality most efficiently.</p>
-            <p>Teams embed <strong>quality assurance (QA)</strong>, meaning methods within the development process designed to guarantee reliable product operation, at every single stage rather than waiting until release.</p>
+            <h3>Methodologies and Quality Assurance</h3>
+            <p>A <strong>software development methodology</strong> is a proven work process (for example, waterfall or agile) whose <strong>activities</strong> define <strong>responsibilities</strong>, <strong>techniques</strong>, and <strong>quality guidelines</strong>, protecting makers legally by reducing errors and making negligence harder to prove. Removing defects early costs up to <strong>100 times less</strong> than fixing shipped code, so teams apply <strong>quality assurance (QA)</strong> (methods guaranteeing reliable operation) at every stage.</p>
 
             <h3>Six Software Testing Methods</h3>
-            <p>Testing verifies that software works reliably before customers depend on it. Teams combine two inspection approaches (running code versus reviewing it unexecuted) with four sequential stages progressing from isolated modules to end-user approval.</p>
+            <p>Dynamic testing runs in two forms (black-box and white-box), static testing inspects code without running it, and methods 3 through 6 verify software sequentially:</p>
+            <div class="mini-table-wrap">
+              <table class="mini-table">
+                <thead>
+                  <tr>
+                    <th>Method</th>
+                    <th>How It Works</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>1. Dynamic: Black-box</strong></td>
+                    <td>Runs test data comparing outputs to expected results; internal code is unknown.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>1. Dynamic: White-box</strong></td>
+                    <td>Runs test data with known internal code to test all logic paths.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>2. Static testing</strong></td>
+                    <td>Inspects software without executing code (for example, peer code review).</td>
+                  </tr>
+                  <tr>
+                    <td><strong>3. Unit testing</strong></td>
+                    <td>Verifies single subroutines, modules, or programs alone.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>4. Integration testing</strong></td>
+                    <td>Combines units to confirm subsystem linkages work.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>5. System testing</strong></td>
+                    <td>Tests all combined subsystems as one complete entity.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>6. User acceptance</strong></td>
+                    <td>Trained end users independently verify expected operation.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
 
-            <h4>Dynamic vs. Static Testing</h4>
-            <ul>
-              <li><strong class="term-link" data-accent="amber">Dynamic testing:</strong> enters test data into running code and compares actual outputs with expected results using two forms:
-                <ul>
-                  <li><strong class="term-link" data-accent="cobalt">Black-box testing:</strong> views the unit as a sealed device with expected input-output behaviors while internal code stays unknown to the tester. For example, testing invalid dates in a signup form without reading source code.</li>
-                  <li><strong class="term-link" data-accent="teal">White-box testing:</strong> treats internal code as known and tests every possible logic path with thorough knowledge of its structure. For example, exercising every branch in a tax-calculation function.</li>
-                </ul>
-              </li>
-              <li><strong class="term-link" data-accent="coral">Static testing:</strong> examines software for errors without executing the code. For example, reviewing source files or flowcharts in a peer inspection before compiling.</li>
-            </ul>
-
-            <h4>Four Progressive Testing Stages</h4>
-            <ol>
-              <li><strong>Unit testing:</strong> tests individual code components (subroutines, modules, and small programs) to confirm each works as intended. For example, checking a currency-converter function alone.</li>
-              <li><strong>Integration testing:</strong> combines software units into an integrated subsystem to verify that linkages among them work properly. For example, linking shopping-cart and inventory modules to confirm stock updates.</li>
-              <li><strong>System testing:</strong> combines all subsystems to evaluate the entire system as one complete entity. For example, testing a full online banking platform end to end.</li>
-              <li><strong>User acceptance testing:</strong> has trained end users run independent tests to ensure the system operates as they expect. For example, bank tellers approving a new deposit workflow before launch.</li>
-            </ol>
+            <h3>Capability Maturity Model Integration (CMMI)</h3>
+            <p>CMMI gathers <strong>best practices</strong> (consistently superior methods). <strong>CMMI-Development (CMMI-DEV)</strong> assesses, improves, and tracks software process maturity across five levels:</p>
+            <div class="mini-table-wrap">
+              <table class="mini-table">
+                <thead>
+                  <tr>
+                    <th>Level</th>
+                    <th>Characteristics</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong class="term-link" data-accent="coral">1. Initial</strong></td>
+                    <td>Unpredictable, poorly controlled, reactive processes.</td>
+                  </tr>
+                  <tr>
+                    <td><strong class="term-link" data-accent="amber">2. Managed</strong></td>
+                    <td>Planned, documented, performed, monitored, and controlled at the project level; often reactive.</td>
+                  </tr>
+                  <tr>
+                    <td><strong class="term-link" data-accent="cobalt">3. Defined</strong></td>
+                    <td>Well characterized; standards, procedures, and tools set organization-wide; proactive.</td>
+                  </tr>
+                  <tr>
+                    <td><strong class="term-link" data-accent="teal">4. Quantitatively Managed</strong></td>
+                    <td>Controlled using statistical and quantitative techniques.</td>
+                  </tr>
+                  <tr>
+                    <td><strong class="term-link" data-accent="sage">5. Optimizing</strong></td>
+                    <td>Continual incremental and innovative technological improvement.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
 
             <div class="note-box">
-              <strong>How to Tell Them Apart: Static vs. Black-Box vs. White-Box.</strong> Unexecuted inspection is <strong>static testing</strong>; running test inputs is <strong>dynamic testing</strong>. Inside dynamic testing, inspecting internal code paths is <strong>white-box</strong>, while checking only inputs and outputs is <strong>black-box</strong>.
-            </div>
-          </div>
-
-          <figure class="block-b-figure">
-            <div class="block-b-head"><h3 class="block-b-title">Software Testing Approaches Feeding Four Progressive Stages</h3></div>
-            <div class="block-b-canvas">
-              <svg viewBox="0 0 880 262" role="img" aria-label="Diagram contrasting static testing and dynamic black-box and white-box testing feeding into unit, integration, system, and user acceptance stages">
-                <!-- 1. Background and connectors FIRST -->
-                <rect x="0" y="0" width="880" height="262" rx="10" fill="var(--svg-bg)" />
-                <line x1="154" y1="146" x2="154" y2="176" stroke="var(--coral)" stroke-width="2" />
-                <line x1="590" y1="146" x2="590" y2="176" stroke="var(--amber)" stroke-width="2" />
-                <line x1="214" y1="210" x2="246" y2="210" stroke="var(--sage)" stroke-width="2.2" />
-                <line x1="422" y1="210" x2="454" y2="210" stroke="var(--sage)" stroke-width="2.2" />
-                <line x1="630" y1="210" x2="662" y2="210" stroke="var(--sage)" stroke-width="2.2" />
-
-                <!-- 2. Opaque boxes NEXT -->
-                <rect x="24" y="18" width="260" height="128" rx="10" fill="var(--svg-card)" stroke="var(--coral)" stroke-width="2" />
-                <rect x="310" y="18" width="546" height="128" rx="10" fill="var(--svg-elev)" stroke="var(--amber)" stroke-width="2" />
-                <rect x="330" y="64" width="244" height="68" rx="8" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
-                <rect x="592" y="64" width="244" height="68" rx="8" fill="var(--svg-card)" stroke="var(--teal)" stroke-width="2" />
-
-                <rect x="24" y="176" width="190" height="68" rx="9" fill="var(--svg-card)" stroke="var(--sage)" stroke-width="1.8" />
-                <rect x="246" y="176" width="176" height="68" rx="9" fill="var(--svg-card)" stroke="var(--sage)" stroke-width="1.8" />
-                <rect x="454" y="176" width="176" height="68" rx="9" fill="var(--svg-card)" stroke="var(--sage)" stroke-width="1.8" />
-                <rect x="662" y="176" width="194" height="68" rx="9" fill="var(--svg-card)" stroke="var(--sage)" stroke-width="1.8" />
-
-                <!-- 3. Text labels LAST -->
-                <text x="154" y="48" text-anchor="middle" fill="var(--coral)" font-size="14" font-weight="700">Static Testing</text>
-                <text x="154" y="76" text-anchor="middle" fill="var(--svg-text)" font-size="12">Code is NOT executed</text>
-                <text x="154" y="100" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Inspects source files,</text>
-                <text x="154" y="118" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">specs, and flowcharts</text>
-
-                <text x="583" y="46" text-anchor="middle" fill="var(--amber)" font-size="14" font-weight="700">Dynamic Testing (Runs Test Data Against Expected Output)</text>
-
-                <text x="452" y="90" text-anchor="middle" fill="var(--cobalt)" font-size="13" font-weight="700">Black-Box Testing</text>
-                <text x="452" y="112" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Internal code unknown; inputs/outputs</text>
-
-                <text x="714" y="90" text-anchor="middle" fill="var(--teal)" font-size="13" font-weight="700">White-Box Testing</text>
-                <text x="714" y="112" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Internal code known; all logic paths</text>
-
-                <text x="119" y="203" text-anchor="middle" fill="var(--sage)" font-size="12.5" font-weight="700">1. Unit Testing</text>
-                <text x="119" y="224" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Single code module</text>
-
-                <text x="334" y="203" text-anchor="middle" fill="var(--sage)" font-size="12.5" font-weight="700">2. Integration</text>
-                <text x="334" y="224" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Linked subsystems</text>
-
-                <text x="542" y="203" text-anchor="middle" fill="var(--sage)" font-size="12.5" font-weight="700">3. System Testing</text>
-                <text x="542" y="224" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Complete entity</text>
-
-                <text x="759" y="203" text-anchor="middle" fill="var(--sage)" font-size="12.5" font-weight="700">4. User Acceptance</text>
-                <text x="759" y="224" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Trained end users</text>
-              </svg>
-            </div>
-          </figure>
-
-          <div class="block-c">
-            <div class="block-c-track">
-              <div class="track-card">
-                <span class="track-step">Stage 1</span>
-                <h4>Unit Testing</h4>
-                <p>Checks one module in isolation. Fresh example: testing an airline baggage-fee calculator alone.</p>
-              </div>
-              <div class="track-card">
-                <span class="track-step">Stage 2</span>
-                <h4>Integration Testing</h4>
-                <p>Verifies linkages across combined units. Fresh example: linking seat selection to payment processing.</p>
-              </div>
-              <div class="track-card">
-                <span class="track-step">Stage 3</span>
-                <h4>System Testing</h4>
-                <p>Tests all subsystems as one complete entity. Fresh example: running an entire airline booking site end to end.</p>
-              </div>
-              <div class="track-card">
-                <span class="track-step">Stage 4</span>
-                <h4>User Acceptance Testing</h4>
-                <p>Trained end users verify real expectations. Fresh example: gate agents approving a new boarding workflow.</p>
-              </div>
-            </div>
-
-            <div class="topic-check" data-correct="0" data-explanation="White-box testing is a dynamic testing method where the tester knows the internal code structure and executes test data across every logic path.">
-              <div class="quiz-eyebrow">Topic Knowledge Check</div>
-              <p class="quiz-question">An engineer reads a loan-approval module's source code, traces every conditional branch, and runs test inputs to confirm every logic path works. Which testing method is this?</p>
-              <div class="quiz-options">
-                <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>White-box testing, because test inputs run through known internal logic paths.</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>Black-box testing, because outputs are checked against expected input rules.</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>Static testing, because the engineer reads conditional branches in the code.</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>User acceptance testing, because the module checks customer loan approvals.</span></button>
-              </div>
-              <div class="quiz-feedback" aria-live="polite"></div>
-            </div>
-          </div>
-        </section>
-
-        <!-- TOPIC 3 -->
-        <section id="topic-3" class="topic-section" data-tab-label="3. Maturity Model">
-          <div class="topic-head">
-            <h2>3. Capability Maturity Model Integration (CMMI)</h2>
-          </div>
-          <p class="topic-summary">Capability Maturity Model Integration guides organizations up five maturity levels from reactive project work to proactive, data-driven continuous improvement.</p>
-
-          <div class="block-a-prose">
-            <p><strong>Capability Maturity Model Integration (CMMI)</strong> models gather proven <strong>best practices</strong>, where a best practice is a method that consistently achieves superior results compared with other means. Software teams widely apply <strong>CMMI-Development (CMMI-DEV)</strong> to assess, improve, track, and demonstrate their development process maturity over time.</p>
-
-            <h4>The Five Process Maturity Levels in CMMI-DEV</h4>
-            <p>Each ascending maturity level moves an organization further from ad-hoc firefighting toward standardized, data-controlled engineering:</p>
-            <ol>
-              <li><strong class="term-link" data-accent="coral">Level 1, Initial:</strong> processes are unpredictable, poorly controlled, and reactive. For example, a startup where developers code ad hoc and patch errors only after customers complain.</li>
-              <li><strong class="term-link" data-accent="amber">Level 2, Managed:</strong> processes are planned, documented, performed, monitored, and controlled at the project level, yet often remain reactive. For example, one mobile team tracks schedules closely while another team follows different habits.</li>
-              <li><strong class="term-link" data-accent="cobalt">Level 3, Defined:</strong> processes are well characterized and understood, with standards, procedures, and tools defined across the entire organization so work becomes proactive. For example, every engineering team shares one company-wide coding and review playbook.</li>
-              <li><strong class="term-link" data-accent="teal">Level 4, Quantitatively Managed:</strong> processes are controlled using statistical and other quantitative techniques. For example, managers track statistical defect rates per module to keep build quality inside numeric targets.</li>
-              <li><strong class="term-link" data-accent="sage">Level 5, Optimizing:</strong> process performance improves continually through incremental refinements and innovative technological upgrades. For example, teams eliminate root defect causes and adopt automated verification tools across future releases.</li>
-            </ol>
-
-            <div class="note-box">
-              <strong>How to Tell Them Apart: Level 2 (Managed) vs. Level 3 (Defined).</strong> Both levels document their processes, so look at scope and posture: Level 2 operates at the <strong>project level</strong> and stays <strong>often reactive</strong>, whereas Level 3 standardizes across the <strong>entire organization</strong> and becomes <strong>proactive</strong>.
+              <strong>How to Tell Them Apart:</strong> Level 2 (Managed) controls project-level processes reactively; Level 3 (Defined) standardizes company-wide proactively.
             </div>
           </div>
 
@@ -475,212 +347,84 @@
           </figure>
 
           <div class="block-c">
-            <div class="block-c-spectrum">
-              <div class="spectrum-item">
-                <div class="spectrum-top"><h4>Level 1: Initial</h4><span class="spectrum-rank">Lowest Control</span></div>
-                <div class="spectrum-bar-bg"><div class="spectrum-bar-fill" style="width:20%"></div></div>
-                <p>Fresh sign: a clinic IT desk repairs crashing lab tools only after emergency calls.</p>
+            <div class="block-c-track">
+              <div class="track-card">
+                <span class="track-step">Stage 1</span>
+                <h4>Unit</h4>
+                <p>Test the baggage-fee calculator alone.</p>
               </div>
-              <div class="spectrum-item">
-                <div class="spectrum-top"><h4>Level 2: Managed</h4><span class="spectrum-rank">Project Level</span></div>
-                <div class="spectrum-bar-bg"><div class="spectrum-bar-fill" style="width:40%"></div></div>
-                <p>Fresh sign: billing IT documents schedules while pharmacy IT runs differently.</p>
+              <div class="track-card">
+                <span class="track-step">Stage 2</span>
+                <h4>Integration</h4>
+                <p>Verify seat selection links to checkout.</p>
               </div>
-              <div class="spectrum-item">
-                <div class="spectrum-top"><h4>Level 3: Defined</h4><span class="spectrum-rank">Org Standard</span></div>
-                <div class="spectrum-bar-bg"><div class="spectrum-bar-fill" style="width:60%"></div></div>
-                <p>Fresh sign: all hospital software teams follow one proactive release playbook.</p>
+              <div class="track-card">
+                <span class="track-step">Stage 3</span>
+                <h4>System</h4>
+                <p>Test the complete airline booking portal.</p>
               </div>
-              <div class="spectrum-item">
-                <div class="spectrum-top"><h4>Level 4: Quantitatively Managed</h4><span class="spectrum-rank">Statistical</span></div>
-                <div class="spectrum-bar-bg"><div class="spectrum-bar-fill" style="width:80%"></div></div>
-                <p>Fresh sign: managers enforce statistical defect limits across every release.</p>
-              </div>
-              <div class="spectrum-item">
-                <div class="spectrum-top"><h4>Level 5: Optimizing</h4><span class="spectrum-rank">Continuous</span></div>
-                <div class="spectrum-bar-bg"><div class="spectrum-bar-fill" style="width:100%"></div></div>
-                <p>Fresh sign: teams adopt automated verification tech to prevent future defect classes.</p>
+              <div class="track-card">
+                <span class="track-step">Stage 4</span>
+                <h4>Acceptance</h4>
+                <p>Trained gate agents approve the workflow.</p>
               </div>
             </div>
 
-            <div class="topic-check" data-correct="3" data-explanation="Level 4 (Quantitatively Managed) is defined by controlling development processes using statistical and quantitative techniques.">
+            <div class="topic-check" data-correct="0" data-explanation="White-box testing executes test data across every logic path using full knowledge of the internal code structure.">
               <div class="quiz-eyebrow">Topic Knowledge Check</div>
-              <p class="quiz-question">A software division already uses company-wide standards and now introduces statistical control charts to keep build defect rates within numeric targets across every release. Which CMMI-DEV level is this?</p>
+              <p class="quiz-question">An engineer reads code and runs inputs across every branch. Which method is this?</p>
               <div class="quiz-options">
-                <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>Level 1 (Initial), because charts react to errors after builds finish.</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>Level 2 (Managed), because separate teams track their own schedules.</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>Level 3 (Defined), because standard rules apply across the company.</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>Level 4 (Quantitatively Managed), because statistical tools control processes.</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>White-box testing</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>Black-box testing</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>Static testing</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>User acceptance testing</span></button>
               </div>
               <div class="quiz-feedback" aria-live="polite"></div>
             </div>
           </div>
         </section>
 
-        <!-- TOPIC 4 -->
-        <section id="topic-4" class="topic-section" data-tab-label="4. Safety-Critical">
+        <!-- TOPIC 3 -->
+        <section id="topic-3" class="topic-section" data-tab-label="3. Safety &amp; Risk">
           <div class="topic-head">
-            <h2>4. Developing Safety-Critical Systems</h2>
+            <h2>3. Safety-Critical Systems, Risk, and Quality Standards</h2>
           </div>
-          <p class="topic-summary">When software failure can cause injury or death, standard methodologies are never enough; teams need dedicated safety engineers, formal risk analysis, high reliability, and error-proof human interfaces.</p>
+          <p class="topic-summary">Safety-critical systems need extra rigor, risk math guides controls, and standards sustain quality.</p>
 
           <div class="block-a-prose">
-            <p>A <strong>safety-critical system</strong> is any system whose failure may cause injury or death. Safe operation requires flawless software in antilock brakes, adaptive cruise control, nuclear power plant reactors, airplane navigation, elevators, and medical devices.</p>
-
-            <h4>Why Standard Methodologies Are Not Enough</h4>
-            <p>The key assumption of safety-critical development is that safety will <strong>not</strong> occur automatically from following an organization's standard methodology. Consequently, every task takes much longer and costs far more because it requires three extra demands:</p>
+            <h3>Developing Safety-Critical Systems</h3>
+            <p>A <strong>safety-critical system</strong> can cause injury or death if it fails (for example, antilock brakes, adaptive cruise control, nuclear reactors, airplane navigation, elevators, and medical devices). Standard methodology never guarantees safety automatically, so tasks take longer and cost more by adding <strong>additional steps</strong>, <strong>more thorough documentation</strong>, and <strong>vigilant checking and rechecking</strong>.</p>
             <ul>
-              <li><strong>Additional steps:</strong> inserting extra hazard reviews and safety sign-offs that routine business projects skip. For example, running independent safety audits on elevator firmware.</li>
-              <li><strong>More thorough documentation:</strong> recording every requirement and test in full detail to trace any possible failure. For example, documenting every safety cutoff rule inside a surgical laser.</li>
-              <li><strong>Vigilant checking and rechecking:</strong> repeatedly verifying components even after minor edits. For example, re-running flight-control simulations after a small display fix.</li>
+              <li><strong>Safety engineer and risk analysis:</strong> a <strong>system safety engineer</strong> tracks hazards start to finish with a logging and monitoring system, backed by <strong>formal risk analysis</strong> across design, building, and operation.</li>
+              <li><strong>Reliability and human interface:</strong> <strong>reliability</strong> measures the rate of failures that would render a system unusable over its expected lifetime, while the critical <strong>system-human interface</strong> must prevent erroneous operator judgment (blocking dosage typos).</li>
             </ul>
 
-            <h4>Four Pillars of Safety-Critical Engineering</h4>
-            <p>Four dedicated safeguards turn those extra demands into concrete day-to-day protection:</p>
+            <h3>Quantitative Risk Management and Five Strategies</h3>
+            <p><strong>Risk</strong> is potential gain or loss, quantified by a <strong>risk event</strong>, <strong>probability</strong>, and business <strong>impact</strong>. For an online store outage, yearly loss equals <code>ARO &times; SLE = ALE</code>:</p>
             <ul>
-              <li><strong class="term-link" data-accent="amber">System safety engineer:</strong> holds responsibility for system safety and uses a logging and monitoring system to track hazards from project start to finish. For example, maintaining a live hazard log on a cardiac monitor until every threat closes.</li>
-              <li><strong class="term-link" data-accent="coral">Formal risk analysis:</strong> is a structured hazard evaluation required while designing, building, and operating a safety-critical system. For example, modeling how a nuclear cooling controller handles dual sensor failures.</li>
-              <li><strong class="term-link" data-accent="cobalt">Reliability:</strong> measures the rate of failure in a system that would render it unusable over its expected lifetime. For example, an implanted pacemaker needing near-zero failure rates across years of continuous use.</li>
-              <li><strong class="term-link" data-accent="teal">System-human interface:</strong> is one of the most important and difficult design areas because controls must not allow erroneous judgment by the operator. For example, an infusion pump flagging extreme dosage typos before delivering medication.</li>
+              <li><strong class="term-link" data-accent="amber">Annualized rate of occurrence (ARO):</strong> yearly probability (<code>0.5</code> for once every two years).</li>
+              <li><strong class="term-link" data-accent="cobalt">Single loss expectancy (SLE):</strong> loss per incident ($40,000).</li>
+              <li><strong class="term-link" data-accent="coral">Annualized loss expectancy (ALE):</strong> expected yearly loss (<code>0.5 &times; $40,000 = $20,000/year</code>).</li>
             </ul>
 
-            <div class="note-box">
-              <strong>How to Tell Them Apart: Standard Software vs. Safety-Critical Systems.</strong> Ordinary business projects balance speed and cost with standard methodologies. Safety-critical projects assume standard practices cannot guarantee safety and accept far higher costs and timelines to protect human life.
-            </div>
-          </div>
-
-          <figure class="block-b-figure">
-            <div class="block-b-head"><h3 class="block-b-title">Engineering Safeguards for Safety-Critical Systems</h3></div>
-            <div class="block-b-canvas">
-              <svg viewBox="0 0 880 260" role="img" aria-label="Diagram showing three extra development demands supporting four safety-critical engineering pillars">
-                <!-- 1. Background and connectors FIRST -->
-                <rect x="0" y="0" width="880" height="260" rx="10" fill="var(--svg-bg)" />
-                <line x1="440" y1="66" x2="440" y2="94" stroke="var(--svg-border)" stroke-width="2" />
-                <line x1="115" y1="94" x2="765" y2="94" stroke="var(--svg-border)" stroke-width="2" />
-                <line x1="115" y1="94" x2="115" y2="116" stroke="var(--amber)" stroke-width="2.5" />
-                <line x1="332" y1="94" x2="332" y2="116" stroke="var(--coral)" stroke-width="2.5" />
-                <line x1="548" y1="94" x2="548" y2="116" stroke="var(--cobalt)" stroke-width="2.5" />
-                <line x1="765" y1="94" x2="765" y2="116" stroke="var(--teal)" stroke-width="2.5" />
-
-                <!-- 2. Opaque boxes NEXT -->
-                <rect x="60" y="16" width="760" height="50" rx="10" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1.6" />
-                <rect x="20" y="116" width="190" height="124" rx="10" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
-                <rect x="237" y="116" width="190" height="124" rx="10" fill="var(--svg-card)" stroke="var(--coral)" stroke-width="2" />
-                <rect x="453" y="116" width="190" height="124" rx="10" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
-                <rect x="670" y="116" width="190" height="124" rx="10" fill="var(--svg-card)" stroke="var(--teal)" stroke-width="2" />
-
-                <!-- 3. Text labels LAST -->
-                <text x="440" y="37" text-anchor="middle" fill="var(--svg-text)" font-size="13.5" font-weight="700">Beyond Standard Methodology (Longer &amp; Costlier)</text>
-                <text x="440" y="55" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">1. Additional Steps  |  2. More Thorough Documentation  |  3. Vigilant Rechecking</text>
-
-                <text x="115" y="144" text-anchor="middle" fill="var(--amber)" font-size="12.5" font-weight="700">System Safety Engineer</text>
-                <text x="115" y="170" text-anchor="middle" fill="var(--svg-text)" font-size="12">Owns system safety</text>
-                <text x="115" y="192" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Logs &amp; monitors hazards</text>
-                <text x="115" y="212" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">start to finish</text>
-
-                <text x="332" y="144" text-anchor="middle" fill="var(--coral)" font-size="12.5" font-weight="700">Formal Risk Analysis</text>
-                <text x="332" y="170" text-anchor="middle" fill="var(--svg-text)" font-size="12">Lifecycle hazard study</text>
-                <text x="332" y="192" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">During design, build,</text>
-                <text x="332" y="212" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">and operation</text>
-
-                <text x="548" y="144" text-anchor="middle" fill="var(--cobalt)" font-size="12.5" font-weight="700">Reliability</text>
-                <text x="548" y="170" text-anchor="middle" fill="var(--svg-text)" font-size="12">Measures failure rate</text>
-                <text x="548" y="192" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Prevents unusable faults</text>
-                <text x="548" y="212" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">over expected lifetime</text>
-
-                <text x="765" y="144" text-anchor="middle" fill="var(--teal)" font-size="12.5" font-weight="700">System-Human Interface</text>
-                <text x="765" y="170" text-anchor="middle" fill="var(--svg-text)" font-size="12">Most difficult area</text>
-                <text x="765" y="192" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Prevents erroneous</text>
-                <text x="765" y="212" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">operator judgment</text>
-              </svg>
-            </div>
-          </figure>
-
-          <div class="block-c">
-            <div class="block-c-bento">
-              <div class="bento-card">
-                <h4>System Safety Engineer</h4>
-                <p>Logs and tracks hazards start to finish.</p>
-                <div class="bento-foot">Fresh example: railway specialist tracking switch hazards.</div>
-              </div>
-              <div class="bento-card">
-                <h4>Formal Risk Analysis</h4>
-                <p>Evaluates failure scenarios across every lifecycle phase.</p>
-                <div class="bento-foot">Fresh example: modeling power loss in a surgical robot.</div>
-              </div>
-              <div class="bento-card">
-                <h4>Reliability</h4>
-                <p>Measures unusable failure rates over expected lifetime.</p>
-                <div class="bento-foot">Fresh example: ten-year failure rate of lane-keep sensors.</div>
-              </div>
-              <div class="bento-card">
-                <h4>System-Human Interface</h4>
-                <p>Blocks erroneous judgment by human operators.</p>
-                <div class="bento-foot">Fresh example: clear audio-visual cockpit stall alerts.</div>
-              </div>
-            </div>
-
-            <div class="topic-check" data-correct="1" data-explanation="The system-human interface must prevent erroneous operator judgment. Placing an unconfirmed shutdown button right beside an identical oxygen boost button directly violates this design rule.">
-              <div class="quiz-eyebrow">Topic Knowledge Check</div>
-              <p class="quiz-question">An anesthesia machine places its oxygen boost button right beside an identical power-off button with no confirmation prompt, causing a stressed clinician to turn it off by mistake. Which safety-critical area failed?</p>
-              <div class="quiz-options">
-                <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>Reliability, because hardware failed before its expected lifetime.</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>System-human interface, because controls allowed erroneous operator judgment.</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>System safety engineering, because the team skipped agile sprint boards.</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>Thorough documentation, because the manual omitted the firmware date.</span></button>
-              </div>
-              <div class="quiz-feedback" aria-live="polite"></div>
-            </div>
-          </div>
-        </section>
-
-        <!-- TOPIC 5 -->
-        <section id="topic-5" class="topic-section" data-tab-label="5. Risk &amp; Standards">
-          <div class="topic-head">
-            <h2>5. Risk Management, Quality Standards, and Manager's Checklist</h2>
-          </div>
-          <p class="topic-summary">Teams quantify annual risk losses, choose among five response strategies, follow international quality standards, and audit readiness with an eleven-point checklist.</p>
-
-          <div class="block-a-prose">
-            <h3>Quantitative Risk Management</h3>
-            <p><strong>Risk</strong> is the potential of gaining or losing something of value, quantified by three elements: a <strong>risk event</strong>, its <strong>probability</strong> of occurring, and its positive or negative <strong>impact</strong> on business outcomes. Organizations turn these elements into annual dollar estimates with one core formula:</p>
+            <p><strong>Risk management</strong> identifies, monitors, and limits risks to an acceptable level (leaving <strong class="term-link" data-accent="sage">residual risk</strong>) using five strategies:</p>
             <ul>
-              <li><strong class="term-link" data-accent="amber">Annualized rate of occurrence (ARO):</strong> estimates how often (or with what probability) an event will happen in one year. For example, once every two years equals an ARO of <code>0.5</code>.</li>
-              <li><strong class="term-link" data-accent="cobalt">Single loss expectancy (SLE):</strong> estimates the financial loss incurred if the event happens once. For example, one database crash costing $40,000.</li>
-              <li><strong class="term-link" data-accent="coral">Annualized loss expectancy (ALE):</strong> estimates total yearly loss from that risk using <code>ARO &times; SLE = ALE</code>. For example, <code>0.5 &times; $40,000 = $20,000/year</code>, showing a $12,000 yearly control is cost-effective.</li>
+              <li><strong>Acceptance:</strong> accept a risk when avoiding it costs more than its potential loss (skipping a third generator).</li>
+              <li><strong>Avoidance:</strong> eliminate the vulnerability; most effective, yet often impossible (storing no payment cards).</li>
+              <li><strong>Mitigation:</strong> lower a risk's likelihood or impact (weekly patching and encryption).</li>
+              <li><strong>Redundancy:</strong> use interchangeable backups, like a <strong>redundant array of independent disks (RAID)</strong>.</li>
+              <li><strong>Transference:</strong> buy insurance or outsource risk via contract (managed cloud hosting).</li>
             </ul>
-
-            <h4>Risk Management, Residual Risk, and Five Strategies</h4>
-            <p><strong>Risk management</strong> identifies, monitors, and limits risks to an acceptable level, while the smaller risk remaining after controls are applied is called <strong>residual risk</strong>. Teams address threats with five strategies:</p>
-            <ul>
-              <li><strong>Acceptance:</strong> accepts a risk when the cost of avoiding it outweighs the potential loss. For example, tolerating minor formatting glitches in an internal tool.</li>
-              <li><strong>Avoidance:</strong> eliminates the vulnerability completely; it is most effective, though often impossible. For example, removing an unused legacy login module from a hospital portal.</li>
-              <li><strong>Mitigation:</strong> reduces either the likelihood or the impact of a risk event. For example, enforcing strict input checks and automated error logging on billing servers.</li>
-              <li><strong>Redundancy:</strong> provides multiple interchangeable components performing one function to cope with failures. For example, using a <strong>redundant array of independent disks (RAID)</strong> to mirror data across drives so one failed disk causes no loss.</li>
-              <li><strong>Transference:</strong> buys insurance or outsources risk management to a third party by contract. For example, purchasing business-interruption insurance to cover outage losses.</li>
-            </ul>
-
-            <div class="anchor-box">
-              <div class="anchor-title">Putting It All Together: Protecting an Online Store Database</div>
-              <p class="anchor-scenario">Hold one e-commerce database threat constant to contrast all five strategies and residual risk:</p>
-              <ul class="anchor-list">
-                <li>Stopping all storage of customer payment-card numbers on store servers &rarr; <strong>Avoidance</strong></li>
-                <li>Patching database servers weekly and encrypting nightly snapshots &rarr; <strong>Mitigation</strong></li>
-                <li>Running a hot-standby mirrored database cluster (using RAID storage) &rarr; <strong>Redundancy</strong></li>
-                <li>Contracting a managed cloud hosting SLA to carry hardware-outage liability &rarr; <strong>Transference</strong></li>
-                <li>Skipping a third backup generator for a rare storm because cost exceeds loss &rarr; <strong>Acceptance (residual risk)</strong></li>
-              </ul>
-            </div>
           </div>
 
           <figure class="block-b-figure">
             <div class="block-b-head"><h3 class="block-b-title">Quantitative Risk Formula, Online Store Strategies, and Residual Risk</h3></div>
             <div class="block-b-canvas">
-              <svg viewBox="0 0 880 264" role="img" aria-label="Diagram showing ARO times SLE equals ALE flowing into five online store database risk strategies and residual risk">
+              <svg viewBox="0 0 880 282" role="img" aria-label="Diagram showing ARO times SLE equals ALE flowing into five online store database risk strategies and residual risk">
                 <!-- 1. Background and connectors FIRST -->
-                <rect x="0" y="0" width="880" height="264" rx="10" fill="var(--svg-bg)" />
+                <rect x="0" y="0" width="880" height="282" rx="10" fill="var(--svg-bg)" />
                 <path d="M 720 102 L 720 118 L 345 118 L 345 138" fill="none" stroke="var(--coral)" stroke-width="2.2" />
-                <line x1="655" y1="190" x2="690" y2="190" stroke="var(--sage)" stroke-width="2.2" />
+                <line x1="655" y1="200" x2="690" y2="200" stroke="var(--sage)" stroke-width="2.2" />
 
                 <!-- 2. Opaque boxes NEXT -->
                 <rect x="35" y="18" width="220" height="84" rx="10" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
@@ -688,8 +432,8 @@
                 <rect x="315" y="18" width="220" height="84" rx="10" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
                 <circle cx="565" cy="60" r="16" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1.5" />
                 <rect x="595" y="18" width="250" height="84" rx="10" fill="var(--svg-card)" stroke="var(--coral)" stroke-width="2" />
-                <rect x="35" y="138" width="620" height="106" rx="10" fill="var(--svg-card)" stroke="var(--svg-border)" stroke-width="1.6" />
-                <rect x="690" y="138" width="155" height="106" rx="10" fill="var(--svg-elev)" stroke="var(--sage)" stroke-width="2" />
+                <rect x="35" y="138" width="620" height="124" rx="10" fill="var(--svg-card)" stroke="var(--svg-border)" stroke-width="1.6" />
+                <rect x="690" y="138" width="155" height="124" rx="10" fill="var(--svg-elev)" stroke="var(--sage)" stroke-width="2" />
 
                 <!-- 3. Text labels LAST -->
                 <text x="145" y="43" text-anchor="middle" fill="var(--amber)" font-size="13.5" font-weight="700">ARO (Rate / Year)</text>
@@ -709,45 +453,45 @@
                 <text x="720" y="86" text-anchor="middle" fill="var(--svg-muted)" font-size="11">Guides control budget</text>
 
                 <text x="345" y="164" text-anchor="middle" fill="var(--svg-text)" font-size="13" font-weight="700">Five Strategies (Online Store Database)</text>
-                <text x="345" y="191" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Avoidance (No stored cards)  |  Mitigation (Patches &amp; encryption)  |  Redundancy (RAID cluster)</text>
-                <text x="345" y="217" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Transference (Managed cloud SLA)  |  Acceptance (Skip 3rd generator)</text>
+                <text x="345" y="190" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Avoidance (No stored payment cards)  |  Mitigation (Patches &amp; encryption)</text>
+                <text x="345" y="214" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Redundancy (RAID cluster)  |  Transference (Managed cloud)</text>
+                <text x="345" y="238" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Acceptance (Skip 3rd generator)</text>
 
-                <text x="767" y="172" text-anchor="middle" fill="var(--sage)" font-size="13.5" font-weight="700">Residual Risk</text>
-                <text x="767" y="196" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Risk remaining</text>
-                <text x="767" y="216" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">after controls</text>
+                <text x="767" y="182" text-anchor="middle" fill="var(--sage)" font-size="13.5" font-weight="700">Residual Risk</text>
+                <text x="767" y="206" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Risk remaining</text>
+                <text x="767" y="226" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">after controls</text>
               </svg>
             </div>
           </figure>
 
           <div class="block-a-prose">
-            <h3>Quality Management Standards</h3>
-            <p>Organizations also prove software dependability through recognized international quality certification and structured failure analysis. These tools turn abstract quality goals into auditable engineering routines.</p>
+            <h3>Quality Standards and Manager's Checklist</h3>
             <ul>
-              <li><strong>International Organization for Standardization (ISO) 9001 family of standards:</strong> guides quality products, services, and management and is updated every five years. Certification requires passing an examination by an external assessor.</li>
-              <li><strong>Failure mode and effects analysis (FMEA):</strong> is a technique used to build ISO 9001-compliant quality systems by evaluating reliability and determining the effects of system and equipment failures. For example, tracing how each brake sensor fault affects stopping distance.</li>
-              <li><strong>Failure mode:</strong> describes how a product or process could fail to perform the functions expected by the customer. For example, a payment gateway freezing silently instead of confirming a charge.</li>
+              <li><strong>International Organization for Standardization (ISO) 9001:</strong> guides quality products, services, and management, updated every five years; certification requires an external assessor exam.</li>
+              <li><strong>Failure mode and effects analysis (FMEA):</strong> evaluates reliability and failure effects for ISO 9001 compliance, where a <strong>failure mode</strong> describes how a product or process fails customer functions.</li>
             </ul>
 
-            <h3>Manager's Checklist for Improving Software Quality</h3>
-            <p>Software leaders need a practical way to test whether quality values actually reach daily project work. This eleven-point checklist audits both management discipline and hands-on testing and safety practices.</p>
-
-            <h4>Leadership, Process, and Accountability</h4>
+            <h4>Leadership and Methodology</h4>
             <ul>
-              <li>Has senior management committed to developing quality software?</li>
-              <li>Has Capability Maturity Model Integration (CMMI) been used to evaluate the development process?</li>
-              <li>Has the company adopted a standard software development methodology?</li>
-              <li>Does the methodology emphasize defining, measuring, and refining process and product quality?</li>
-              <li>Are project managers and team members trained in using this methodology?</li>
-              <li>Are project managers and team members held accountable for following this methodology?</li>
+              <li>Does senior management commit to quality software?</li>
+              <li>Has CMMI evaluated the development process?</li>
+              <li>Is a standard development methodology adopted?</li>
+              <li>Does it define, measure, and refine quality?</li>
             </ul>
 
-            <h4>Early Error Removal, Testing, and Safety</h4>
+            <h4>Team Accountability and Early QA</h4>
             <ul>
-              <li>Is a strong effort made to identify and remove errors as early as possible?</li>
-              <li>Are both static and dynamic software testing methods applied?</li>
-              <li>Are both white-box and black-box testing methods used?</li>
-              <li>Has an honest assessment determined whether the software is safety critical?</li>
-              <li>If safety critical, are extra tools used (project safety engineer, hazard logs, safety reviews)?</li>
+              <li>Are managers and teams trained in the methodology?</li>
+              <li>Are they held accountable for following it?</li>
+              <li>Are errors removed as early as possible?</li>
+            </ul>
+
+            <h4>Testing Coverage and Safety-Critical Rigor</h4>
+            <ul>
+              <li>Are both static and dynamic testing used?</li>
+              <li>Are both white-box and black-box testing used?</li>
+              <li>Is safety-critical status assessed honestly?</li>
+              <li>Do safety-critical projects use a safety engineer, hazard logs, and safety reviews?</li>
             </ul>
           </div>
 
@@ -755,36 +499,36 @@
             <div class="block-c-versus">
               <div class="versus-pair">
                 <div class="versus-card">
-                  <h4>Risk Avoidance</h4>
-                  <p>Eliminates the vulnerability entirely. Fresh example: disabling public file uploads on a static brochure site.</p>
+                  <h4>Avoidance</h4>
+                  <p>Removes vulnerability (no brochure uploads).</p>
                 </div>
                 <span class="versus-badge">VS</span>
                 <div class="versus-card">
-                  <h4>Risk Mitigation</h4>
-                  <p>Lowers likelihood or impact while keeping the activity. Fresh example: scanning uploaded files for malware.</p>
+                  <h4>Mitigation</h4>
+                  <p>Cuts likelihood or impact (malware scanning).</p>
                 </div>
               </div>
               <div class="versus-pair">
                 <div class="versus-card">
-                  <h4>Risk Redundancy</h4>
-                  <p>Uses interchangeable backup components to survive faults. Fresh example: dual power supplies on a hospital server.</p>
+                  <h4>Redundancy</h4>
+                  <p>Backup parts survive faults (dual power).</p>
                 </div>
                 <span class="versus-badge">VS</span>
                 <div class="versus-card">
-                  <h4>Risk Transference</h4>
-                  <p>Pays an insurer or third party to carry the risk. Fresh example: hiring a certified processor for card liability.</p>
+                  <h4>Transference</h4>
+                  <p>Third party carries risk (card processor).</p>
                 </div>
               </div>
             </div>
 
             <div class="topic-check" data-correct="1" data-explanation="Annualized loss expectancy equals ARO multiplied by SLE: 0.25 times $80,000 equals $20,000 per year.">
               <div class="quiz-eyebrow">Topic Knowledge Check</div>
-              <p class="quiz-question">A clinic estimates a billing-server failure costs $80,000 per incident (SLE) with a 0.25 annual probability (ARO). What is its annualized loss expectancy (ALE)?</p>
+              <p class="quiz-question">A clinic estimates a server outage costs $80,000 (SLE) with a 0.25 annual probability (ARO). What is its ALE?</p>
               <div class="quiz-options">
-                <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>$2,000 per year in expected annual outage losses.</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>$20,000 per year in expected annual outage losses.</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>$60,000 per year in expected annual outage losses.</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>$320,000 per year in expected annual outage losses.</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>$2,000 per year</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>$20,000 per year</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>$60,000 per year</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>$320,000 per year</span></button>
               </div>
               <div class="quiz-feedback" aria-live="polite"></div>
             </div>
@@ -796,7 +540,7 @@
           <div class="checkpoint-head">
             <div>
               <h2>Final Exam Drills &amp; Checkpoint</h2>
-              <p>Focused practice on the four written and analytical final exam formats: Scenario Analysis (max 12 words), Repair the Action Plan, Choose from the HINTS Box, and Identify the Incorrect Statement. Optional MCQ modes remain available.</p>
+              <p>Practice Scenario Analysis, Repair the Action Plan, HINTS Box, Incorrect Statement, and MCQ modes.</p>
             </div>
             <div class="mode-switch" role="group" aria-label="Checkpoint mode">
               <button type="button" class="mode-btn is-active" data-mode="drills" aria-pressed="true">Exam Drills</button>
@@ -810,7 +554,7 @@
   "examDrills": [
     {
       "type": "scenario",
-      "topic": "Software Product Liability",
+      "topic": "1. Quality & Liability",
       "scenario": "A delivery drone's navigation software contains a coding defect that causes it to crash and injure a bystander. The bystander has no contract with the vendor and cannot prove programmer carelessness, yet sues the distributor.",
       "prompt": "Name the applicable liability claim and the two facts the plaintiff must prove. (Max 12 words)",
       "modelAnswer": "Strict liability: prove the software was defective and caused injury.",
@@ -824,7 +568,7 @@
     },
     {
       "type": "scenario",
-      "topic": "Quantitative Risk & Strategy",
+      "topic": "3. Safety & Risk",
       "scenario": "A logistics firm estimates a warehouse-software outage has a 0.20 annual probability (ARO) and a $50,000 single loss expectancy (SLE). Preventing the outage permanently would cost $45,000 per year, so management decides not to buy controls.",
       "prompt": "Calculate the ALE and identify the risk management strategy used. (Max 12 words)",
       "modelAnswer": "ALE is $10,000 per year; strategy is risk acceptance.",
@@ -837,7 +581,7 @@
     },
     {
       "type": "scenario",
-      "topic": "CMMI-DEV Maturity Levels",
+      "topic": "2. Testing & CMMI",
       "scenario": "A bank's software division already uses company-wide engineering standards, and it now tracks defect rates and cycle times using statistical metrics to control process performance across projects.",
       "prompt": "Identify the CMMI-DEV maturity level and its key defining feature. (Max 12 words)",
       "modelAnswer": "Level 4 Quantitatively Managed: controlled using statistical and quantitative techniques.",
@@ -851,7 +595,7 @@
     },
     {
       "type": "repair",
-      "topic": "Testing & Quality Assurance",
+      "topic": "2. Testing & CMMI",
       "scenario": "A software project manager under intense time-to-market pressure drafts a five-step QA and testing plan for a new enterprise payroll release. One step violates Lecture 10 software quality engineering principles.",
       "planTitle": "Enterprise Payroll QA & Testing Action Plan",
       "steps": [
@@ -873,7 +617,7 @@
     },
     {
       "type": "repair",
-      "topic": "Safety-Critical & ISO 9001",
+      "topic": "3. Safety & Risk",
       "scenario": "A medical-device manufacturer prepares a five-step action plan to develop a safety-critical infusion pump controller and obtain ISO 9001 certification. One step contradicts Lecture 10 safety and certification requirements.",
       "planTitle": "Safety-Critical Development & ISO 9001 Action Plan",
       "steps": [
@@ -895,7 +639,7 @@
     },
     {
       "type": "hints",
-      "topic": "Lecture 10 Key Terms",
+      "topic": "All 3 Topics",
       "prompt": "Select the exact Lecture 10 term from the HINTS Box that completes each statement.",
       "hints": [
         "Black-box testing",
@@ -942,7 +686,7 @@
     },
     {
       "type": "incorrect",
-      "topic": "Software Quality & Liability",
+      "topic": "1. Quality & Liability",
       "prompt": "Select the ONE statement that is INCORRECT according to Lecture 10.",
       "statements": [
         "Many organizations avoid buying the first release of a major software product because first releases often contain many defects.",
@@ -956,7 +700,7 @@
     },
     {
       "type": "incorrect",
-      "topic": "CMMI, Safety-Critical & Risk",
+      "topic": "3. Safety & Risk",
       "prompt": "Select the ONE statement that is INCORRECT according to Lecture 10.",
       "statements": [
         "Following an organization's standard software development methodology is sufficient to guarantee safety in safety-critical systems without extra steps or documentation.",
@@ -983,18 +727,6 @@
       "explanation": "Strict liability holds the defendant responsible regardless of negligence or intent; the plaintiff only needs to prove the software was defective or unreasonably dangerous and caused the injury."
     },
     {
-      "scenario": "An aviation vendor faces a strict liability lawsuit over an autopilot alert. The vendor proves the software was built word-for-word to mandatory specifications issued by a federal aviation agency.",
-      "question": "Which strict liability defense applies to this vendor?",
-      "options": [
-        "Doctrine of supervening event, because weather changed after delivery.",
-        "Contributory negligence, because pilots should have overridden the alert.",
-        "Expired statute of limitations, because the contract began years earlier.",
-        "Government contractor defense, because it met exact government specifications."
-      ],
-      "correctAnswerIndex": 3,
-      "explanation": "The government contractor defense protects a manufacturer sued under strict liability when the product was built strictly to exact government agency specifications."
-    },
-    {
       "scenario": "A software company adopts a proven development methodology defining activities, responsibilities, techniques, and quality guidelines across every phase.",
       "question": "How does following an effective development methodology protect the manufacturer legally?",
       "options": [
@@ -1005,42 +737,6 @@
       ],
       "correctAnswerIndex": 0,
       "explanation": "Using an effective methodology reduces software defects and demonstrates reasonable professional care, making negligence much harder to prove."
-    },
-    {
-      "scenario": "After checking individual modules for a university portal, engineers combine the catalog, waitlist, and billing units into one subsystem to verify that linkages among them operate properly.",
-      "question": "Which stage of software testing is the team performing?",
-      "options": [
-        "Unit testing, because individual modules are verified in isolation.",
-        "Static testing, because linkages are inspected without running code.",
-        "Integration testing, because combined units are checked for working linkages.",
-        "User acceptance testing, because students evaluate the completed portal."
-      ],
-      "correctAnswerIndex": 2,
-      "explanation": "Integration testing combines individual software units into an integrated subsystem to verify that linkages among them work properly."
-    },
-    {
-      "scenario": "An organization replaces inconsistent project habits with well-understood processes, standards, procedures, and tools applied proactively across every engineering group in the company.",
-      "question": "Which CMMI-Development (CMMI-DEV) maturity level has the organization reached?",
-      "options": [
-        "Level 2 (Managed), where processes are controlled inside single projects.",
-        "Level 3 (Defined), where standards are defined proactively company-wide.",
-        "Level 4 (Quantitatively Managed), where statistical tools govern numeric targets.",
-        "Level 5 (Optimizing), where innovations continually improve process performance."
-      ],
-      "correctAnswerIndex": 1,
-      "explanation": "Level 3 (Defined) establishes well-characterized processes, standards, procedures, and tools proactively across the entire organization."
-    },
-    {
-      "scenario": "On a radiation-therapy software project, one specialist operates a logging and monitoring system to track every hazard from project start to finish.",
-      "question": "Which role carries this start-to-finish hazard tracking responsibility?",
-      "options": [
-        "The system safety engineer, who owns safety and tracks hazards throughout.",
-        "The external ISO assessor, who inspects quality systems every five years.",
-        "The black-box tester, who verifies external outputs before customer shipping.",
-        "The user acceptance lead, who directs final checks by hospital operators."
-      ],
-      "correctAnswerIndex": 0,
-      "explanation": "A system safety engineer owns system safety and uses a logging and monitoring system to track hazards from project start to finish."
     },
     {
       "scenario": "To keep an airline reservation database running even if a disk fails during peak travel, engineers mirror data across a redundant array of independent disks (RAID).",

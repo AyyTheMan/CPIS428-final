@@ -33,7 +33,7 @@
       "pastExamMatches": [],
       "built": true,
       "alreadyTaught": "Strictly Lecture 6 concepts: IT security ethical questions & 4 trade-offs, incident prevalence/BYOD, Exploit & Zero-Day Attack, 7 perpetrators, malware/network/national exploits (ransomware, virus, worm, Trojan/logic bomb, blended threat, rootkit, spam/CAN-SPAM/CAPTCHA, DDoS, APT, phishing, cyberespionage, cyberterrorism, DHS/US-CERT), CIA triad & 4 nested levels (Organization, Network, Application, End User), Saudi NCA 8 competencies, 8-step risk assessment, 4-part incident response (regain control & limit damage first; notification, evidence/activity logs, eradication & clean backups, follow-up report) & computer forensics. Anchors: University Student Portal, Infected Office Workstation, Checking Grades on University Portal, Online Bookstore Risk Assessment, Compromised Clinic Server.",
-      "studyMinutes": 36
+      "studyMinutes": 17
     },
     {
       "id": "ch04",
@@ -63,7 +63,7 @@
       "pastExamMatches": [],
       "built": true,
       "alreadyTaught": "Strictly Lecture 7 concepts: 10 personal data categories, Right of Privacy vs Information Privacy (Communications + Data), 1977 Privacy Protection Study Commission warning, SDAIA/NDMO 10 principles, Saudi PDPL (180-day entry, 7 data types, 3 objectives), EU GDPR (2016, global compliance for EU citizens' data), Consumer Profiling (voluntary methods, cookies, tracking software, sold without permission, data breach, identity theft), E-Discovery/ESI/Predictive Coding (criminal and civil actions), Workplace Monitoring (informed or not, protect assets/productivity, erode trust/surveillance culture, personal boundaries, secure storage, anonymization, privacy laws & ethical guidelines), Advanced Surveillance (Camera surveillance, Vehicle EDR, Stalking Apps). Anchors: Personal Bank Loan, Riyadh E-Commerce App, Retail Pharmacy Loyalty Program, 200-Person Software Support Desk, Commuter's Evening Drive Home.",
-      "studyMinutes": 23
+      "studyMinutes": 15
     },
     {
       "id": "ch05",
@@ -94,7 +94,7 @@
       "pastExamMatches": [],
       "built": true,
       "alreadyTaught": "Strictly Lecture 8 concepts: Online reputation management ethical questions, Saudi Anti-Cybercrime Law (Art. 3 Cl. 4-5: 1 yr/500k SAR; Art. 6 Cl. 1-4: 5 yrs/3M SAR; Art. 7 Cl. 1: 10 yrs/5M SAR), ECHR Art. 10, UDHR & ICCPR, US First Amendment (protected & unprotected speech), Obscene speech & Miller v. California 3-part test + local vs. national standards, Saudi Qadhf (80 lashes), Accusation & Insult (Ta'zir) + Dr. Al-Amri jurisdiction (Sharia courts vs. Ministry of Media vs. Anti-Cybercrime courts), Amani Al-Ajlan vs. Fahd case, Defamation (Slander vs. Libel), Online anonymity/subpoenas/doxing/anonymous remailers, Hate speech in Europe, Egypt (Art. 176), Bahrain (Art. 172), and US (First Amendment vs. specific threats/harassment, foreign jurisdiction, Nahmod free market of ideas vs. 1994 Rwanda genocide), Pornography in US (workplace purveyor liability & 2 company steps, child pornography federal offense & technician reporting, sexting) and KSA (Art. 6 Cl. 3 & National Forum).",
-      "studyMinutes": 30
+      "studyMinutes": 17
     },
     {
       "id": "ch06",
@@ -125,7 +125,7 @@
       "pastExamMatches": [],
       "built": true,
       "alreadyTaught": "Strictly Lecture 9 concepts: IP works of the mind (Copyright, Patent, Trade Secret) & Apple vs. Samsung, Copyright/infringement/Title 17, Fair Use 4 factors, Software copyright (striking resemblance) & Mino vs. Tetris, software IP debate (mental steps vs. copyright expression vs. patent process; Google vs. Oracle), GATT/WTO/TRIPS (Copyright/Patent/Trade Secret key terms) & WIPO Copyright Treaty 1996, SAIP 6 protection durations, USPTO patents/prior art/independent creation/US exclusions, SAIP patent conditions (3) & exclusions (5), KAU patents (580 patents, 3% commercialized, 2011-2021 US grants), 3x infringement damages, software patents & cross-licensing (Samsung/Google/Cisco vs. small firms), Trade secrets (5 qualities, 3 advantages, employee threat, in-house controls, NDA vs. noncompete), Plagiarism & 5 school actions, Reverse engineering (license bans vs. court-favored interoperability & bug/security detection), Open-source code & 5 developer motivations, Competitive intelligence vs. industrial espionage, 4 CI sources & 11-point Manager's Ethical CI Checklist (UTSA, DTSA, EEA), Trademarks (renewable forever) & Nominative Fair Use 3-part defense.",
-      "studyMinutes": 31
+      "studyMinutes": 16
     },
     {
       "id": "ch07",
@@ -155,7 +155,7 @@
       "pastExamMatches": [],
       "built": true,
       "alreadyTaught": "Strictly Lecture 10 concepts: Software quality, defects, quality management & deliverables, causes of poor quality & avoiding first release, business information systems & DSS, software product liability (strict liability + 3 defenses, negligence & contributory negligence, warranty & breach of warranty, misrepresentation), 5 quality strategies, software development methodology (Activities -> Responsibilities, Techniques, Quality guidelines), 100x cheaper early defect removal & QA, software testing (Static vs. Dynamic [Black-box, White-box], Unit, Integration, System, User acceptance), CMMI-DEV 5 maturity levels (Initial, Managed, Defined, Quantitatively Managed, Optimizing), safety-critical systems (3 extra requirements, system safety engineer, formal risk analysis, reliability, system-human interface), quantitative risk math (ARO x SLE = ALE), residual risk & 5 risk strategies (Acceptance, Avoidance, Mitigation, Redundancy/RAID, Transference), ISO 9001 (5-year updates, external assessor), FMEA & failure mode, and 11-item Manager's Quality Checklist.",
-      "studyMinutes": 35
+      "studyMinutes": 16
     },
     {
       "id": "ch08",
@@ -184,7 +184,7 @@
       "pastExamMatches": [],
       "built": true,
       "alreadyTaught": "Strictly Lecture 11 concepts: GDP per capita, national GDP, standard of living & business cycles, labor productivity (real output/labor hour, modern management + automation) & innovation, 2 fundamental productivity drivers (reduce input vs. increase output value), 6 national productivity factors, AI vs. AI systems, Machine Learning (Model, Parameters, Learner loop), Robotics & NLP, U.S. healthcare spending ($3.2T / 17.8% GDP in 2015, 5.6%/yr growth +1.2pp over GDP, 19.9% GDP by 2025; 3 causes + medical tech; 2 cost-control actions), EMR/EHR/PHR/HIE & Provider/Patient/Insurer benefits, CDS & CPOE, Telehealth vs. Telemedicine (Store-and-forward, Live, Remote/home monitoring) & 4 legal/ethical questions.",
-      "studyMinutes": 30
+      "studyMinutes": 15
     },
     {
       "id": "ch09",
@@ -213,7 +213,7 @@
       "pastExamMatches": [],
       "built": true,
       "alreadyTaught": "Strictly Lecture 12 concepts: Social media definition, 8 features, 7 types, social networking platform, Top 10 global MAUs & Oct 2023 context, Feb 2025 Global Overview (5.24B identities, +0.5% QoQ/+4.1% YoY, 2h 21m/day, 6.8 platforms/mo, 63.9% pop, 86.6% 18+, 94.2% Internet, 45.4% F/54.6% M), Social network marketing (37% discovery, 2 objectives, $16B->$31B->$207.1B spend, 2 advantages), Organic & Viral marketing, Paid media (CPM vs. CPC), Earned media & Google ranking, Hiring screening (4 rejection triggers), Customer service monitoring, Social shopping platforms (revenue & 5 examples), Cyberabuse/Cyberbullying/Cyberstalking & 8 prevention tips, Inappropriate content/terms of use/revenge porn, Employee social media (U.S. First Amendment vs. private employers, ~18% firings, social media policy), 8x driving accident risk & self-image manipulation.",
-      "studyMinutes": 25
+      "studyMinutes": 15
     },
     {
       "id": "ch10",
@@ -239,7 +239,7 @@
       "pastExamMatches": [],
       "built": true,
       "alreadyTaught": "Strictly Lecture 13 concepts: Contingent work & fluctuating IT staffing, Temporary staffing firms, Employee leasing & Coemployment, PEOs, Gig economy & Independent contractors, 3 Employee vs. 3 Employer drivers, 9-item Manager's Contingent Worker Checklist, Outsourcing & Offshore outsourcing (pros, cons, 5 success strategies), Whistle-blowing (personal knowledge, no comprehensive federal anti-retaliation law, legal counsel & 8 ordered steps), Green computing (7 hazardous e-waste materials: beryllium, cadmium, lead, mercury, BFRs, selenium, PVC; 3 goals) & EPEAT (51 criteria; Gold, Silver, Bronze).",
-      "studyMinutes": 23
+      "studyMinutes": 14
     }
   ]
 }

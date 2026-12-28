@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Chapter 3: Cyberattacks and Cybersecurity | Professional Computing Issues (Final)</title>
+  <title>Chapter 3: Cyberattacks and Cybersecurity</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
@@ -16,16 +16,16 @@
         <div class="chapter-mast-top">
           <a class="brand" href="index.html">
             <span class="brand-pill">CPIS 428</span>
-            <span>Professional Computing Issues (Final)</span>
+            <span>Professional Computing Issues</span>
           </a>
           <a class="btn btn-sm" href="index.html">All Chapters</a>
         </div>
         <div class="chapter-eyebrow">
           <span class="tag tag-cobalt">Chapter 3</span>
-          <span class="tag">~36 min study</span>
+          <span class="tag">~17 min study</span>
         </div>
         <h1>Cyberattacks and Cybersecurity</h1>
-        <p class="chapter-overview">Protecting computer systems requires more than technical software; it demands sound ethical judgment, clear priorities, and disciplined incident planning. This chapter examines the ethical questions and trade-offs behind security choices, explains why cyber incidents are widespread, classifies attackers and exploits, explores the core security triad alongside Saudi Arabia's national cybersecurity authority, and walks through risk assessment, attack response, and computer forensics.</p>
+        <p class="chapter-overview">Security ethics, trade-offs, breach drivers, attackers, exploits, layered defenses, Saudi governance, risk assessment, incident response, and computer forensics.</p>
       </header>
 
       <div class="topic-tabbar-wrap">
@@ -42,46 +42,45 @@
         <!-- ============================================================ -->
         <section id="topic-1" class="topic-section" data-tab-label="1. Ethics &amp; Risks">
           <div class="topic-head">
-            <h2>1. Security Ethics, Trade-Offs, and Why Incidents Are Prevalent</h2>
+            <h2>1. Ethics, Trade-Offs, and Risk Drivers</h2>
           </div>
-          <p class="topic-summary">Securing computing systems forces organizations to weigh ethical responsibilities, balance four practical trade-offs, and keep up with five growing drivers of cyber risk.</p>
+          <p class="topic-summary">Security balances five ethical questions, four trade-offs, and five breach drivers.</p>
 
           <div class="block-a-prose">
-            <h3>Key Ethical Questions in Information Technology Security</h3>
-            <p>Cybersecurity choices affect budgets, daily operations, public trust, and legal responsibility, so they always carry an ethical dimension. Leaders in information technology (IT) must answer five core ethical questions when building and enforcing security programs.</p>
+            <h3>Ethical Questions in Information Technology Security</h3>
+            <p>Information technology (IT) leaders face five ethical questions:</p>
 
             <ul>
-              <li><strong>Investment limits and 100% security:</strong> Leaders must decide how much money to spend on cybersecurity and whether chasing 100% security is realistic or responsible. For example: spending an entire clinic's budget on extreme digital locks could leave patients without needed equipment.</li>
-              <li><strong>Usability and transparency:</strong> Managers must decide what to do when security controls hinder business operations or frustrate users, and whether security solutions should be transparent to the people using them. For example: deciding whether to inform staff openly about automated email monitoring.</li>
-              <li><strong>Response, pursuit, and accountability:</strong> After a cybercrime occurs, a firm must decide how to respond, whether to pursue the attacker regardless of cost, and who should be held accountable for the breach. For example: determining whether executives, IT staff, or vendors share blame after a leak.</li>
-              <li><strong>Full public disclosure:</strong> Organizations must weigh whether to disclose vulnerabilities and breaches openly even when honesty could damage their reputation. For example: alerting customers immediately about exposed payment details instead of hiding the incident.</li>
-              <li><strong>Are security guards part of the game?:</strong> This question asks whether human defenders and security guards are active moral participants bound by ethical limits rather than neutral bystanders outside the rules. For example: questioning whether defenders may bend privacy rules to trap intruders or how fairly staff are treated during breach drills.</li>
+              <li><strong>Investment:</strong> How much should we spend, and should we aim for 100% security?</li>
+              <li><strong>Usability:</strong> What if controls hurt business or usability, and should security be transparent?</li>
+              <li><strong>Response &amp; Accountability:</strong> How should a victim firm respond, should it pursue the attacker regardless of cost, and who should be held accountable when a breach occurs?</li>
+              <li><strong>Disclosure:</strong> Should firms fully disclose vulnerabilities and breaches despite reputational harm?</li>
+              <li><strong>Security guards:</strong> Are security guards part of the game, meaning active moral participants bound by ethical limits?</li>
             </ul>
 
-            <h3>Four Core Trade-Offs in Cybersecurity</h3>
-            <p>Because money, computing speed, and user patience are limited, strengthening security almost always pulls against another business goal. Recognizing these four trade-offs helps teams choose balanced safeguards instead of strict rules that backfire.</p>
+            <h3>Four Cybersecurity Trade-Offs</h3>
+            <p>Limited budgets, speed, and convenience pull stronger security against four goals:</p>
 
             <ul>
-              <li><strong class="term-link" data-accent="amber">Security vs. Usability:</strong> Stricter controls reduce convenience and can create new vulnerabilities when frustrated users try to bypass them.</li>
-              <li><strong class="term-link" data-accent="coral">Cost vs. Protection:</strong> Robust security hardware, software, and staff can be expensive and strain organizational budgets.</li>
-              <li><strong class="term-link" data-accent="cobalt">Risk vs. Performance:</strong> Deeper security checks can slow down systems and lower operational efficiency.</li>
-              <li><strong class="term-link" data-accent="teal">Accessibility vs. Control:</strong> Tight access restrictions protect data but can limit productivity or block legitimate users from reaching needed records.</li>
+              <li><strong class="term-link" data-accent="amber">Security vs. Usability:</strong> Strict controls cut convenience and create new vulnerabilities when users circumvent them.</li>
+              <li><strong class="term-link" data-accent="coral">Cost vs. Protection:</strong> Strong defenses are expensive and strain budgets.</li>
+              <li><strong class="term-link" data-accent="cobalt">Risk vs. Performance:</strong> Extra checks slow systems and cut efficiency.</li>
+              <li><strong class="term-link" data-accent="teal">Accessibility vs. Control:</strong> Tight access limits reduce productivity or block legitimate users.</li>
             </ul>
 
             <div class="anchor-box">
-              <div class="anchor-title">Putting It All Together: Running a University Learning Portal</div>
-              <p class="anchor-scenario">Consider one university tightening security on its online student portal during exam week:</p>
+              <div class="anchor-title">Putting It All Together: University Learning Portal</div>
               <ul class="anchor-list">
-                <li>Forcing repeated login codes until students write passwords on sticky notes &rarr; <strong class="term-link" data-accent="amber">Security vs. Usability</strong></li>
-                <li>Choosing between a costly security suite and upgrading student lab computers &rarr; <strong class="term-link" data-accent="coral">Cost vs. Protection</strong></li>
-                <li>Running heavy scans on every upload until exam pages load slowly &rarr; <strong class="term-link" data-accent="cobalt">Risk vs. Performance</strong></li>
-                <li>Blocking off-campus logins to stop outsiders, which also locks out travelling faculty &rarr; <strong class="term-link" data-accent="teal">Accessibility vs. Control</strong></li>
+                <li>Strict logins push students to write passwords down &rarr; <strong class="term-link" data-accent="amber">Security vs. Usability</strong></li>
+                <li>A costly security suite delays lab upgrades &rarr; <strong class="term-link" data-accent="coral">Cost vs. Protection</strong></li>
+                <li>Heavy file scans slow exam pages &rarr; <strong class="term-link" data-accent="cobalt">Risk vs. Performance</strong></li>
+                <li>Off-campus blocks lock out faculty &rarr; <strong class="term-link" data-accent="teal">Accessibility vs. Control</strong></li>
               </ul>
             </div>
           </div>
 
           <figure class="block-b-figure">
-            <div class="block-b-head"><h3 class="block-b-title">Four Cybersecurity Trade-Offs on a University Learning Portal</h3></div>
+            <div class="block-b-head"><h3 class="block-b-title">Four Trade-Offs on a University Learning Portal</h3></div>
             <div class="block-b-canvas">
               <svg viewBox="0 0 880 245" role="img" aria-label="Four cybersecurity trade-offs illustrated on a university learning portal">
                 <!-- 1. Background and connectors FIRST -->
@@ -116,26 +115,19 @@
           </figure>
 
           <div class="block-a-prose">
-            <h3>Why Computer Incidents Are So Prevalent</h3>
-            <p>Security breaches happen frequently because organizational networks expand rapidly while attackers become more skilled. Five main forces explain this rising exposure, divided between workplace growth and software vulnerabilities.</p>
+            <h3>Why Computer Incidents Are Prevalent</h3>
+            <p>Five drivers keep networks exposed to breaches:</p>
 
-            <h4>Growing and Changing Environments</h4>
-            <p>Connecting more devices and allowing flexible personal hardware constantly widens the area an IT team must defend. Each new device or system update creates fresh entry paths that attackers can test unless security evolves alongside the network.</p>
             <ul>
-              <li><strong>Increasing complexity:</strong> Adding more devices creates more network entry points, raising overall security risk. For example: connecting wireless printers and smart cameras gives intruders extra entry paths.</li>
-              <li><strong>Expanding and changing systems:</strong> New tools introduce unfamiliar risks, so IT organizations must keep up with technological change, perform ongoing security assessments, and implement new approaches for handling emerging risks.</li>
-              <li><strong>Bring Your Own Device (BYOD) policies:</strong> A BYOD policy permits employees to use personal mobile devices to access company computing resources, placing corporate data on hardware outside full IT control. For example: staff reading work email on personal phones over public Wi-Fi.</li>
-            </ul>
-
-            <h4>Software Flaws and Smarter Attackers</h4>
-            <p>Most companies depend on the same commercial programs, so a single software defect can expose thousands of targets at once. Meanwhile, attackers continually refine their methods to find and exploit those flaws faster than defenders can respond.</p>
-            <ul>
-              <li><strong>Commercial software with known vulnerabilities:</strong> Widely sold programs contain flaws that invite an <strong>exploit</strong>, which is an attack on an information system taking advantage of a specific vulnerability, or a <strong>zero-day attack</strong>, which strikes before the security community or software developer becomes aware of and repairs that flaw. For example: targeting an unpatched browser bug or breaching a popular PDF viewer before the vendor knows the bug exists.</li>
-              <li><strong>Increasing attacker sophistication:</strong> Those who intend to cause harm continually upgrade their tools and techniques, making basic defenses easier to defeat.</li>
+              <li><strong>Increasing complexity:</strong> More devices add more network entry points. For example: smart printers widen attack paths.</li>
+              <li><strong>Expanding systems:</strong> IT must track tech change, run ongoing assessments, and address new risks.</li>
+              <li><strong>Bring Your Own Device (BYOD):</strong> Policies letting staff access company resources on personal mobile devices.</li>
+              <li><strong>Commercial software with known vulnerabilities:</strong> Heavy reliance on off-the-shelf software exposes firms to an <strong>exploit</strong> (an attack taking advantage of a specific system vulnerability) or a <strong>zero-day attack</strong> (an attack striking before developers or security teams discover and fix the flaw).</li>
+              <li><strong>Attacker sophistication:</strong> Attackers continually sharpen their tools and techniques.</li>
             </ul>
 
             <div class="note-box">
-              <strong>How to Tell Them Apart: Standard Exploit vs. Zero-Day Attack.</strong> Any attack taking advantage of a system flaw is an exploit, even if a patch already exists. A zero-day attack specifically hits before developers know about or fix the flaw, giving defenders zero days to prepare.
+              <strong>Exploit vs. Zero-Day:</strong> Any flaw-based attack is an exploit; a zero-day hits before developers know and fix it.
             </div>
           </div>
 
@@ -143,25 +135,25 @@
             <div class="block-c-versus">
               <div class="versus-pair">
                 <div class="versus-card">
-                  <h4>Known Vulnerability Exploit</h4>
-                  <p>Targets a flaw the vendor already knows about when an organization delays installing updates. For example: breaching a hospital server that skipped a month-old operating system patch.</p>
+                  <h4>Known Exploit</h4>
+                  <p>Hits an unpatched clinic server via a known bug.</p>
                 </div>
                 <span class="versus-badge">VS</span>
                 <div class="versus-card">
                   <h4>Zero-Day Attack</h4>
-                  <p>Strikes before the software developer or security community discovers and repairs the weakness. For example: exploiting an undiscovered flaw inside a new accounting suite on launch day.</p>
+                  <p>Hits an unknown bug in new accounting software.</p>
                 </div>
               </div>
             </div>
 
-            <div class="topic-check" data-correct="2" data-explanation="A zero-day attack exploits a vulnerability before the software developer or security community becomes aware of it and releases a fix.">
+            <div class="topic-check" data-correct="2" data-explanation="A zero-day attack exploits a vulnerability before the software developer or security community becomes aware of and repairs it.">
               <div class="quiz-eyebrow">Topic Knowledge Check</div>
-              <p class="quiz-question">A logistics company's scheduling software is breached through a hidden flaw that the vendor has never heard of and has not yet repaired. Which term best describes this incident?</p>
+              <p class="quiz-question">A firm is breached via a flaw the vendor has never heard of or fixed. Which term fits?</p>
               <div class="quiz-options">
-                <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>A Bring Your Own Device policy breach</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>An accessibility versus control failure</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>A zero-day attack on an unknown flaw</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>A transparent disclosure disagreement</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>Known commercial software exploit</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>Bring Your Own Device policy breach</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>Zero-day software vulnerability attack</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>Usability workaround password leak</span></button>
               </div>
               <div class="quiz-feedback" aria-live="polite"></div>
             </div>
@@ -169,141 +161,93 @@
         </section>
 
         <!-- ============================================================ -->
-        <!-- TOPIC 2: PERPETRATORS & TYPES OF EXPLOITS                    -->
+        <!-- TOPIC 2: ATTACKERS & EXPLOITS                                -->
         <!-- ============================================================ -->
-        <section id="topic-2" class="topic-section" data-tab-label="2. Threats &amp; Exploits">
+        <section id="topic-2" class="topic-section" data-tab-label="2. Attackers &amp; Exploits">
           <div class="topic-head">
-            <h2>2. Perpetrators of Computer Crime and Types of Exploits</h2>
+            <h2>2. Perpetrators and Types of Exploits</h2>
           </div>
-          <p class="topic-summary">Seven distinct types of perpetrators launch cyberattacks using device malware, email and network scams, or national-scale sabotage.</p>
+          <p class="topic-summary">Seven perpetrator types strike using malware, email or network abuse, or national sabotage.</p>
 
           <div class="block-a-prose">
-            <h3>Classifying Perpetrators of Computer Crime</h3>
-            <p>Cyber offenders differ widely in who they are and what they want to achieve. Grouping the seven perpetrator types by motive makes it easy to distinguish financial criminals, insiders, and politically driven actors.</p>
+            <h3>Seven Perpetrators by Motive</h3>
+            <p>Grouping offenders by motive separates financial outsiders, insiders, and political actors:</p>
 
-            <h4>Personal, Malicious, and Financial Attackers</h4>
-            <p>These outsiders break into systems for illegal personal benefit, direct monetary profit, or deliberate system damage. Although their labels overlap slightly, each type focuses on a distinct blend of theft, disruption, or financial gain.</p>
+            <div class="mini-table-wrap">
+              <table class="mini-table">
+                <thead>
+                  <tr><th>Motive</th><th>Perpetrators</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Personal &amp; Financial</strong></td>
+                    <td><strong>Black hat hacker:</strong> Violates computer or Internet security maliciously or for illegal personal gain.<br /><strong>Cracker:</strong> Causes system problems, steals data, and corrupts files.<br /><strong>Cybercriminal:</strong> Attacks computer systems specifically for financial gain (for example, hijacking bank accounts).</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Insiders &amp; Rivals</strong></td>
+                    <td><strong>Malicious insider:</strong> An employee or contractor who tries to gain financially or disrupt company systems.<br /><strong>Industrial spy:</strong> Captures trade secrets to gain an unfair competitive advantage.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Political &amp; Destructive</strong></td>
+                    <td><strong>Hacktivist:</strong> Uses computer attacks to promote a political ideology.<br /><strong>Cyberterrorist:</strong> Attempts to destroy government infrastructure, financial institutions, corporations, utilities, and emergency response units.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="note-box">
+              <strong>Hacktivist vs. Cyberterrorist:</strong> A hacktivist pushes a political ideology; a cyberterrorist tries to destroy vital infrastructure, utilities, banks, or emergency units.
+            </div>
+
+            <h3>Types of Exploits</h3>
+            <p>Attackers match exploits and <strong>malware</strong> (malicious software) to lock files, hide stealthily, abuse email or networks, or strike nations:</p>
+
+            <h4><span class="term-link" data-accent="coral">Locking &amp; Self-Spreading</span></h4>
             <ul>
-              <li><strong>Black hat hacker:</strong> Violates computer or Internet security maliciously or for illegal personal gain. For example: breaching a site to steal and sell user logins.</li>
-              <li><strong>Cracker:</strong> Causes problems, steals data, and corrupts systems. For example: breaking into a database to erase and corrupt company records.</li>
-              <li><strong>Cybercriminal:</strong> Attacks a computer system specifically for financial gain. For example: hijacking online bank accounts to steal money.</li>
+              <li><strong>Ransomware:</strong> Malware that stops users from accessing computers or data until demands such as a ransom are paid.</li>
+              <li><strong>Virus:</strong> Programming code, disguised as something else, that makes a computer behave unexpectedly and undesirably.</li>
+              <li><strong>Worm:</strong> A harmful program that resides in active computer memory and duplicates itself automatically.</li>
+              <li><strong>Blended threat:</strong> A single <strong>payload</strong> (attack package) combining features of a virus, worm, Trojan horse, and other malware.</li>
             </ul>
 
-            <h4>Insiders and Corporate Competitors</h4>
-            <p>Some threats originate inside the workplace or target confidential business secrets for commercial gain. These actors are especially dangerous because they exploit existing trust or focus directly on valuable intellectual property.</p>
+            <h4><span class="term-link" data-accent="amber">Hidden &amp; Triggered</span></h4>
             <ul>
-              <li><strong>Malicious insider:</strong> An employee or contractor who attempts to gain financially or disrupt a company's information systems. For example: an angry contractor sabotaging internal payroll files before quitting.</li>
-              <li><strong>Industrial spy:</strong> Captures trade secrets to gain an unfair competitive advantage. For example: copying a rival firm's unreleased battery formula.</li>
-            </ul>
-
-            <h4>Political and National-Scale Attackers</h4>
-            <p>These attackers focus on political messaging or severe disruption of public infrastructure rather than direct profit. Understanding the difference between protest disruption and physical-scale sabotage helps classify the true severity of a threat.</p>
-            <ul>
-              <li><strong>Hacktivist:</strong> Uses computer attacks to promote a political ideology. For example: defacing an agency homepage with protest slogans.</li>
-              <li><strong>Cyberterrorist:</strong> Attempts to destroy government infrastructure, financial institutions, corporations, utilities, and emergency response units. For example: attacking a city's electrical grid or hospital dispatch network.</li>
+              <li><strong>Trojan horse:</strong> Malicious code disguised inside an apparently harmless program.</li>
+              <li><strong>Logic bomb:</strong> Hidden malicious code that executes when a specific trigger event occurs.</li>
+              <li><strong>Rootkit:</strong> A set of programs granting administrator-level access without the user's consent or knowledge.</li>
             </ul>
 
             <div class="note-box">
-              <strong>How to Tell Them Apart: Hacktivist vs. Cyberterrorist.</strong> A hacktivist promotes a political ideology or protest message, whereas a cyberterrorist attempts to destroy vital government infrastructure, financial institutions, utilities, or emergency response units.
-            </div>
-          </div>
-
-          <figure class="block-b-figure">
-            <div class="block-b-head"><h3 class="block-b-title">Seven Perpetrators of Computer Crime Grouped by Motive</h3></div>
-            <div class="block-b-canvas">
-              <svg viewBox="0 0 880 225" role="img" aria-label="Seven perpetrators of computer crime grouped into three motive categories">
-                <!-- 1. Background and connectors FIRST -->
-                <rect x="0" y="0" width="880" height="225" rx="10" fill="var(--svg-bg)" />
-                <line x1="155" y1="54" x2="725" y2="54" stroke="var(--svg-border)" stroke-width="1.5" />
-                <line x1="155" y1="54" x2="155" y2="74" stroke="var(--amber)" stroke-width="2" />
-                <line x1="440" y1="42" x2="440" y2="74" stroke="var(--cobalt)" stroke-width="2" />
-                <line x1="725" y1="54" x2="725" y2="74" stroke="var(--coral)" stroke-width="2" />
-
-                <!-- 2. Opaque boxes NEXT -->
-                <rect x="300" y="12" width="280" height="32" rx="16" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1.5" />
-                <rect x="25" y="74" width="260" height="136" rx="10" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
-                <rect x="310" y="74" width="260" height="136" rx="10" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
-                <rect x="595" y="74" width="260" height="136" rx="10" fill="var(--svg-card)" stroke="var(--coral)" stroke-width="2" />
-
-                <!-- 3. Text labels LAST -->
-                <text x="440" y="33" text-anchor="middle" fill="var(--svg-text)" font-size="13" font-weight="700">Perpetrators by Primary Motive</text>
-                <text x="155" y="100" text-anchor="middle" fill="var(--amber)" font-size="13.5" font-weight="700">Personal &amp; Financial</text>
-                <text x="155" y="128" text-anchor="middle" fill="var(--svg-text)" font-size="12.5">Black hat hacker (illegal gain)</text>
-                <text x="155" y="156" text-anchor="middle" fill="var(--svg-text)" font-size="12.5">Cracker (steals, corrupts)</text>
-                <text x="155" y="184" text-anchor="middle" fill="var(--svg-text)" font-size="12.5">Cybercriminal (financial gain)</text>
-
-                <text x="440" y="100" text-anchor="middle" fill="var(--cobalt)" font-size="13.5" font-weight="700">Inside &amp; Corporate</text>
-                <text x="440" y="134" text-anchor="middle" fill="var(--svg-text)" font-size="12.5">Malicious insider</text>
-                <text x="440" y="152" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">(employee or contractor)</text>
-                <text x="440" y="180" text-anchor="middle" fill="var(--svg-text)" font-size="12.5">Industrial spy (trade secrets)</text>
-
-                <text x="725" y="100" text-anchor="middle" fill="var(--coral)" font-size="13.5" font-weight="700">Political &amp; Destructive</text>
-                <text x="725" y="134" text-anchor="middle" fill="var(--svg-text)" font-size="12.5">Hacktivist (political ideology)</text>
-                <text x="725" y="168" text-anchor="middle" fill="var(--svg-text)" font-size="12.5">Cyberterrorist</text>
-                <text x="725" y="186" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">(destroys critical infrastructure)</text>
-              </svg>
-            </div>
-          </figure>
-
-          <div class="block-a-prose">
-            <h3>Types of Cyber Exploits</h3>
-            <p>Attackers choose specialized exploits depending on whether they want to lock or infect a device, hide inside a system, abuse email and networks, or strike national institutions. Grouping exploits into five clear sub-groups makes each mechanism easy to remember.</p>
-
-            <h4><span class="term-link" data-accent="coral">Locking and Self-Spreading Malware</span></h4>
-            <p>These malicious programs disrupt a victim's computer directly by locking files, disguising harmful code, multiplying in memory, or combining multiple infection techniques into a single attack.</p>
-            <ul>
-              <li><strong>Ransomware:</strong> Malware that stops you from using your computer or accessing data until you meet demands such as paying a ransom. For example: locking clinic files behind a payment screen.</li>
-              <li><strong>Virus:</strong> Programming code, disguised as something else, that makes a computer behave unexpectedly and undesirably. For example: hidden code in a spreadsheet that corrupts files when opened.</li>
-              <li><strong>Worm:</strong> A harmful program that lives in a computer's active memory and duplicates itself automatically. For example: malware copying itself across office PCs without user clicks.</li>
-              <li><strong>Blended threat:</strong> A single payload combining features of a virus, worm, Trojan horse, and other malicious code. For example: a fake invoice that hides malware, self-replicates, and alters files.</li>
-            </ul>
-
-            <h4><span class="term-link" data-accent="amber">Hidden and Triggered Malware</span></h4>
-            <p>Rather than causing loud disruption immediately, these exploits rely on disguise, delayed event triggers, or deep administrative stealth to stay invisible while harming the victim.</p>
-            <ul>
-              <li><strong>Trojan horse:</strong> A seemingly harmless program that hides malicious code inside it. For example: a free video tool that secretly installs spyware.</li>
-              <li><strong>Logic bomb:</strong> Hidden malicious code that executes only when triggered by a specific event. For example: code that deletes records on a set date.</li>
-              <li><strong>Rootkit:</strong> A set of programs giving its user administrator-level access without the end user's consent or knowledge. For example: stealth tools buried inside an operating system to preserve hidden control.</li>
-            </ul>
-
-            <div class="note-box">
-              <strong>How to Tell Them Apart: Virus vs. Worm vs. Trojan Horse vs. Rootkit.</strong> A virus disguises itself to cause unwanted behavior, whereas a worm lives in active memory and self-duplicates. A Trojan horse hides inside a harmless-looking program, while a rootkit grants covert administrator-level access.
+              <strong>How to Tell Malware Apart:</strong> A virus disguises malicious code inside something else; a worm sits in active memory and self-duplicates; a Trojan horse hides inside a harmless-looking app (and may carry an event-triggered logic bomb); a rootkit secretly grants full administrator control.
             </div>
 
-            <h4><span class="term-link" data-accent="teal">Email Spam, Defenses, and Phishing</span></h4>
-            <p>Email systems are an easy target for bulk unsolicited advertising and credential theft. Defenders rely on legal rules for commercial messages, automated human-verification tests, and user awareness against deceptive links.</p>
+            <h4><span class="term-link" data-accent="teal">Email Spam &amp; Phishing</span></h4>
             <ul>
-              <li><strong>Spam:</strong> Using email systems to send unsolicited email to large numbers of people.</li>
-              <li><strong>Controlling the Assault of Non-Solicited Pornography and Marketing (CAN-SPAM) Act:</strong> A U.S. law making commercial spam legal under three rules: it must include a real return address, a label stating it is an ad or solicitation, and a way for recipients to opt out of future emails.</li>
-              <li><strong>Completely Automated Public Turing Test to Tell Computers and Humans Apart (CAPTCHA):</strong> Software generating and grading tests that humans pass easily but computer programs cannot, blocking automated spam. For example: reading distorted letters before submitting a web form.</li>
-              <li><strong>Phishing:</strong> Fraudulently using email to trick the recipient into revealing personal data such as passwords or card numbers. For example: a fake bank alert linking to a forged login page.</li>
+              <li><strong>Spam:</strong> Unsolicited email sent in bulk to many recipients.</li>
+              <li><strong>Controlling the Assault of Non-Solicited Pornography and Marketing (CAN-SPAM) Act:</strong> Permits commercial spam only if it includes a real return address, an advertisement or solicitation label, and an opt-out method.</li>
+              <li><strong>Completely Automated Public Turing Test to Tell Computers and Humans Apart (CAPTCHA):</strong> Generates verification tests that humans pass easily but computers cannot.</li>
+              <li><strong>Phishing:</strong> Fraudulent email messages that trick recipients into revealing personal data.</li>
             </ul>
 
-            <h4><span class="term-link" data-accent="sage">Network Floods and Stealth Intrusions</span></h4>
-            <p>Beyond email scams, network-level exploits either overwhelm a public service with massive traffic or slip quietly inside a corporate network for long-term data theft.</p>
+            <h4><span class="term-link" data-accent="sage">Network Floods &amp; Stealth Intrusions</span></h4>
             <ul>
-              <li><strong>Distributed Denial-of-Service (DDoS) attack:</strong> Taking over computers via the Internet to flood a target site with demands for data and small tasks until it crashes or stalls. For example: hijacked devices overwhelming an airline site.</li>
-              <li><strong>Advanced Persistent Threat (APT):</strong> An attack where an intruder enters a network and stays undetected to steal data over weeks or months. For example: quietly siphoning engineering blueprints from a supplier for half a year.</li>
+              <li><strong>Distributed Denial-of-Service (DDoS):</strong> Hijacked computers flood a target website with data requests and small tasks until it fails.</li>
+              <li><strong>Advanced Persistent Threat (APT):</strong> An intruder stays undetected inside a network, stealing sensitive data over weeks or months.</li>
             </ul>
 
-            <h4><span class="term-link" data-accent="cobalt">National-Scale Threats and Defense Agencies</span></h4>
-            <p>At the national level, cyber exploits target state secrets or critical public systems such as power grids and defense contractors. Because individual companies cannot fight these threats alone, governments operate specialized agencies and threat-sharing hubs.</p>
+            <h4><span class="term-link" data-accent="cobalt">National Threats &amp; Defense Agencies</span></h4>
             <ul>
-              <li><strong>Cyberespionage:</strong> Deploying malware to steal data from government agencies, military contractors, political organizations, or manufacturing firms. For example: stealing classified aircraft plans from a defense contractor.</li>
-              <li><strong>Cyberterrorism:</strong> Intimidating a government or civilian population by using IT to disable critical national infrastructure. For example: shutting down municipal power or water plants.</li>
-              <li><strong>Department of Homeland Security (DHS):</strong> A U.S. federal agency working to build a safer, more secure nation resilient against terrorism and other threats.</li>
-              <li><strong>U.S. Computer Emergency Readiness Team (US-CERT):</strong> A partnership between the Department of Homeland Security and public and private sectors that acts as a clearinghouse, meaning a central hub collecting and sharing alerts on new security threats.</li>
+              <li><strong>Cyberespionage:</strong> Deploying malware to steal data from governments, military contractors, political groups, or manufacturers.</li>
+              <li><strong>Cyberterrorism:</strong> Using IT to disable critical national infrastructure in order to intimidate governments or civilians.</li>
+              <li><strong>Department of Homeland Security (DHS):</strong> The U.S. agency building national resilience against terrorism and other threats.</li>
+              <li><strong>U.S. Computer Emergency Readiness Team (US-CERT):</strong> A DHS public/private partnership serving as a clearinghouse (central sharing hub) for threat alerts.</li>
             </ul>
-
-            <div class="note-box">
-              <strong>How to Tell Them Apart: Cyberespionage vs. Cyberterrorism.</strong> Cyberespionage secretly steals sensitive data from governments, military contractors, political groups, or manufacturers, whereas cyberterrorism disables critical national infrastructure to intimidate a government or civilian population.
-            </div>
           </div>
 
           <figure class="block-b-figure">
             <div class="block-b-head"><h3 class="block-b-title">Five Categories of Cyber Exploits and National Defenses</h3></div>
             <div class="block-b-canvas">
-              <svg viewBox="0 0 880 355" role="img" aria-label="Five categories of cyber exploits: locking and self-spreading malware, hidden and triggered malware, email spam and phishing, network floods and stealth intrusions, and national-scale threats">
+              <svg viewBox="0 0 880 355" role="img" aria-label="Five categories of cyber exploits: locking and self-spreading malware, hidden and triggered malware, email spam and phishing, network floods and stealth intrusions, and national threats">
                 <!-- 1. Background and connectors FIRST -->
                 <rect x="0" y="0" width="880" height="355" rx="10" fill="var(--svg-bg)" />
                 <line x1="155" y1="54" x2="725" y2="54" stroke="var(--svg-border)" stroke-width="1.5" />
@@ -343,7 +287,7 @@
                 <text x="227" y="274" text-anchor="middle" fill="var(--svg-text)" font-size="12">DDoS (hijacked computers flood target site)</text>
                 <text x="227" y="304" text-anchor="middle" fill="var(--svg-text)" font-size="12">APT (undetected data theft for weeks or months)</text>
 
-                <text x="652" y="244" text-anchor="middle" fill="var(--cobalt)" font-size="13" font-weight="700">National-Scale Threats &amp; Defense Agencies</text>
+                <text x="652" y="244" text-anchor="middle" fill="var(--cobalt)" font-size="13" font-weight="700">National Threats &amp; Defense Agencies</text>
                 <text x="652" y="270" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Cyberespionage (steals state or industry secrets)</text>
                 <text x="652" y="292" text-anchor="middle" fill="var(--svg-text)" font-size="11.5">Cyberterrorism (disables critical infrastructure)</text>
                 <text x="652" y="316" text-anchor="middle" fill="var(--svg-muted)" font-size="11.5">Defense Partners: DHS &amp; US-CERT clearinghouse</text>
@@ -355,36 +299,25 @@
             <div class="block-c-versus">
               <div class="versus-pair">
                 <div class="versus-card">
-                  <h4>Phishing</h4>
-                  <p>Tricks an individual via fraudulent email into revealing private credentials. For example: a forged delivery notice asking for a card number.</p>
+                  <h4>Cyberespionage</h4>
+                  <p>Deploys malware to steal microchip blueprints from a manufacturing firm.</p>
                 </div>
                 <span class="versus-badge">VS</span>
                 <div class="versus-card">
-                  <h4>Distributed Denial-of-Service (DDoS)</h4>
-                  <p>Floods a website using hijacked computers until real visitors are locked out. For example: stalling a ticket site during a concert sale.</p>
-                </div>
-              </div>
-              <div class="versus-pair">
-                <div class="versus-card">
-                  <h4>Advanced Persistent Threat (APT)</h4>
-                  <p>Remains quietly inside a network for weeks or months stealing records. For example: covertly copying biotech lab results over a quarter.</p>
-                </div>
-                <span class="versus-badge">VS</span>
-                <div class="versus-card">
-                  <h4>Logic Bomb</h4>
-                  <p>Sleeps harmlessly until a specific trigger event activates damage. For example: erasing backup tables when a contract ID expires.</p>
+                  <h4>Cyberterrorism</h4>
+                  <p>Disables a regional power grid to intimidate civilians.</p>
                 </div>
               </div>
             </div>
 
-            <div class="topic-check" data-correct="1" data-explanation="A rootkit is a set of programs enabling an attacker to gain administrator-level access to a computer without the end user's consent or knowledge.">
+            <div class="topic-check" data-correct="1" data-explanation="A rootkit is a set of programs enabling administrator-level access to a computer without the end user's consent or knowledge.">
               <div class="quiz-eyebrow">Topic Knowledge Check</div>
-              <p class="quiz-question">Investigators find hidden programs inside an office workstation that granted an outsider administrator-level control without the user knowing. Which exploit is this?</p>
+              <p class="quiz-question">Hidden tools grant an outsider admin control without user consent. Which exploit is this?</p>
               <div class="quiz-options">
-                <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>A logic bomb awaiting a trigger date</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>A rootkit granting covert admin access</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>A ransomware screen demanding payment</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>A distributed denial-of-service traffic flood</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>Logic bomb</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>Rootkit</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>Ransomware</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>Distributed Denial-of-Service (DDoS) attack</span></button>
               </div>
               <div class="quiz-feedback" aria-live="polite"></div>
             </div>
@@ -392,52 +325,41 @@
         </section>
 
         <!-- ============================================================ -->
-        <!-- TOPIC 3: CIA SECURITY TRIAD & SAUDI NCA                      -->
+        <!-- TOPIC 3: DEFENSES, RISK ASSESSMENT & INCIDENT RESPONSE       -->
         <!-- ============================================================ -->
-        <section id="topic-3" class="topic-section" data-tab-label="3. Triad &amp; Authority">
+        <section id="topic-3" class="topic-section" data-tab-label="3. Defenses &amp; Response">
           <div class="topic-head">
-            <h2>3. The Security Triad, Four Defense Levels, and Saudi Arabia's National Authority</h2>
+            <h2>3. Defenses, Risk Assessment, and Response</h2>
           </div>
-          <p class="topic-summary">Strong cybersecurity protects confidentiality, integrity, and availability across four nested layers, supported in Saudi Arabia by a dedicated national cybersecurity authority.</p>
+          <p class="topic-summary">Layered defenses guard confidentiality, integrity, and availability with national governance, risk assessment, and response.</p>
 
           <div class="block-a-prose">
-            <h3>The Confidentiality, Integrity, and Availability (CIA) Security Triad</h3>
-            <p>Information technology security practices center on the <strong>Confidentiality, Integrity, and Availability (CIA) security triad</strong>. Together, these three goals keep sensitive records private, accurate, and accessible when authorized people need them.</p>
+            <h3>The Security Triad and Four Defense Levels</h3>
+            <p>IT security enforces the <strong>Confidentiality, Integrity, and Availability (CIA) triad</strong> across four nested levels using <strong>authentication</strong> (verifying identity) and <strong>encryption</strong> (scrambling data):</p>
 
             <ul>
-              <li><strong>Confidentiality:</strong> Ensures only individuals with proper authority can access sensitive data. For example: restricting patient charts to authorized clinic staff.</li>
-              <li><strong>Integrity:</strong> Ensures data can only be changed by authorized users. For example: preventing anyone except the instructor from editing final grades.</li>
-              <li><strong>Availability:</strong> Ensures data and systems can be accessed when and where needed. For example: keeping a course registration portal online during enrollment week.</li>
+              <li><strong>Confidentiality:</strong> Only authorized users view data (for example: doctors viewing patient charts).</li>
+              <li><strong>Integrity:</strong> Only authorized users alter data (for example: instructors editing grades).</li>
+              <li><strong>Availability:</strong> Data stays reachable when needed (for example: enrollment staying online).</li>
             </ul>
 
-            <div class="note-box">
-              <strong>How to Tell Them Apart: Confidentiality vs. Integrity vs. Availability.</strong> Reading private data without permission breaks confidentiality, altering data without permission breaks integrity, and knocking a system offline breaks availability.
-            </div>
-
-            <h3>Implementing the Triad Across Four Nested Levels</h3>
-            <p>Organizations must enforce the triad across four concentric layers, moving from company-wide governance down to individual users. Key recurring safeguards include <strong>authentication methods</strong> (proving a user's identity before granting access) and <strong>encryption</strong> (scrambling data so unauthorized readers cannot understand it).</p>
-
-            <ol>
-              <li><strong class="term-link" data-accent="amber">Organization level (outermost):</strong> Sets enterprise governance through seven controls: security strategy, <strong>disaster recovery</strong> (plans to restore systems after major outages), <strong>security audit</strong> (formal checks of whether defenses work), <strong>security dashboard</strong> (live executive view of security status), risk assessment, security policies, and regulatory standards compliance.</li>
-              <li><strong class="term-link" data-accent="cobalt">Network level:</strong> Guards traffic using six controls: authentication methods, <strong>routers</strong> (devices directing network traffic), <strong>proxy servers</strong> (intermediary servers shielding internal traffic) paired with <strong>Virtual Private Networks (VPN)</strong> (encrypted private tunnels over public networks), <strong>intrusion detection systems</strong> (monitors alerting staff to suspicious activity), <strong>firewalls</strong> (filters blocking unauthorized connections), and encryption.</li>
-              <li><strong class="term-link" data-accent="teal">Application level:</strong> Secures software programs through three controls: authentication methods, user roles and accounts (defining what each logged-in user is allowed to view or change), and data encryption.</li>
-              <li><strong class="term-link" data-accent="sage">End user level (innermost):</strong> Protects everyday users through four controls: security education, authentication methods, antivirus software, and data encryption.</li>
-            </ol>
-
-            <div class="anchor-box">
-              <div class="anchor-title">Putting It All Together: Checking Grades on a University Portal</div>
-              <p class="anchor-scenario">See how all four nested layers protect one student checking final grades online:</p>
-              <ul class="anchor-list">
-                <li>University leaders maintain security policies, audits, and disaster recovery plans &rarr; <strong class="term-link" data-accent="amber">Organization level</strong></li>
-                <li>Firewalls, intrusion detection, and Virtual Private Networks guard campus connections &rarr; <strong class="term-link" data-accent="cobalt">Network level</strong></li>
-                <li>Student and professor account roles stop unauthorized grade edits (integrity) &rarr; <strong class="term-link" data-accent="teal">Application level</strong></li>
-                <li>Strong login authentication, antivirus software, and user training keep records private (confidentiality) &rarr; <strong class="term-link" data-accent="sage">End user level</strong></li>
-              </ul>
+            <div class="mini-table-wrap">
+              <table class="mini-table">
+                <thead>
+                  <tr><th>Level</th><th>Key Controls (Outermost to Innermost)</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong class="term-link" data-accent="amber">1. Organization</strong></td><td>Security strategy, disaster recovery (post-outage restoration), security audits, security dashboard, risk assessment, security policies, and regulatory standards compliance.</td></tr>
+                  <tr><td><strong class="term-link" data-accent="cobalt">2. Network</strong></td><td>Authentication, routers, proxy servers (traffic shields) with Virtual Private Networks (VPN, encrypted tunnels), Intrusion Detection Systems (IDS, attack alerts), firewalls (traffic filters), encryption.</td></tr>
+                  <tr><td><strong class="term-link" data-accent="teal">3. Application</strong></td><td>Authentication, user roles and accounts, data encryption.</td></tr>
+                  <tr><td><strong class="term-link" data-accent="sage">4. End User</strong></td><td>Security education, authentication, antivirus software, data encryption.</td></tr>
+                </tbody>
+              </table>
             </div>
           </div>
 
           <figure class="block-b-figure">
-            <div class="block-b-head"><h3 class="block-b-title">Four Nested Implementation Levels of the CIA Security Triad</h3></div>
+            <div class="block-b-head"><h3 class="block-b-title">Four Nested Levels of the CIA Security Triad</h3></div>
             <div class="block-b-canvas">
               <svg viewBox="0 0 880 385" role="img" aria-label="Four concentric nested layers of CIA security from organization outermost to end user innermost">
                 <!-- 1. Background FIRST -->
@@ -469,244 +391,90 @@
           </figure>
 
           <div class="block-a-prose">
-            <h3>Cybersecurity in Saudi Arabia: National Cybersecurity Authority (NCA)</h3>
-            <p>Saudi Arabia leads national cyber defense through the <strong>National Cybersecurity Authority (NCA)</strong>, known in Arabic as <strong dir="rtl" lang="ar">الهيئة الوطنية للأمن السيبراني</strong>. Its eight official competencies (<span dir="rtl" lang="ar">اختصاصات ومهام الهيئة</span>) fall cleanly into three core pillars.</p>
+            <h3>Saudi National Cybersecurity Authority (NCA)</h3>
+            <p>Saudi Arabia's <strong>National Cybersecurity Authority (NCA)</strong> (<span dir="rtl" lang="ar">الهيئة الوطنية للأمن السيبراني</span>) holds eight competencies:</p>
 
-            <h4>Strategy, Standards, and Measurement</h4>
-            <p>These three missions establish national rules, track cybersecurity status, and guide long-term strategic direction. Together, they give government agencies and private industries clear expectations and measurable compliance goals.</p>
-            <ul>
-              <li><strong>Policies and Standards (<span dir="rtl" lang="ar">السياسات والمعايير</span>):</strong> Developing cybersecurity policies, governance mechanisms, frameworks, standards, controls, and guidelines, circulating them to relevant entities, monitoring compliance, and updating them.</li>
-              <li><strong>Performance Indicators (<span dir="rtl" lang="ar">مؤشرات قياس الأداء</span>):</strong> Developing cybersecurity performance indicators and preparing periodic reports on the Kingdom's cybersecurity status at national and sectoral levels.</li>
-              <li><strong>National Strategy (<span dir="rtl" lang="ar">الاستراتيجية الوطنية</span>):</strong> Preparing the National Cybersecurity Strategy, supervising its implementation, and proposing updates.</li>
-            </ul>
-
-            <h4>People, Awareness, and Global Reach</h4>
-            <p>These three missions strengthen national talent, educate the public, and represent the Kingdom globally. Strong technical policies work only when skilled professionals enforce them and everyday citizens recognize online risks.</p>
-            <ul>
-              <li><strong>Capacity Building (<span dir="rtl" lang="ar">بناء القدرات</span>):</strong> Building specialized national capabilities, participating in educational and training programs, preparing professional standards and frameworks, and running standardized professional tests.</li>
-              <li><strong>International Representation of the Kingdom (<span dir="rtl" lang="ar">التمثيل الدولي للمملكة</span>):</strong> Representing Saudi Arabia in bilateral, regional, and international organizations, bodies, committees, and groups, and tracking international cybersecurity commitments.</li>
-              <li><strong>Raising Awareness (<span dir="rtl" lang="ar">رفع مستوى الوعي</span>):</strong> Raising the overall level of cybersecurity awareness across society.</li>
-            </ul>
-
-            <h4>Incident Readiness and Information Sharing</h4>
-            <p>These two operational missions coordinate breach responses and secure threat-data exchange across sectors. When one organization spots an active campaign, structured sharing helps other Saudi entities defend themselves quickly.</p>
-            <ul>
-              <li><strong>Incident Response Frameworks (<span dir="rtl" lang="ar">أطر الاستجابة للحوادث</span>):</strong> Developing cybersecurity incident response frameworks, monitoring compliance with them, and updating them.</li>
-              <li><strong>Information Sharing (<span dir="rtl" lang="ar">مشاركة المعلومات</span>):</strong> Regulating and supervising the mechanism for sharing cybersecurity information and data among different entities and sectors in the Kingdom.</li>
-            </ul>
-          </div>
-
-          <figure class="block-b-figure">
-            <div class="block-b-head"><h3 class="block-b-title">Saudi National Cybersecurity Authority (NCA): Eight Core Competencies</h3></div>
-            <div class="block-b-canvas">
-              <svg viewBox="0 0 880 235" role="img" aria-label="Saudi National Cybersecurity Authority eight competencies organized into three pillars">
-                <!-- 1. Background and connectors FIRST -->
-                <rect x="0" y="0" width="880" height="235" rx="10" fill="var(--svg-bg)" />
-                <line x1="155" y1="60" x2="725" y2="60" stroke="var(--svg-border)" stroke-width="1.5" />
-                <line x1="155" y1="60" x2="155" y2="80" stroke="var(--amber)" stroke-width="2" />
-                <line x1="440" y1="48" x2="440" y2="80" stroke="var(--teal)" stroke-width="2" />
-                <line x1="725" y1="60" x2="725" y2="80" stroke="var(--cobalt)" stroke-width="2" />
-
-                <!-- 2. Opaque boxes NEXT -->
-                <rect x="200" y="12" width="480" height="36" rx="18" fill="var(--svg-elev)" stroke="var(--svg-border)" stroke-width="1.5" />
-                <rect x="25" y="80" width="260" height="142" rx="10" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
-                <rect x="310" y="80" width="260" height="142" rx="10" fill="var(--svg-card)" stroke="var(--teal)" stroke-width="2" />
-                <rect x="595" y="80" width="260" height="142" rx="10" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
-
-                <!-- 3. Text labels LAST -->
-                <text x="440" y="35" text-anchor="middle" fill="var(--svg-text)" font-size="13" font-weight="700">National Cybersecurity Authority (NCA)</text>
-                <text x="155" y="106" text-anchor="middle" fill="var(--amber)" font-size="13.5" font-weight="700">Strategy &amp; Standards</text>
-                <text x="155" y="134" text-anchor="middle" fill="var(--svg-text)" font-size="12">1. Policies and Standards</text>
-                <text x="155" y="162" text-anchor="middle" fill="var(--svg-text)" font-size="12">2. Performance Indicators</text>
-                <text x="155" y="190" text-anchor="middle" fill="var(--svg-text)" font-size="12">3. National Strategy</text>
-
-                <text x="440" y="106" text-anchor="middle" fill="var(--teal)" font-size="13.5" font-weight="700">People &amp; Global Reach</text>
-                <text x="440" y="134" text-anchor="middle" fill="var(--svg-text)" font-size="12">4. Capacity Building</text>
-                <text x="440" y="162" text-anchor="middle" fill="var(--svg-text)" font-size="12">5. International Representation</text>
-                <text x="440" y="190" text-anchor="middle" fill="var(--svg-text)" font-size="12">6. Raising Awareness</text>
-
-                <text x="725" y="106" text-anchor="middle" fill="var(--cobalt)" font-size="13.5" font-weight="700">Operations &amp; Sharing</text>
-                <text x="725" y="144" text-anchor="middle" fill="var(--svg-text)" font-size="12">7. Incident Response Frameworks</text>
-                <text x="725" y="178" text-anchor="middle" fill="var(--svg-text)" font-size="12">8. Information Sharing</text>
-              </svg>
-            </div>
-          </figure>
-
-          <div class="block-c">
-            <div class="block-c-bento">
-              <div class="bento-card">
-                <h4>Organization Level</h4>
-                <p>Sets top-level governance, compliance, and recovery readiness across the entire enterprise.</p>
-                <div class="bento-foot">A bank reviews annual security dashboards and recovery drills.</div>
-              </div>
-              <div class="bento-card">
-                <h4>Network Level</h4>
-                <p>Protects data moving between machines by screening connections and tunneling traffic safely.</p>
-                <div class="bento-foot">Remote airline engineers connect over an encrypted VPN tunnel.</div>
-              </div>
-              <div class="bento-card">
-                <h4>Application Level</h4>
-                <p>Restricts what each user account can view or modify inside specific software programs.</p>
-                <div class="bento-foot">A pharmacy system limits prescription edits to licensed pharmacists.</div>
-              </div>
-              <div class="bento-card">
-                <h4>End User Level</h4>
-                <p>Defends individual devices and trains people to avoid unsafe clicks or weak logins.</p>
-                <div class="bento-foot">Accountants finish phishing training and update laptop antivirus tools.</div>
-              </div>
+            <div class="mini-table-wrap">
+              <table class="mini-table">
+                <thead>
+                  <tr><th>Competency</th><th>Role</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>1. Policies &amp; Standards</strong></td><td>Develop, circulate, monitor compliance with, and update cybersecurity policies, governance, frameworks, standards, controls, and guidelines.</td></tr>
+                  <tr><td><strong>2. Performance Indicators</strong></td><td>Develop cybersecurity performance indicators and issue periodic national and sectoral status reports.</td></tr>
+                  <tr><td><strong>3. National Strategy</strong></td><td>Prepare, supervise, and update the National Strategy.</td></tr>
+                  <tr><td><strong>4. Capacity Building</strong></td><td>Build talent, training, professional frameworks, and standardized tests.</td></tr>
+                  <tr><td><strong>5. International Representation</strong></td><td>Represent Saudi Arabia in bilateral, regional, and international organizations and track cybersecurity commitments.</td></tr>
+                  <tr><td><strong>6. Raising Awareness</strong></td><td>Raise public cybersecurity awareness.</td></tr>
+                  <tr><td><strong>7. Incident Response Frameworks</strong></td><td>Develop, monitor, and update response frameworks.</td></tr>
+                  <tr><td><strong>8. Information Sharing</strong></td><td>Regulate and supervise sharing of cybersecurity information and data across entities and sectors.</td></tr>
+                </tbody>
+              </table>
             </div>
 
-            <div class="topic-check" data-correct="0" data-explanation="Building national capabilities, contributing to educational and training programs, and running standardized professional tests belong to Capacity Building (بناء القدرات).">
-              <div class="quiz-eyebrow">Topic Knowledge Check</div>
-              <p class="quiz-question">Which National Cybersecurity Authority competency covers educational and training programs, professional frameworks, and standardized professional tests?</p>
-              <div class="quiz-options">
-                <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>Capacity Building for national cybersecurity talent</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>Performance Indicators for periodic status reports</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>Information Sharing across national sectors</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>International Representation in global groups</span></button>
-              </div>
-              <div class="quiz-feedback" aria-live="polite"></div>
-            </div>
-          </div>
-        </section>
+            <h3>General Risk Assessment Process</h3>
+            <p>Organization security needs a risk-based strategy, governance, and disaster recovery. A <strong>risk assessment</strong> evaluates internal and external threats to identify the biggest risks so firms focus efforts on highest-payoff areas across eight steps:</p>
 
-        <!-- ============================================================ -->
-        <!-- TOPIC 4: RISK ASSESSMENT, INCIDENT RESPONSE & FORENSICS      -->
-        <!-- ============================================================ -->
-        <section id="topic-4" class="topic-section" data-tab-label="4. Risk &amp; Response">
-          <div class="topic-head">
-            <h2>4. Risk Assessment, Cyberattack Response, and Computer Forensics</h2>
-          </div>
-          <p class="topic-summary">Organizations focus security budgets through an eight-step risk assessment, regain control first during breaches, and rely on computer forensics for court-ready evidence.</p>
-
-          <div class="block-a-prose">
-            <h3>Risk Assessment and the Eight-Step Process</h3>
-            <p>Implementing security at the organization level requires a risk-based security strategy with active governance and a clear disaster-recovery plan. A <strong>risk assessment</strong> evaluates security risks to computers and networks from both internal and external threats, identifying the biggest threats so organizations focus spending on the areas of highest payoff.</p>
-
-            <h4>General Risk Assessment Process</h4>
-            <p>Rather than guessing which security tools to buy, organizations follow eight logical steps in order. The process moves from <span class="term-link" data-accent="amber">measuring threats</span> to <span class="term-link" data-accent="cobalt">evaluating safeguards</span> before making a <span class="term-link" data-accent="sage">final decision</span>.</p>
             <ol>
-              <li><strong>Identify key IT assets:</strong> List the IT assets of most concern, such as a retailer's customer payment database.</li>
-              <li><strong>Identify loss events and threats:</strong> Determine the specific risks or loss events that could strike those assets.</li>
-              <li><strong>Assess likelihood or frequency:</strong> Estimate how often each threat might occur or how likely it is.</li>
-              <li><strong>Determine threat impact:</strong> Measure the operational or financial damage if each threat happens.</li>
-              <li><strong>Determine mitigation options:</strong> Identify safeguards that can reduce or control each threat.</li>
-              <li><strong>Assess feasibility:</strong> Evaluate <strong>feasibility</strong>, meaning whether a mitigation option is actually practical and achievable with the firm's technology, staff, and workflow.</li>
-              <li><strong>Perform a cost-benefit analysis:</strong> Run a <strong>cost-benefit analysis</strong>, comparing a safeguard's cost against the loss it prevents so efforts remain cost effective. For example: comparing a $15,000 backup upgrade against a potential $200,000 outage loss.</li>
-              <li><strong>Decide on countermeasures:</strong> Choose whether or not to implement each proposed countermeasure.</li>
+              <li>Identify key IT assets.</li>
+              <li>Identify loss events or threats.</li>
+              <li>Assess threat likelihood or frequency.</li>
+              <li>Determine each threat's impact.</li>
+              <li>Identify <strong>mitigation</strong> (risk-reduction) options.</li>
+              <li>Assess <strong>feasibility</strong> (practicality).</li>
+              <li>Run a <strong>cost-benefit analysis</strong> (cost vs. prevented loss).</li>
+              <li>Decide whether to implement <strong>countermeasures</strong> (protective defenses).</li>
             </ol>
-          </div>
 
-          <figure class="block-b-figure">
-            <div class="block-b-head"><h3 class="block-b-title">The Eight-Step General Risk Assessment Process</h3></div>
-            <div class="block-b-canvas">
-              <svg viewBox="0 0 880 235" role="img" aria-label="Eight-step general risk assessment process flowing across two rows">
-                <!-- 1. Background and connectors FIRST -->
-                <rect x="0" y="0" width="880" height="235" rx="10" fill="var(--svg-bg)" />
-                <line x1="210" y1="68" x2="235" y2="68" stroke="var(--amber)" stroke-width="2.2" />
-                <line x1="425" y1="68" x2="450" y2="68" stroke="var(--amber)" stroke-width="2.2" />
-                <line x1="640" y1="68" x2="665" y2="68" stroke="var(--amber)" stroke-width="2.2" />
-                <polyline points="760,102 760,122 115,122 115,142" fill="none" stroke="var(--svg-border)" stroke-width="2" />
-                <line x1="210" y1="178" x2="235" y2="178" stroke="var(--cobalt)" stroke-width="2.2" />
-                <line x1="425" y1="178" x2="450" y2="178" stroke="var(--cobalt)" stroke-width="2.2" />
-                <line x1="640" y1="178" x2="665" y2="178" stroke="var(--sage)" stroke-width="2.2" />
+            <h3>Incident Response and Computer Forensics</h3>
+            <p>When a successful attack defeats defenses, a well-developed response plan keeps technical and emotional control; the <strong>primary goal is to regain control and limit damage</strong>, not monitor or catch intruders:</p>
 
-                <!-- 2. Opaque boxes NEXT -->
-                <rect x="20" y="32" width="190" height="70" rx="10" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
-                <rect x="235" y="32" width="190" height="70" rx="10" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
-                <rect x="450" y="32" width="190" height="70" rx="10" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
-                <rect x="665" y="32" width="190" height="70" rx="10" fill="var(--svg-card)" stroke="var(--amber)" stroke-width="2" />
+            <ul>
+              <li><strong>Notification:</strong> Define who to notify and who not to notify: which internal staff need what details, when to alert major customers and suppliers of a business disruption without alarming them, and when to contact local authorities or the Federal Bureau of Investigation (FBI).</li>
+              <li><strong>Logbook:</strong> Log system events, actions (what, when, who), and all external conversations (what, when, who).</li>
+              <li><strong>Before eradication:</strong> Collect and log criminal evidence, then verify backups are current, complete, and malware-free.</li>
+              <li><strong>Follow-up:</strong> Find how security failed to prevent repeats, and write a formal report with chronology and impact.</li>
+            </ul>
 
-                <rect x="20" y="142" width="190" height="70" rx="10" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
-                <rect x="235" y="142" width="190" height="70" rx="10" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
-                <rect x="450" y="142" width="190" height="70" rx="10" fill="var(--svg-card)" stroke="var(--cobalt)" stroke-width="2" />
-                <rect x="665" y="142" width="190" height="70" rx="10" fill="var(--svg-card)" stroke="var(--sage)" stroke-width="2" />
-
-                <!-- 3. Text labels LAST -->
-                <text x="115" y="57" text-anchor="middle" fill="var(--amber)" font-size="12" font-weight="700">Step 1</text>
-                <text x="115" y="77" text-anchor="middle" fill="var(--svg-text)" font-size="12">Identify key IT assets</text>
-                <text x="330" y="57" text-anchor="middle" fill="var(--amber)" font-size="12" font-weight="700">Step 2</text>
-                <text x="330" y="77" text-anchor="middle" fill="var(--svg-text)" font-size="12">Identify loss events</text>
-                <text x="545" y="57" text-anchor="middle" fill="var(--amber)" font-size="12" font-weight="700">Step 3</text>
-                <text x="545" y="77" text-anchor="middle" fill="var(--svg-text)" font-size="12">Assess threat likelihood</text>
-                <text x="760" y="57" text-anchor="middle" fill="var(--amber)" font-size="12" font-weight="700">Step 4</text>
-                <text x="760" y="77" text-anchor="middle" fill="var(--svg-text)" font-size="12">Determine threat impact</text>
-
-                <text x="115" y="167" text-anchor="middle" fill="var(--cobalt)" font-size="12" font-weight="700">Step 5</text>
-                <text x="115" y="187" text-anchor="middle" fill="var(--svg-text)" font-size="12">Find mitigation options</text>
-                <text x="330" y="167" text-anchor="middle" fill="var(--cobalt)" font-size="12" font-weight="700">Step 6</text>
-                <text x="330" y="187" text-anchor="middle" fill="var(--svg-text)" font-size="12">Assess feasibility</text>
-                <text x="545" y="167" text-anchor="middle" fill="var(--cobalt)" font-size="12" font-weight="700">Step 7</text>
-                <text x="545" y="187" text-anchor="middle" fill="var(--svg-text)" font-size="12">Run cost-benefit analysis</text>
-                <text x="760" y="167" text-anchor="middle" fill="var(--sage)" font-size="12" font-weight="700">Step 8</text>
-                <text x="760" y="187" text-anchor="middle" fill="var(--svg-text)" font-size="12">Decide on countermeasure</text>
-              </svg>
-            </div>
-          </figure>
-
-          <div class="block-a-prose">
-            <h3>Responding to a Successful Cyberattack</h3>
-            <p>Every organization must prepare for the worst: a successful attack that defeats defenses and damages systems or data. During an incident, the <strong>primary goal must be to regain control and limit damage</strong>, not to monitor or catch the intruder. A well-developed response plan keeps the incident under both <strong>technical control</strong> (systematic containment) and <strong>emotional control</strong> (avoiding panic).</p>
+            <p><strong>Computer forensics</strong> blends law and computer science to collect, examine, and preserve evidence while protecting integrity so it stays <strong>admissible in court</strong> (legally accepted proof).</p>
 
             <div class="note-box">
-              <strong>How to Tell Them Apart: Regaining Control vs. Catching the Intruder.</strong> Leaving an attacker connected to watch them risks deeper theft or sabotage. Responders must contain damage first and rely on preserved evidence for investigation later.
+              <strong>Eradication &amp; Evidence:</strong> Collect and log criminal evidence and verify clean, current backups before starting eradication; data integrity keeps forensic evidence admissible in court.
             </div>
-
-            <h4>Incident Notification</h4>
-            <p>A key element of any response plan is deciding clearly who to notify and who not to notify during a breach. Answering four notification questions ahead of time prevents confusion and panic while systems are under attack.</p>
-            <ul>
-              <li><strong>Internal staff:</strong> Who inside the company needs to be notified, and what specific information does each person need?</li>
-              <li><strong>Customers and suppliers:</strong> Under what conditions should the company contact major customers and suppliers?</li>
-              <li><strong>Calm communication:</strong> How should the company inform partners of a business disruption without unnecessarily alarming them?</li>
-              <li><strong>Law enforcement:</strong> When should local authorities or the <strong>Federal Bureau of Investigation (FBI)</strong>, the U.S. federal agency that investigates major cybercrimes, be contacted?</li>
-            </ul>
-
-            <h4>Protection of Evidence and Activity Logs</h4>
-            <p>Teams must document every detail of an incident while resolving it. Responders keep a dedicated <strong>logbook</strong> capturing all system events, every specific action taken (<strong>what</strong>, <strong>when</strong>, and <strong>who</strong>), and all external conversations (<strong>what</strong>, <strong>when</strong>, and <strong>who</strong>). For example: recording the exact minute an analyst disconnected a compromised billing server and called legal counsel.</p>
-
-            <h4>Eradication and Incident Follow-Up</h4>
-            <p>Cleaning infected systems too quickly can destroy criminal proof or bring back hidden malware. Disciplined recovery therefore requires two strict prerequisites before cleanup, followed by a formal post-incident investigation.</p>
-            <ul>
-              <li><strong>Before eradication begins:</strong> The IT security group must first collect and log all possible criminal evidence, and then verify that all backups are current, complete, and free of malware.</li>
-              <li><strong>Incident follow-up:</strong> Teams must determine how the organization's security was compromised so it does not happen again, and write a <strong>formal incident report</strong> detailing the <strong>chronology of events</strong> (exact timeline) and the <strong>impact of the incident</strong>.</li>
-            </ul>
-
-            <h4>Computer Forensics</h4>
-            <p><strong>Computer forensics</strong> combines law and computer science to collect, examine, and preserve data from devices and networks while protecting data integrity so it is <strong>admissible as evidence in court</strong>. Being admissible as evidence in court means a judge will legally accept the digital files as trustworthy proof because investigators can demonstrate the data was never altered or mishandled. Proper handling of a computer forensics investigation is the key to fighting computer crime successfully in court.</p>
           </div>
 
           <div class="block-c">
             <div class="block-c-track">
               <div class="track-card">
-                <span class="track-step">Stage 1</span>
-                <h4>Regain Control &amp; Notify</h4>
-                <p>Stop active damage first, then alert approved staff, partners, and authorities calmly. For example: a shipping firm isolates a breached server and sends a factual delay notice.</p>
+                <span class="track-step">Step 1</span>
+                <h4>Regain Control</h4>
+                <p>Isolate a breached checkout server instead of watching the intruder.</p>
               </div>
               <div class="track-card">
-                <span class="track-step">Stage 2</span>
-                <h4>Document Every Action</h4>
-                <p>Maintain a continuous logbook recording technical events, staff decisions, and outside calls. For example: an analyst logs every firewall block and vendor call with timestamps.</p>
+                <span class="track-step">Step 2</span>
+                <h4>Notify &amp; Log</h4>
+                <p>Alert approved staff and record events, actions, and conversations.</p>
               </div>
               <div class="track-card">
-                <span class="track-step">Stage 3</span>
-                <h4>Secure Evidence &amp; Backups</h4>
-                <p>Preserve potential criminal proof and confirm clean restore points before wiping infected systems. For example: scanning offline backups thoroughly before rebuilding a file server.</p>
+                <span class="track-step">Step 3</span>
+                <h4>Evidence &amp; Backups</h4>
+                <p>Preserve forensic proof and confirm clean backups before wiping.</p>
               </div>
               <div class="track-card">
-                <span class="track-step">Stage 4</span>
-                <h4>Follow-Up &amp; Forensics</h4>
-                <p>Trace the root breach, document the incident impact, and protect data integrity for court. For example: sealing unaltered drive copies so prosecutors can present trustworthy proof.</p>
+                <span class="track-step">Step 4</span>
+                <h4>Eradicate &amp; Report</h4>
+                <p>Restore clean backups and write a chronology and impact report.</p>
               </div>
             </div>
 
-            <div class="topic-check" data-correct="3" data-explanation="Before starting eradication, the IT security team must collect and log all possible criminal evidence and verify that backups are current, complete, and free of malware.">
+            <div class="topic-check" data-correct="0" data-explanation="Building national talent, joining educational and training programs, and running standardized professional tests belong to Capacity Building.">
               <div class="quiz-eyebrow">Topic Knowledge Check</div>
-              <p class="quiz-question">An online store isolates an infected inventory server after a breach. What must the IT security group complete before beginning eradication?</p>
+              <p class="quiz-question">Which National Cybersecurity Authority competency covers training, professional frameworks, and standardized tests?</p>
               <div class="quiz-options">
-                <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>Keep the server online to monitor the intruder's actions</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>Send a final chronology report to customers right away</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>Run a fresh cost-benefit analysis on future tools</span></button>
-                <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>Log criminal evidence and verify backups are clean and complete</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">A</span><span>Capacity Building</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">B</span><span>Performance Indicators</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">C</span><span>Information Sharing</span></button>
+                <button type="button" class="quiz-option"><span class="opt-letter">D</span><span>International Representation</span></button>
               </div>
               <div class="quiz-feedback" aria-live="polite"></div>
             </div>
@@ -720,7 +488,7 @@
           <div class="checkpoint-head">
             <div>
               <h2>Final Exam Drills &amp; Checkpoint</h2>
-              <p>Focused practice on the four written and analytical final exam formats: Scenario Analysis (max 12 words), Repair the Action Plan, Choose from the HINTS Box, and Identify the Incorrect Statement. Optional MCQ modes remain available.</p>
+              <p>Practice the four written exam formats plus optional MCQ modes.</p>
             </div>
             <div class="mode-switch" role="group" aria-label="Checkpoint mode">
               <button type="button" class="mode-btn is-active" data-mode="drills" aria-pressed="true">Exam Drills</button>
@@ -734,7 +502,7 @@
   "examDrills": [
     {
       "type": "scenario",
-      "topic": "Exploits & Perpetrators",
+      "topic": "2. Attackers & Exploits",
       "scenario": "An unknown attacker slips inside a military contractor's internal network and quietly steals classified aircraft designs undetected for four months without disrupting daily operations.",
       "prompt": "Identify the stealth intrusion exploit and the national-scale threat category shown here (max 12 words).",
       "modelAnswer": "Advanced persistent threat (APT) conducting cyberespionage against a military contractor.",
@@ -747,7 +515,7 @@
     },
     {
       "type": "scenario",
-      "topic": "CIA Triad & Implementation Levels",
+      "topic": "3. Defenses & Response",
       "scenario": "Because a hospital billing app assigns every clinic receptionist full viewing rights to unencrypted payroll records, unauthorized staff read private doctor salaries.",
       "prompt": "Name the violated CIA triad pillar and the missing security implementation level control (max 12 words).",
       "modelAnswer": "Confidentiality violated; strengthen application level user roles and data encryption.",
@@ -761,7 +529,7 @@
     },
     {
       "type": "scenario",
-      "topic": "Computer Forensics",
+      "topic": "3. Defenses & Response",
       "scenario": "After catching an employee stealing customer records, an IT technician copies files directly onto a personal flash drive without preserving data integrity or following legal collection procedures.",
       "prompt": "Explain the core risk to prosecuting this crime in court (max 12 words).",
       "modelAnswer": "Broken data integrity makes computer forensics evidence inadmissible in court.",
@@ -775,7 +543,7 @@
     },
     {
       "type": "repair",
-      "topic": "General Risk Assessment Process",
+      "topic": "3. Defenses & Response",
       "scenario": "A regional logistics company is running an organization-level risk assessment for its shipment tracking database and drafts the following five-step action plan.",
       "planTitle": "Shipment Database Risk Assessment Plan",
       "steps": [
@@ -797,7 +565,7 @@
     },
     {
       "type": "repair",
-      "topic": "Cyberattack Incident Response & Recovery",
+      "topic": "3. Defenses & Response",
       "scenario": "After detecting malware on an active customer billing server, an IT security team drafts the following five-step incident response and recovery action plan.",
       "planTitle": "Billing Server Incident Response & Recovery Plan",
       "steps": [
@@ -819,7 +587,7 @@
     },
     {
       "type": "hints",
-      "topic": "Exploits & Defense Terms",
+      "topic": "2. Attackers & Exploits",
       "prompt": "Select the best matching Lecture 6 term from the HINTS Box to complete each statement. Three extra terms are distractors.",
       "hints": [
         "Blended threat",
@@ -866,7 +634,7 @@
     },
     {
       "type": "incorrect",
-      "topic": "Trade-Offs, Perpetrators & Exploits",
+      "topic": "1. Ethics & Risks / 2. Attackers & Exploits",
       "prompt": "Three of the following statements accurately reflect Lecture 6 on cybersecurity trade-offs, perpetrators, and exploits. Identify the ONE INCORRECT statement.",
       "statements": [
         "In the Security vs. Usability trade-off, stricter controls can create new vulnerabilities because users may attempt to circumvent them.",
@@ -880,7 +648,7 @@
     },
     {
       "type": "incorrect",
-      "topic": "CIA Levels, Saudi NCA & Incident Response",
+      "topic": "3. Defenses & Response",
       "prompt": "Three of the following statements accurately reflect Lecture 6 on CIA implementation levels, Saudi Arabia's National Cybersecurity Authority (NCA), and incident response. Identify the ONE INCORRECT statement.",
       "statements": [
         "Saudi Arabia's National Cybersecurity Authority (NCA) includes Capacity Building, Raising Awareness, Incident Response Frameworks, and Information Sharing among its eight official competencies.",
@@ -895,8 +663,8 @@
   ],
   "questions": [
     {
-      "scenario": "A company introduces complex password changes every five days along with three separate login prompts. Frustrated employees begin writing their passwords on desk notes and sharing accounts to finish their work on time.",
-      "question": "Which cybersecurity trade-off best explains why these strict controls ended up creating new vulnerabilities?",
+      "scenario": "A company requires complex password resets every five days plus three login prompts, so frustrated staff write passwords on desk notes and share accounts.",
+      "question": "Which cybersecurity trade-off explains why strict controls created new vulnerabilities?",
       "options": [
         "Cost versus Protection because stronger tools strained the budget",
         "Security versus Usability because frustrating controls led users to circumvent them",
@@ -904,7 +672,7 @@
         "Accessibility versus Control because remote employees were blocked from files"
       ],
       "correctAnswerIndex": 1,
-      "explanation": "In the Security versus Usability trade-off, overly strict controls reduce convenience and can create new vulnerabilities when users try to circumvent them."
+      "explanation": "In the Security versus Usability trade-off, overly strict controls reduce convenience and create new vulnerabilities when users circumvent them."
     },
     {
       "scenario": "An accounting firm allows staff to access company email and client spreadsheets from their own personal smartphones and tablets.",
@@ -916,35 +684,11 @@
         "A Bring Your Own Device policy expanding network entry points"
       ],
       "correctAnswerIndex": 3,
-      "explanation": "A Bring Your Own Device (BYOD) policy allows employees to use personal mobile devices to access company computing resources, which increases incident prevalence by widening the network perimeter."
+      "explanation": "A Bring Your Own Device (BYOD) policy permits employees to use personal mobile devices to access company resources, widening the network perimeter."
     },
     {
-      "scenario": "An attacker breaks into a government ministry's public website and replaces the homepage with slogans supporting an environmental protest movement, without attempting to destroy utilities or steal money.",
-      "question": "How would security specialists classify this perpetrator?",
-      "options": [
-        "A hacktivist promoting a political ideology",
-        "A cyberterrorist destroying critical national infrastructure",
-        "An industrial spy stealing corporate trade secrets",
-        "A malicious insider sabotaging an employer's network"
-      ],
-      "correctAnswerIndex": 0,
-      "explanation": "A hacktivist is an individual whose goal is to promote a political ideology, whereas a cyberterrorist seeks to destroy critical infrastructure such as utilities, banks, or emergency units."
-    },
-    {
-      "scenario": "A commercial retail company sends promotional emails to thousands of people who never signed up for its mailing list.",
-      "question": "Under the Controlling the Assault of Non-Solicited Pornography and Marketing (CAN-SPAM) Act, what makes this email campaign legal?",
-      "options": [
-        "Requiring recipients to pass a human-verification test before opening the email",
-        "Sending the promotional messages exclusively through encrypted private tunnels",
-        "Including a real return address, an advertisement label, and an opt-out option",
-        "Obtaining written approval from the Department of Homeland Security in advance"
-      ],
-      "correctAnswerIndex": 2,
-      "explanation": "The CAN-SPAM Act allows commercial spam if it meets three rules: a real return address, a clear label stating it is an advertisement or solicitation, and a way for recipients to opt out of future emails."
-    },
-    {
-      "scenario": "During a cyber incident at a regional hospital, an attacker alters dosage figures inside patient medication charts without taking the hospital servers offline.",
-      "question": "Which pillar of the Confidentiality, Integrity, and Availability security triad was directly violated by altering the dosage figures?",
+      "scenario": "During a cyber incident at a hospital, an attacker alters medication dosage figures in patient charts without taking hospital servers offline.",
+      "question": "Which pillar of the Confidentiality, Integrity, and Availability security triad was directly violated?",
       "options": [
         "Integrity because unauthorized changes corrupted accurate data",
         "Availability because doctors could not connect to the hospital network",
@@ -952,34 +696,10 @@
         "Usability because the medical software became too slow to operate"
       ],
       "correctAnswerIndex": 0,
-      "explanation": "Integrity ensures that data can only be changed by authorized users. When an attacker alters stored dosage numbers, data integrity is compromised."
+      "explanation": "Integrity ensures data can only be changed by authorized users. Altering stored dosage numbers compromises data integrity."
     },
     {
-      "scenario": "Saudi Arabia's National Cybersecurity Authority prepares periodic national and sectoral reports measuring how well organizations across the Kingdom meet cybersecurity goals.",
-      "question": "Which official competency of the National Cybersecurity Authority does this work represent?",
-      "options": [
-        "Incident Response Frameworks for handling active breaches",
-        "Performance Indicators for tracking national and sectoral status",
-        "International Representation in bilateral and regional bodies",
-        "Raising Awareness among everyday citizens and organizations"
-      ],
-      "correctAnswerIndex": 1,
-      "explanation": "Developing cybersecurity performance indicators and preparing periodic reports on the cybersecurity status at national and sectoral levels is the Performance Indicators competency."
-    },
-    {
-      "scenario": "A bank has already identified its key assets, listed possible threats, estimated likelihood and impact, proposed a new encryption safeguard, and confirmed that its hardware can technically run it.",
-      "question": "According to the eight-step General Risk Assessment Process, what should the bank perform immediately next before deciding whether to implement the safeguard?",
-      "options": [
-        "Identify the set of IT assets of most concern across all branches",
-        "Assess the frequency and likelihood of each potential loss event",
-        "Verify that all offline backups are current and free of malware",
-        "Perform a cost-benefit analysis to ensure the effort is cost effective"
-      ],
-      "correctAnswerIndex": 3,
-      "explanation": "Step 6 assesses feasibility and Step 7 performs a cost-benefit analysis to verify cost effectiveness before Step 8 decides whether to implement the countermeasure."
-    },
-    {
-      "scenario": "Security analysts detect an active intruder inside a company's database server. One analyst suggests leaving the intruder connected for a few hours to trace their identity, while the team lead insists on cutting off access immediately.",
+      "scenario": "Analysts spot an active intruder inside a company database. One analyst wants to keep watching the intruder, while the lead insists on cutting off access immediately.",
       "question": "Why is the team lead following the correct incident response principle?",
       "options": [
         "Because computer forensics cannot examine data once an intruder disconnects",
@@ -988,7 +708,7 @@
         "Because incident notification requires waiting until the intruder leaves voluntarily"
       ],
       "correctAnswerIndex": 2,
-      "explanation": "In a security incident, the primary goal must always be to regain control and limit damage rather than attempting to monitor or catch the intruder."
+      "explanation": "During a security incident, the primary goal must be to regain control and limit damage rather than monitoring or catching the intruder."
     }
   ]
 }
